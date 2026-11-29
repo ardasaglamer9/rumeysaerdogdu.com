@@ -620,12 +620,27 @@ body.nav-open{overflow:hidden;}
 .iletisim-kanallar-acik a:hover{color:var(--forest-deep);text-decoration-color:var(--sage-dark);}
 
 /* --- Görüşmeler bölümündeki oda fotoğrafı --- */
-.gorusme-foto{margin:44px 0 0;}
-.gorusme-foto img{width:100%;height:auto;display:block;border-radius:22px;
-  box-shadow:0 18px 44px rgba(34,49,42,.14);}
+/* Masaüstünde iki sütun: solda başlık ve iki kart alt alta, sağda dikey
+   fotoğraf. Telefonda tek sütun; fotoğraf kartların altında, biraz
+   kırpılmış (4:5) ki ekranı boydan boya kaplamasın. */
+.gorusme-izgara{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:64px;align-items:center;}
+.gorusme-izgara .session-cards{grid-template-columns:1fr;gap:18px;margin-top:36px;}
+.gorusme-izgara .scard{padding:28px 30px;display:grid;grid-template-columns:54px 1fr;column-gap:20px;align-items:start;}
+.gorusme-izgara .scard .ic{margin-bottom:0;grid-row:span 3;}
+.gorusme-izgara .scard h3{margin-bottom:6px;}
+.gorusme-izgara .scard:hover{transform:none;box-shadow:none;}
+.gorusme-foto{margin:0;}
+.gorusme-foto img{width:100%;height:auto;max-height:640px;object-fit:cover;object-position:center 60%;display:block;border-radius:26px;
+  box-shadow:0 22px 50px rgba(34,49,42,.18);}
+.gorusme-foto figcaption{margin-top:12px;font-size:14px;color:var(--ink-soft);text-align:center;}
+@media(max-width:900px){
+  .gorusme-izgara{grid-template-columns:1fr;gap:36px;}
+  .gorusme-foto img{aspect-ratio:4/5;max-height:none;}
+}
 @media(max-width:600px){
-  .gorusme-foto{margin-top:28px;}
-  .gorusme-foto img{border-radius:16px;}
+  .gorusme-izgara .scard{padding:24px 22px;grid-template-columns:46px 1fr;column-gap:16px;}
+  .gorusme-izgara .scard .ic{width:46px;height:46px;}
+  .gorusme-foto img{border-radius:18px;}
 }
 
 /* --- Ana sayfa iletişim bloğu: e-posta + Instagram (koyu zemin) --- */
@@ -903,12 +918,8 @@ h1.grad-title,h2.grad-title{color:#F9D8C0;}
   .hero-photo-col{padding-top:0;}
 }
 
-/* 8) Görüşmeler bölümündeki oda fotoğrafı masaüstünde 1024×576 ile
-   bölümü 1275px yapıyordu. Yükseklik 420px'te kapatıldı; kırpma
-   object-fit ile, kadraj ortadan. */
-@media(min-width:900px){
-  .gorusme-foto img{max-height:420px;object-fit:cover;object-position:center 40%;}
-}
+/* 8) (Kaldırıldı, Kasım 2026: görüşme odası fotoğrafı artık dikey ve
+   metnin yanında; ölçüleri "Görüşmeler bölümündeki oda fotoğrafı"nda.) */
 
 /* 9) Üst etiket başlıktan 4px içeride başlıyordu. */
 @media(min-width:900px){ .hero .eyebrow{margin-left:0;} }
@@ -1187,7 +1198,7 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 /* Kısa banner (iletişim sayfası): başlık formun başlığı olduğu için üst
    alan yalnızca başlık ve bir cümle taşıyor; form hemen altından başlıyor.
    Kalem animasyonu ve yapraklar bu sıkı alanda kalabalık durduğu için gizli. */
-.page-hero.page-hero-kompakt{padding:56px 0 104px;}
+.page-hero.page-hero-kompakt{padding:56px 0 84px;}
 .page-hero-kompakt .penwrite,.page-hero-kompakt .leaf{display:none;}
 .page-hero-kompakt .inner p{max-width:560px;margin-left:auto;margin-right:auto;}
 @media(max-width:680px){ .page-hero.page-hero-kompakt{padding:36px 0 88px;} }
@@ -1262,3 +1273,63 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 @media(max-width:600px){.article .yazi-gorsel{margin:26px 0 28px;}.article .yazi-gorsel img{border-radius:14px;}}
 .gorsel-kaynak{margin:28px 0 0;font-size:13.5px;color:var(--ink-soft);}
 .gorsel-kaynak a{color:inherit;}
+
+
+/* =========================================================
+   Blog sayfası (Kasım 2026): kısa başlık bandı, konu süzgeci,
+   fotoğraflı kartlar. İlk (en yeni) yazı geniş kart.
+   ========================================================= */
+.posts{padding:44px 0 96px;}
+.konu-suzgec{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 34px;}
+.konu{font:inherit;font-size:14.5px;font-weight:600;color:var(--forest);background:#fff;
+  border:1px solid var(--line);border-radius:999px;padding:9px 16px;cursor:pointer;
+  transition:background .2s,border-color .2s,color .2s;}
+.konu span{color:var(--sage-dark);font-weight:700;margin-left:4px;}
+.konu:hover{border-color:var(--sage);}
+.konu[aria-pressed="true"]{background:var(--forest);border-color:var(--forest);color:#fff;}
+.konu[aria-pressed="true"] span{color:#AFC6BC;}
+.konu:focus-visible{outline:2px solid var(--gold);outline-offset:2px;}
+@media(max-width:600px){
+  .konu-suzgec{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 26px;padding:0 16px 6px;scrollbar-width:none;}
+  .konu-suzgec::-webkit-scrollbar{display:none;}
+  .konu{flex:none;}
+}
+.post-card[hidden],.konu-suzgec[hidden]{display:none;}
+
+.post-thumb.foto{padding:16px;background:var(--forest);}
+.post-thumb.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+  filter:saturate(.85);transition:transform .6s cubic-bezier(.2,.7,.3,1);}
+.post-thumb.foto::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(32,54,42,0) 45%,rgba(32,54,42,.55) 100%),
+             radial-gradient(80% 90% at 0% 0%,rgba(216,166,76,.18),transparent 60%);}
+.post-card:hover .post-thumb.foto img{transform:scale(1.04);}
+.post-thumb .cat{z-index:2;}
+
+/* En yeni yazı: ızgaranın tam genişliğinde, fotoğraf solda */
+@media(min-width:861px){
+  .post-card.one{grid-column:1/-1;display:grid;grid-template-columns:1.15fr 1fr;}
+  .post-card.one .post-thumb{aspect-ratio:auto;min-height:340px;}
+  .post-card.one .post-body{padding:44px 46px;justify-content:center;}
+  .post-card.one .post-body p{flex:none;font-size:17px;}
+  .post-card.one h2{font-size:clamp(26px,2.6vw,32px);color:var(--forest);margin-bottom:12px;line-height:1.22;}
+}
+@media(max-width:860px){.post-card.one h2{font-size:21px;color:var(--forest);margin-bottom:10px;line-height:1.28;}}
+
+
+/* Ana sayfa yazı kartlarında kapak fotoğrafı (Kasım 2026) */
+.bt-top.foto{height:150px;background:var(--forest);}
+.bt-top.foto img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.85);transition:transform .6s cubic-bezier(.2,.7,.3,1);}
+.bt-top.foto::after{content:"";position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(180deg,rgba(32,54,42,0) 45%,rgba(32,54,42,.55) 100%);}
+.bt-card:hover .bt-top.foto img{transform:scale(1.04);}
+.bt-top .cat{z-index:2;}
+
+/* Uzmanlık alanı kartları: tıklanmıyorlar, o yüzden yükselme efekti yok.
+   Yalnızca başlık taşıdıkları için kısa tutuldu; boşluğu sağ alttaki
+   yaprak dolduruyor. */
+.card{min-height:0;padding:30px 26px;justify-content:center;}
+.card:hover{transform:none;box-shadow:none;} .card:hover::before{opacity:0;}
+.card::after{content:"";position:absolute;right:-10px;bottom:-18px;width:86px;height:94px;opacity:.18;pointer-events:none;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'%3E%3Cpath d='M20 2C7 11 7 31 20 42C33 31 33 11 20 2Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat center/contain;
+  transform:rotate(-24deg);}
+.card .t{padding-right:56px;}

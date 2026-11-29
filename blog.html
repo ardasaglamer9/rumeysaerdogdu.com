@@ -8,46 +8,47 @@ seo_title: "Psikoloji Yazıları: Kaygı, İlişkiler, Kendini Anlama"
 no_suffix: true
 description: "Kaygı, ilişkiler, çocukluk izleri ve kendini anlama üzerine yazılar. Klinik Psikolog Rümeysa Sağlamer, Ankara."
 permalink: /blog/
-last_modified_at: 2026-11-29   # içerik değişince güncelle (site haritasındaki tarih buradan)
+last_modified_at: 2026-11-30   # içerik değişince güncelle (site haritasındaki tarih buradan)
 ---
 
-{% include banner.html title="Notlar ve yazılar" sub="Kaygı, ilişkiler, duygular ve kendini anlama üzerine düşünceler." %}
+{% include banner.html kompakt=true title="Notlar ve yazılar" sub="Kaygı, ilişkiler, duygular ve kendini anlama üzerine düşünceler." %}
 
 {% assign months = "Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık" | split: "," %}
 {% assign renkler = "t1,t2,t3,t4" | split: "," %}
+{%- comment -%}
+  Konu düğmeleri yazıların category_name alanından üretilir; en çok yazısı
+  olan konu önce gelir. JavaScript yoksa düğmeler gizli kalır, bütün yazılar görünür.
+{%- endcomment -%}
+{% assign konular = site.posts | group_by: "category_name" | sort: "size" | reverse %}
 
 <section class="posts">
   <div class="wrap">
 
-    {% if site.posts.size > 0 %}
-    {% assign one = site.posts.first %}
-    {% assign mi = one.date | date: "%-m" | plus: 0 | minus: 1 %}
-    <a class="featured reveal" href="{{ one.url | relative_url }}">
-      <div class="feat-thumb {{ one.thumb_color | default: 't1' }}">
-        <span class="cat">{{ one.category_name }}</span>
-        {% include thumb-motif.html motif=one.thumb %}
-      </div>
-      <div class="feat-body">
-        <div class="post-date">{{ one.date | date: "%-d" }} {{ months[mi] }} {{ one.date | date: "%Y" }}</div>
-        <h2>{{ one.title }}</h2>
-        <p>{{ one.excerpt_text | default: one.description }}</p>
-        <span class="feat-cta">Yazıyı oku</span>
-      </div>
-    </a>
+    {% if konular.size > 1 %}
+    <div class="konu-suzgec" role="group" aria-label="Yazıları konuya göre süz" hidden>
+      <button type="button" class="konu" data-konu="" aria-pressed="true">Tümü <span>{{ site.posts.size }}</span></button>
+      {%- for k in konular %}
+      <button type="button" class="konu" data-konu="{{ k.name | slugify: "latin" }}" aria-pressed="false">{{ k.name }} <span>{{ k.size }}</span></button>
+      {%- endfor %}
+    </div>
     {% endif %}
 
     <div class="post-grid">
-      {% for post in site.posts offset: 1 %}
+      {% for post in site.posts %}
       {% assign mi = post.date | date: "%-m" | plus: 0 | minus: 1 %}
       {% assign ri = forloop.index0 | modulo: 4 %}
-      <a class="post-card reveal" href="{{ post.url | relative_url }}">
-        <div class="post-thumb {{ post.thumb_color | default: renkler[ri] }}">
-          <span class="cat">{{ post.category_name }}</span>
+      <a class="post-card{% if forloop.first %} one{% endif %}" href="{{ post.url | relative_url }}" data-konu="{{ post.category_name | slugify: "latin" }}">
+        <div class="post-thumb {{ post.thumb_color | default: renkler[ri] }}{% if post.cover %} foto{% endif %}">
+          {%- if post.cover %}
+          <img src="{{ post.cover | replace: 'kapak.jpg', 'kart.jpg' | relative_url }}" alt="" width="800" height="450"{% unless forloop.index < 4 %} loading="lazy"{% endunless %} decoding="async">
+          {%- else %}
           {% include thumb-motif.html motif=post.thumb %}
+          {%- endif %}
+          <span class="cat">{{ post.category_name }}</span>
         </div>
         <div class="post-body">
           <div class="post-date">{{ post.date | date: "%-d" }} {{ months[mi] }} {{ post.date | date: "%Y" }}</div>
-          <h3>{{ post.title }}</h3>
+          {% if forloop.first %}<h2>{{ post.title }}</h2>{% else %}<h3>{{ post.title }}</h3>{% endif %}
           <p>{{ post.excerpt_text | default: post.description }}</p>
           <span class="readmore">Yazıyı oku</span>
         </div>
@@ -57,3 +58,27 @@ last_modified_at: 2026-11-29   # içerik değişince güncelle (site haritasınd
 
   </div>
 </section>
+
+<script>
+(function(){
+  var kutu=document.querySelector('.konu-suzgec'); if(!kutu) return;
+  var kartlar=[].slice.call(document.querySelectorAll('.post-grid .post-card'));
+  var dugmeler=[].slice.call(kutu.querySelectorAll('.konu'));
+  kutu.hidden=false;
+  function sec(konu){
+    dugmeler.forEach(function(d){ d.setAttribute('aria-pressed', d.getAttribute('data-konu')===konu ? 'true':'false'); });
+    var ilk=true;
+    kartlar.forEach(function(k){
+      var goster=!konu || k.getAttribute('data-konu')===konu;
+      k.hidden=!goster;
+      /* Süzgeç açıkken büyük kart yok; hepsi aynı ızgarada */
+      k.classList.toggle('one', goster && ilk && !konu);
+      if(goster) ilk=false;
+    });
+  }
+  kutu.addEventListener('click',function(e){
+    var d=e.target.closest('.konu'); if(!d) return;
+    sec(d.getAttribute('data-konu'));
+  });
+})();
+</script>
