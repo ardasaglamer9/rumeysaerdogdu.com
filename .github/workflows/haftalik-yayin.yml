@@ -1,0 +1,28 @@
+# İleri tarihli yazıları zamanında yayına alır.
+#
+# GitHub Pages yazıları yalnızca derlerken yayımlar ve tarihi gelmemiş
+# yazıları (_posts/ içinde dosya adı ileri tarihli olanlar) atlar. Pages
+# kendiliğinden yalnızca push gelince derlediği için, tarihi gelen yazı
+# push olmadan görünmez. Bu iş her salı sabahı derlemeyi yeniden başlatır.
+#
+# Elle çalıştırmak: GitHub → Actions → "Haftalık yayın" → Run workflow.
+# Not: Depoda 60 gün hiç commit olmazsa GitHub zamanlanmış işleri durdurur;
+# Actions sayfasından yeniden açılabilir.
+name: Haftalık yayın
+
+on:
+  schedule:
+    - cron: "0 6 * * 2"   # her salı 06:00 UTC = 09:00 Türkiye saati
+  workflow_dispatch:
+
+permissions:
+  pages: write
+
+jobs:
+  derle:
+    runs-on: ubuntu-latest
+    steps:
+      - name: GitHub Pages derlemesini başlat
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds"
