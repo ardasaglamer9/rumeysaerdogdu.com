@@ -1381,3 +1381,24 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
   background:linear-gradient(180deg,rgba(32,54,42,.25) 0%,rgba(32,54,42,0) 30%,rgba(32,54,42,0) 45%,rgba(32,54,42,.72) 100%);}
 
 .page-hero .kisa-baslik,.page-hero h1.uzun-baslik,.kart-soz{text-wrap:balance;}
+
+
+/* Hakkımda: ilk paragraf görünür, eğitim ve deneyim açılır kapanır.
+   Metin HTML'de durduğu için arama motorları kapalı kısmı da okur. */
+.hakkimda-devam{margin-top:6px;}
+.hakkimda-devam summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;gap:12px;
+  font-weight:700;font-size:16px;color:var(--forest);padding:10px 0;}
+.hakkimda-devam summary::-webkit-details-marker{display:none;}
+.hakkimda-devam summary::before{content:"+";display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:50%;border:1.5px solid var(--forest);font-size:19px;line-height:1;font-weight:600;
+  transition:background .2s,color .2s;}
+.hakkimda-devam summary:hover::before{background:var(--forest);color:#fff;}
+.hakkimda-devam[open] summary::before{content:"–";}
+.hakkimda-devam summary:focus-visible{outline:2px solid var(--gold);outline-offset:4px;border-radius:6px;}
+.hakkimda-devam .hd-kapat{display:none;}
+.hakkimda-devam[open] .hd-ac{display:none;}
+.hakkimda-devam[open] .hd-kapat{display:inline;}
+.hakkimda-devam[open] summary{margin-bottom:8px;}
+.hakkimda-devam > p{animation:hdAcil .35s ease;}
+@keyframes hdAcil{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.hakkimda-devam > p{animation:none;}}
