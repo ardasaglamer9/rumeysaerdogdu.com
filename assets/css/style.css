@@ -983,7 +983,7 @@ h1.grad-title,h2.grad-title{color:#F9D8C0;}
 .iform-kart .iform-hata{font-size:13.5px;line-height:1.5;color:#9A3F28;font-weight:600;margin:6px 0 0;}
 
 /* Not: çizgili defter sayfası; iki satırla başlar, yazdıkça uzar */
-.iform-not{margin:26px 0 0;}
+.iform-not{margin:18px 0 0;}
 .iform-not label{display:block;font-size:14.5px;font-weight:700;color:var(--ink);margin:0 0 4px;}
 .iform-istege{font-weight:400;font-size:13px;color:var(--ink-soft);margin-left:6px;}
 .iform-not textarea{display:block;width:100%;font-family:'Fraunces',serif;font-size:18px;line-height:34px;
@@ -1182,20 +1182,6 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 .iform-bosluk input#if-ad{width:15ch;}
 .iform-cumle .iform-istege{font-family:'Mulish',sans-serif;font-size:13px;}
 
-/* Uygun zamanlar: seçilebilir hap düğmeler. Kutu görünmez ama klavyeyle
-   ulaşılabilir; odak ve seçili hâl etiketin kendisinde görünür. */
-.iform-zaman{border:0;margin:18px 0 0;padding:0;min-width:0;}
-.iform-zaman legend{padding:0;margin:0 0 10px;font-family:'Fraunces',serif;font-size:clamp(17px,1.9vw,19px);color:var(--ink-soft);}
-.iform-zaman legend .iform-istege{font-family:'Mulish',sans-serif;font-size:13px;}
-.iform-zaman-secenek{display:flex;flex-wrap:wrap;gap:8px;}
-.iform-zaman-secenek label{position:relative;display:inline-flex;align-items:center;min-height:44px;cursor:pointer;
-  padding:9px 15px;border:1.5px solid var(--sage-dark);border-radius:999px;background:transparent;
-  font-size:14.5px;font-weight:600;color:var(--forest);transition:background .2s,color .2s;}
-.iform-zaman-secenek small{font-weight:400;font-size:12.5px;margin-left:6px;opacity:.85;}
-.iform-zaman-secenek input{position:absolute;opacity:0;width:1px;height:1px;}
-.iform-zaman-secenek label:has(input:checked){background:var(--forest);color:#fff;border-color:var(--forest);}
-.iform-zaman-secenek label:has(input:focus-visible){outline:3px solid var(--sage);outline-offset:2px;}
-@media(prefers-reduced-motion:reduce){ .iform-zaman-secenek label{transition:none;} }
 
 /* Kısa banner (iletişim sayfası): başlık formun başlığı olduğu için üst
    alan yalnızca başlık ve bir cümle taşıyor; form hemen altından başlıyor.
@@ -1211,3 +1197,40 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 .scard .scard-adres a:hover{text-decoration-color:var(--forest);}
 .iletisim-kanallar-acik a.adres-bag{line-height:1.5;}
 @media(max-width:680px){.iletisim-kanallar-acik a.adres-bag{text-align:left;}}
+
+/* Uygun zaman listesi: seçilen metin kadar genişler (field-sizing
+   desteklemeyen tarayıcıda en uzun seçenek kadar, satırı taşmadan). */
+.iform-bosluk select#if-zaman{width:auto;}
+/* Not bölümü: kapalıyken tek satırlık, altı çizili bir davet */
+.iform-not summary{display:inline-flex;align-items:center;gap:8px;min-height:44px;cursor:pointer;list-style:none;
+  font-size:15px;font-weight:700;color:var(--forest);text-decoration:underline;text-underline-offset:4px;
+  text-decoration-color:rgba(94,122,106,.45);}
+.iform-not summary::-webkit-details-marker{display:none;}
+.iform-not summary::before{content:"+";display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;
+  border:1.5px solid var(--sage-dark);font-size:16px;line-height:1;text-decoration:none;}
+.iform-not[open] summary::before{content:"–";}
+.iform-not summary:hover{text-decoration-color:var(--forest);}
+.iform-not summary:focus-visible{outline:3px solid var(--sage);outline-offset:3px;border-radius:4px;}
+.iform-not textarea{margin-top:4px;}
+/* Telefonda: cümle satırları daha sık; iletişim kartında e-posta ve
+   adres dar ekranda harf ortasından bölünmesin diye biraz küçük. */
+@media(max-width:480px){
+  .iform-kart .iform-cumle{line-height:1.85;}
+  .iletisim-kanallar-acik a{font-size:15px;}
+  .iletisim-kanallar-acik a[href^="mailto:"]{word-break:normal;overflow-wrap:normal;}
+}
+
+/* Telefon ya da e-posta: "birini yazmanız yeterli" notu cümlenin hemen altında */
+.iform-kart .iform-ulasim{margin:2px 0 0;}
+
+/* Blog yazısı: telefonda sabit "Ön görüşme talep edin" düğmesi.
+   Belirme efekti yok (tasarım ilkesi): koşul sağlanınca görünür. */
+.yazi-sabit-cta{display:none;}
+#on-gorusme{scroll-margin-top:84px;}
+@media(max-width:768px){
+  .yazi-sabit-cta:not([hidden]){display:flex;align-items:center;justify-content:center;position:fixed;z-index:35;
+    left:16px;right:16px;bottom:calc(14px + env(safe-area-inset-bottom));min-height:52px;border-radius:999px;
+    background:var(--forest);color:#fff;font-weight:700;font-size:16px;text-decoration:none;
+    box-shadow:0 10px 28px rgba(32,54,42,.28),0 0 0 1px rgba(245,241,233,.18);}
+  .yazi-sabit-cta:focus-visible{outline:3px solid var(--sage);outline-offset:3px;}
+}

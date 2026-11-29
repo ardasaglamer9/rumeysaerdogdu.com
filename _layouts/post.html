@@ -52,13 +52,34 @@ layout: default
     {% endif %}
 
     {%- comment -%} Yazıyı bitiren okuru başka sayfaya göndermeden form burada. {%- endcomment -%}
-    <div class="cta-box">
+    <div class="cta-box" id="on-gorusme">
       <h2>Birlikte bakmak ister misiniz?</h2>
       <p>Yetişkinlerle online ve yüz yüze çalışıyorum. Her görüşme süreci kısa bir ön görüşmeyle başlıyor; aşağıdaki formla ön görüşme talep edebilirsiniz.</p>
       <div class="iform-kart">
         {% include iletisim-formu.html sade=true %}
       </div>
     </div>
+
+    {%- comment -%}
+      Telefonda sabit buton: yazıyı okuyan kişi, sayfanın sonundaki forma
+      inmeden ön görüşme talep edebilsin. Biraz okuduktan sonra görünür,
+      form ekrana girince ve formu geçince kaybolur. Masaüstünde yok.
+    {%- endcomment %}
+    <a href="#on-gorusme" class="yazi-sabit-cta" hidden>Ön görüşme talep edin</a>
+    <script>
+    (function(){
+      var b = document.querySelector('.yazi-sabit-cta'), k = document.getElementById('on-gorusme');
+      if(!b || !k) return;
+      var bekliyor = false;
+      function guncelle(){
+        bekliyor = false;
+        b.hidden = !(window.scrollY > 500 && k.getBoundingClientRect().top > window.innerHeight);
+      }
+      window.addEventListener('scroll', function(){ if(!bekliyor){ bekliyor = true; requestAnimationFrame(guncelle); } }, { passive: true });
+      window.addEventListener('resize', guncelle);
+      guncelle();
+    })();
+    </script>
 
     {%- comment -%} Önce aynı category_name'deki yazılar, sonra en yeni diğerleri (site.posts zaten yeniden eskiye sıralı). {%- endcomment -%}
     {% assign others = site.posts | where_exp: "p", "p.url != page.url" %}

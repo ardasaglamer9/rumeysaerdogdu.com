@@ -3,6 +3,9 @@
   form_action boşsa gönderim, ziyaretçinin e-posta uygulamasını dolu bir
   taslakla açar; doluysa mesaj o servise gönderilir.
   Bilerek az alan var: sağlık bilgisi istenmez (KVKK, özel nitelikli veri).
+  Zorunlu: ad ve telefon ya da e-postadan en az biri (Rümeysa ikisinden
+  biriyle dönüyor). Telefon formdan kaldırılmasın; tercih edilen yol.
+  E-posta yazılırsa gelen e-postada "yanıtla" ziyaretçiye gider.
   Alan adları (name, email, message, subject, from_name, botcheck)
   Web3Forms'un tanıdığı adlar; e-postaya "yanıtla" denince ziyaretçinin
   adresine gider. Bot tuzağı botcheck: işaretliyse servis mesajı atar.
@@ -39,15 +42,17 @@
     Merhaba, ben
     <span class="iform-bosluk"><label class="gorunmez" for="if-ad">Adınız</label><input id="if-ad" name="name" type="text" autocomplete="name" required maxlength="80" placeholder="adım ve soyadım" data-hata="if-ad-h"></span>.
     <span class="iform-satir-blok">Sizinle bir ön görüşme yapmak istiyorum.</span>
+    <span class="iform-satir-blok">Telefonum:
+    <span class="iform-bosluk"><label class="gorunmez" for="if-tel">Telefon numaranız</label><input id="if-tel" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="05xx xxx xx xx" aria-describedby="if-ulasim-y" data-hata="if-tel-h"></span></span>
     <span class="iform-satir-blok">E-posta adresim:
-    <span class="iform-bosluk iform-genis"><label class="gorunmez" for="if-eposta">E-posta adresiniz</label><input id="if-eposta" name="email" type="email" autocomplete="email" inputmode="email" required maxlength="120" placeholder="ornek@eposta.com" data-hata="if-eposta-h"></span></span>
+    <span class="iform-bosluk iform-genis"><label class="gorunmez" for="if-eposta">E-posta adresiniz</label><input id="if-eposta" name="email" type="email" autocomplete="email" inputmode="email" maxlength="120" placeholder="ornek@eposta.com" aria-describedby="if-ulasim-y" data-hata="if-eposta-h"></span></span>
   </p>
+  <p class="iform-yardim iform-ulasim" id="if-ulasim-y">Telefon ya da e-postadan birini yazmanız yeterli.</p>
   <p class="iform-hata" id="if-ad-h" hidden>Size nasıl hitap edeceğimi bilmek için adınızı yazar mısınız?</p>
-  <p class="iform-hata" id="if-eposta-h" hidden>Size dönüş yapabilmem için geçerli bir e-posta adresine ihtiyacım var.</p>
+  <p class="iform-hata" id="if-tel-h" hidden>Telefon numarası eksik görünüyor; örneğin 0532 123 45 67.</p>
+  <p class="iform-hata" id="if-eposta-h" hidden>E-posta adresi eksik görünüyor.</p>
 
   <p class="iform-cumle iform-cumle-ek">
-    Telefonum <span class="iform-istege">(isteğe bağlı)</span>:
-    <span class="iform-bosluk"><label class="gorunmez" for="if-tel">Telefon numaranız (isteğe bağlı)</label><input id="if-tel" name="phone" type="tel" autocomplete="tel" inputmode="tel" maxlength="30" placeholder="05xx xxx xx xx"></span>
     <span class="iform-satir-blok">Görüşme için tercihim:
     <span class="iform-bosluk"><label class="gorunmez" for="if-tercih">Görüşme tercihiniz (isteğe bağlı)</label><select id="if-tercih" name="tercih">
       <option value="">seçin</option>
@@ -55,30 +60,29 @@
       <option value="Online">online</option>
       <option value="Henüz karar vermedim">henüz karar vermedim</option>
     </select></span></span>
+    {%- comment -%} Aralıklar Rümeysa'nın çalışma saatlerine göre değiştirilebilir. {%- endcomment %}
+    <span class="iform-satir-blok">Ön görüşme için uygun zamanım:
+    <span class="iform-bosluk"><label class="gorunmez" for="if-zaman">Ön görüşme için uygun zamanınız (isteğe bağlı)</label><select id="if-zaman" name="uygun_zaman">
+      <option value="">seçin</option>
+      <option value="Hafta içi sabah (09.00–12.00)">hafta içi sabah (09–12)</option>
+      <option value="Hafta içi öğleden sonra (12.00–17.00)">hafta içi öğleden sonra (12–17)</option>
+      <option value="Hafta içi akşam (17.00–20.00)">hafta içi akşam (17–20)</option>
+      <option value="Hafta sonu">hafta sonu</option>
+      <option value="Fark etmez">fark etmez</option>
+    </select></span></span>
   </p>
 
-  {%- comment -%}
-    Uygun zamanlar: birden çok seçilebilir. Kutuların kendi adı yok;
-    gönderimde seçilenler tek bir "uygun_zamanlar" alanında virgülle
-    birleştirilir (servise tek satır gider). Aralıklar Rümeysa'nın
-    çalışma saatlerine göre değiştirilebilir.
-  {%- endcomment -%}
-  <fieldset class="iform-zaman">
-    <legend>Ön görüşme için uygun olduğum zamanlar <span class="iform-istege">(isteğe bağlı, birden çok seçebilirsiniz)</span></legend>
-    <div class="iform-zaman-secenek">
-      <label><input type="checkbox" data-zaman value="Hafta içi sabah (09.00–12.00)"><span>Hafta içi sabah <small>09.00–12.00</small></span></label>
-      <label><input type="checkbox" data-zaman value="Hafta içi öğleden sonra (12.00–17.00)"><span>Hafta içi öğleden sonra <small>12.00–17.00</small></span></label>
-      <label><input type="checkbox" data-zaman value="Hafta içi akşam (17.00–20.00)"><span>Hafta içi akşam <small>17.00–20.00</small></span></label>
-      <label><input type="checkbox" data-zaman value="Hafta sonu"><span>Hafta sonu</span></label>
-    </div>
-    <input type="hidden" name="uygun_zamanlar" value="">
-  </fieldset>
 
-  <div class="iform-not">
-    <label for="if-mesaj">Kısa bir not <span class="iform-istege">isteğe bağlı</span></label>
+  {%- comment -%}
+    Not alanı kapalı başlar: isteğe bağlı bir alanın formu uzatmaması için.
+    Açılınca yazma alanına odaklanılır.
+  {%- endcomment %}
+  <details class="iform-not">
+    <summary>Kısa bir not eklemek isterseniz</summary>
+    <label class="gorunmez" for="if-mesaj">Kısa bir not (isteğe bağlı)</label>
     <textarea id="if-mesaj" name="message" rows="2" maxlength="1500" aria-describedby="if-mesaj-y"></textarea>
     <p class="iform-yardim" id="if-mesaj-y">Sağlık bilgisi ya da ayrıntı paylaşmanız gerekmiyor; bunları görüşmede konuşabiliriz.</p>
-  </div>
+  </details>
 
   <div class="iform-onay">
     <label class="iform-kutu">
@@ -95,7 +99,7 @@
 
 <div class="iform-sonuc" id="iform-sonuc" tabindex="-1" hidden>
   <h2>Teşekkür ederim</h2>
-  <p class="iform-sonuc-metin">Ön görüşme talebiniz bana ulaştı. Ön görüşmemizi planlamak için en kısa sürede e-postayla size dönüş yapacağım; birkaç gün içinde bir yanıt görmezseniz Spam klasörüne de bakmanızı rica ederim.</p>
+  <p class="iform-sonuc-metin">Ön görüşme talebiniz bana ulaştı. Ön görüşmemizi planlamak için en kısa sürede size dönüş yapacağım.</p>
 </div>
 
 <script>
@@ -113,30 +117,52 @@
   // "adınızı yazar mısınız?" diye okurdu.
   function hata(alan, goster){
     var id = alan.getAttribute('data-hata'), h = document.getElementById(id);
+    var yardim = alan.getAttribute('data-yardim');
+    if(yardim === null){ yardim = alan.getAttribute('aria-describedby') || ''; alan.setAttribute('data-yardim', yardim); }
     if(h) h.hidden = !goster;
-    if(goster) alan.setAttribute('aria-describedby', id); else alan.removeAttribute('aria-describedby');
+    var bagli = ((goster ? id + ' ' : '') + yardim).trim();
+    if(bagli) alan.setAttribute('aria-describedby', bagli); else alan.removeAttribute('aria-describedby');
     alan.setAttribute('aria-invalid', goster ? 'true' : 'false');
     return goster;
   }
   function gecersiz(alan){
+    var v = alan.value.trim();
     if(alan.type === 'checkbox') return !alan.checked;
-    if(alan.type === 'email') return !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(alan.value.trim());
-    return !alan.value.trim();
+    if(alan.type === 'email') return v !== '' && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);  // isteğe bağlı
+    if(alan.type === 'tel'){ var n = v.replace(/\D/g, '').length; return v !== '' && (n < 10 || n > 13); }  // isteğe bağlı
+    return !v;
+  }
+  // Telefon ve e-posta: ikisi de boşsa telefon alanında "birini yazın"
+  // uyarısı çıkar; doluysa her biri kendi biçimine göre denetlenir.
+  var tel = f.elements.phone, ep = f.elements.email, telH = document.getElementById('if-tel-h');
+  var telMetin = telH.textContent;
+  function ulasim(){
+    var ikisiBos = !tel.value.trim() && !ep.value.trim();
+    telH.textContent = ikisiBos ? 'Size dönüş yapabilmem için telefon numaranızı ya da e-posta adresinizi yazar mısınız?' : telMetin;
+    var t = hata(tel, ikisiBos || gecersiz(tel));
+    var m = hata(ep, !ikisiBos && gecersiz(ep));
+    if(ikisiBos) ep.setAttribute('aria-invalid', 'true');
+    return t ? tel : (m ? ep : null);
   }
   function denetle(){
     var ilk = null;
-    [f.elements.name, f.elements.email, document.getElementById('if-onay')].forEach(function(a){
-      if(hata(a, gecersiz(a))) ilk = ilk || a;
-    });
+    if(hata(f.elements.name, gecersiz(f.elements.name))) ilk = f.elements.name;
+    var u = ulasim(); ilk = ilk || u;
+    var onay = document.getElementById('if-onay');
+    if(hata(onay, gecersiz(onay))) ilk = ilk || onay;
     if(ilk) ilk.focus();
     return !ilk;
   }
   // Hata mesajı, alan düzeltildiği anda kalkar. Yalnızca o alan denetlenir;
   // tüm formu denetlemek odağı yazılan alandan başka alana kaydırıyordu.
-  ['name','email'].forEach(function(n){
-    f.elements[n].addEventListener('input', function(){ if(this.getAttribute('aria-invalid')==='true') hata(this, gecersiz(this)); });
+  f.elements.name.addEventListener('input', function(){ if(this.getAttribute('aria-invalid')==='true') hata(this, gecersiz(this)); });
+  [tel, ep].forEach(function(a){
+    a.addEventListener('input', function(){ if(tel.getAttribute('aria-invalid')==='true' || ep.getAttribute('aria-invalid')==='true') ulasim(); });
   });
   document.getElementById('if-onay').addEventListener('change', function(){ if(this.getAttribute('aria-invalid')==='true') hata(this, gecersiz(this)); });
+  // Not bölümü açılınca yazma alanına geçilir.
+  var notAc = f.querySelector('.iform-not');
+  notAc.addEventListener('toggle', function(){ if(notAc.open) f.elements.message.focus(); });
   // Mesaj kutusu iki satırla başlar, yazdıkça büyür.
   var mesaj = f.elements.message;
   mesaj.addEventListener('input', function(){
@@ -158,15 +184,14 @@
     if(!denetle()) return;
 
     var tercih = f.elements.tercih.value;
-    var zamanlar = [].map.call(f.querySelectorAll('input[data-zaman]:checked'), function(k){ return k.value; }).join(', ');
-    f.elements.uygun_zamanlar.value = zamanlar;
+    var zaman = f.elements.uygun_zaman.value;
     if(!servis){
       // Servis yok: ziyaretçinin e-posta uygulamasında dolu bir taslak açılır.
       var govde = 'Sizinle bir ön görüşme yapmak istiyorum.\n\nAd: ' + f.elements.name.value.trim() +
-        '\nE-posta: ' + f.elements.email.value.trim() +
         (f.elements.phone.value.trim() ? '\nTelefon: ' + f.elements.phone.value.trim() : '') +
+        (f.elements.email.value.trim() ? '\nE-posta: ' + f.elements.email.value.trim() : '') +
         (tercih ? '\nGörüşme tercihi: ' + tercih : '') +
-        (zamanlar ? '\nUygun zamanlar: ' + zamanlar : '') +
+        (zaman ? '\nUygun zaman: ' + zaman : '') +
         (f.elements.message.value.trim() ? '\n\n' + f.elements.message.value.trim() : '');
       location.href = 'mailto:' + eposta + '?subject=' + encodeURIComponent('Ön görüşme talebi') +
         '&body=' + encodeURIComponent(govde);
@@ -175,7 +200,10 @@
     }
 
     gonder.disabled = true; gonder.setAttribute('aria-busy','true');
-    fetch(servis, { method:'POST', body:new FormData(f), headers:{ 'Accept':'application/json' } })
+    // E-posta boşsa hiç gönderilmez: servis boş adresi geçersiz sayabilir.
+    var veri = new FormData(f);
+    if(!f.elements.email.value.trim()) veri.delete('email');
+    fetch(servis, { method:'POST', body:veri, headers:{ 'Accept':'application/json' } })
       .then(function(r){ if(!r.ok) throw new Error(r.status); bitti(); })
       .catch(function(){
         durum.textContent = 'Talebiniz şu an gönderilemedi. Dilerseniz doğrudan ' + eposta + ' adresine yazabilirsiniz.';

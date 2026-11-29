@@ -88,6 +88,7 @@ Sayılan tıklamalar (servis panelinde "Events" ya da "Goals" altında):
 | `eposta-tik` | E-posta adresine tıklandı |
 | `instagram-tik` | Instagram bağlantısına tıklandı |
 | `hero-on-gorusme` | Ana sayfadaki "Ön görüşme talep edin" düğmesi |
+| `yazi-sabit-buton` | Blog yazılarında telefonda sabit duran "Ön görüşme talep edin" düğmesi |
 | `menu-iletisim` | Menüdeki "İletişim" düğmesi |
 
 Plausible'da bunların panelde görünmesi için **Goals → Add goal → Custom event**
