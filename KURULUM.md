@@ -121,8 +121,9 @@ keywords: "anahtar, kelimeler"
 category_name: "Kaygı"
 thumb: sarmal          # kart deseni: halkalar, sarmal, dugum veya dalga (yazmazsanız yaprak çıkar)
 thumb_color: t2        # kart rengi: t1 yeşil, t2 altın, t3 lila, t4 kiremit (yazmazsanız sırayla)
-image: "/gorsel.jpg"   # yazı başında görünecek fotoğraf; dosyayı kök klasöre koyun (1280x720 önerilir)
-image_alt: "Tarif"     # görselin kısa sözlü tarifi
+cover: "/assets/blog/yazi-adi/kapak.jpg"   # başlığın arkasındaki kapak fotoğrafı (1600x900)
+cover_alt: "Tarif"
+paylasim: "/assets/blog/yazi-adi/paylasim.jpg"   # bağlantı paylaşılınca çıkan görsel (1200x630)
 permalink: /yazi-adi/
 excerpt_text: "Blog listesindeki kartta görünecek kısa özet."
 summary: "Yazının başındaki Özet kutusunda görünecek metin."
@@ -146,6 +147,8 @@ Sonra dosyayı commit + push edin. Otomatik olarak:
 - İçindekiler tablosu `##` başlıklarından oluşturulur
 - İlgili yazılar bölümü güncellenir
 - Tüm SEO etiketleri ve yapısal veri üretilir
+
+**İleri tarihli yazılar:** Dosya adındaki tarih ileride olan yazı (ör. `2026-12-15-...md`) o güne kadar sitede görünmez. Her salı sabah 09:00'da GitHub kendiliğinden siteyi yeniden derler ve tarihi gelen yazıları yayına alır (`.github/workflows/haftalik-yayin.yml`). Salı dışında bir gün yayınlamak için: GitHub → depo → **Actions** → **Haftalık yayın** → **Run workflow**.
 
 ## Dikkat
 

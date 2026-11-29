@@ -78,8 +78,11 @@ keywords: "anahtar, kelimeler"
 category_name: "Şema Terapi"        # kart etiketi / breadcrumb
 thumb: sarmal                       # blog kartı deseni: halkalar | sarmal | dugum | dalga (boşsa yaprak)
 thumb_color: t2                     # kart zemini: t1 yeşil | t2 altın | t3 lila | t4 kiremit (boşsa sırayla)
-image: "/gorsel-adi.jpg"            # yazı başı görseli, 1280x720, kökte (opsiyonel; paylaşım kartında da kullanılır)
-image_alt: "Görselin kısa tarifi"   # görsel varsa erişilebilirlik için
+cover: "/assets/blog/yazi-adi/kapak.jpg"     # kapak fotoğrafı, 1600x900; başlığın arkasında marka gradyanıyla görünür
+cover_alt: "Fotoğrafın kısa tarifi"
+paylasim: "/assets/blog/yazi-adi/paylasim.jpg" # 1200x630, başlık gömülü; WhatsApp/Instagram önizlemesi
+image: "/gorsel-adi.jpg"            # (eski, opsiyonel) yazı başında ayrı bir görsel, 1280x720
+image_alt: "Görselin kısa tarifi"
 permalink: /yazi-adi/               # adres — .html'siz
 last_modified_at: 2026-12-01         # yazı sonradan güncellendiyse (opsiyonel; yapısal veride "güncellenme" tarihi olur)
 excerpt_text: "Blog listesindeki kartta görünecek kısa özet."
@@ -94,7 +97,12 @@ faq:
 Metin...
 ```
 
+Yazı içi fotoğraflar (her yazıda en az 4): `assets/blog/<yazi-adi>/1.jpg`…`4.jpg` (1200x800), metinde bir bölümün ilk paragrafından sonra, önünde ve ardında boş satırla:
+`{% include gorsel.html src="/assets/blog/yazi-adi/1.jpg" alt="Kısa tarif" %}`. Fotoğraflar Unsplash'ten (lisansı ticari kullanıma izin verir); kaynak bağlantıları `_data/fotograflar.yml`'de. Sıkıntıyı dramatize eden (başını tutan, ağlayan kişi) ya da beden teşhir eden kareler seçme; sakin, gündelik, doğadan ve nesnelerden kareler sitenin tonuna uyuyor. Paylaşım görseli `reels-kapagi` becerisindeki yöntemle üretilir.
+
 Otomatik olan (elle yapma): İçindekiler tablosu `##` başlıklarından üretilir, okuma süresi ve tarih hesaplanır, ilgili yazılar / blog listesi / sitemap güncellenir, S.S.S. `faq:` alanından oluşur. Yazı yayınlamak için commit + push yeterli.
+
+**İleri tarihli yayın:** Dosya adındaki tarih ileride ise yazı o gün gelene kadar sitede görünmez (GitHub Pages `future: false`). `.github/workflows/haftalik-yayin.yml` her salı 09:00'da (Türkiye) Pages derlemesini yeniden başlatır; o haftaya kadar tarihi gelen yazılar böylece push gerekmeden yayına çıkar. Takvimdeki yazılar salı tarihli olmalı; başka bir gün çıkacaksa Actions → "Haftalık yayın" → Run workflow ile elle tetiklenir. Yerelde ileri tarihli yazıları görmek için `jekyll serve --future`.
 
 ### Bir yazıyı taşıma / kaldırma
 - **Taşıma:** yazının `permalink`'ini değiştir, eski adres için `layout: redirect` kullanan bir `r-*.html` dosyası ekle (`redirect_to` yeni adrese).

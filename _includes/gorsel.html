@@ -1,0 +1,12 @@
+{%- comment -%}
+  Yazı içi fotoğraf. Kullanım (Markdown içinde, satır başında, önünde ve ardında boş satır):
+  {% include gorsel.html src="/assets/blog/yazi-adi/1.jpg" alt="Görselin kısa tarifi" %}
+  İsteğe bağlı: not="Görselin altında çıkacak kısa açıklama"
+  Fotoğrafların kaynağı _data/fotograflar.yml'de.
+{%- endcomment -%}
+<figure class="yazi-gorsel">
+<img src="{{ include.src | relative_url }}" alt="{{ include.alt }}" width="{{ include.w | default: 1200 }}" height="{{ include.h | default: 800 }}" loading="lazy" decoding="async">
+{%- if include.not %}
+<figcaption>{{ include.not }}</figcaption>
+{%- endif %}
+</figure>

@@ -6,6 +6,10 @@ keywords: "gece kaygısı, uyku öncesi anksiyete, gece anksiyetesi, geceleri ka
 category_name: "Kaygı"
 thumb: gece
 thumb_color: t3
+cover: "/assets/blog/gece-kaygisi-uyku-oncesi-anksiyete/kapak.jpg"
+cover_alt: "Loş ışıklı bir yatak odası"
+paylasim: "/assets/blog/gece-kaygisi-uyku-oncesi-anksiyete/paylasim.jpg"
+last_modified_at: 2026-11-30
 permalink: /gece-kaygisi-uyku-oncesi-anksiyete/
 excerpt_text: "Gündüz susan düşünceler gece neden yükseliyor? Uyku öncesi anksiyetenin nedenleri ve zihni yatıştıran bir gece rutini."
 summary: "Gece kaygısı, gündüzün uyaranları azaldığında zihnin sessizliği doldurmasıyla büyür. Bu yazıda gecenin kaygıyı neden güçlendirdiğini, o saatlerde yüzeye çıkan karşılanmamış ihtiyacı ve uyku öncesi zihni yatıştıran adım adım bir rutini anlatıyorum."
@@ -27,15 +31,21 @@ Birkaç sebep bir araya gelir:
 - **Yorgun zihin daha az filtreler.** Gün sonunda öz-denetim tükenmiştir; endişeler daha kolay büyür ve dönüp durur (ruminasyon).
 - **Beden ipuçlarını daha çok fark edersiniz.** Sessizlikte kalp atışınızı, nefesinizi duyarsınız; bu duyumlar kaygıyı tetikleyebilir.
 
+{% include gorsel.html src="/assets/blog/gece-kaygisi-uyku-oncesi-anksiyete/1.jpg" alt="Karanlıkta duran bir saat" %}
+
 Bu duyumların bazı gecelerde [panik atağa dönüştüğünü]({{ '/panik-atak-aninda-ne-yapmali/' | relative_url }}) fark ediyorsanız, panik atağın gerçekten zarar verip vermediğini [şu yazıda]({{ '/panik-atak-zarar-verir-mi/' | relative_url }}) ele alıyorum.
 
 ## Geceleri yüzeye çıkan aslında ne?
 Gündüz meşgulken sesini duyuramayan bir taraf, gece sahne alır: içinizdeki **kırılgan, güvende hissetmeyen çocuk tarafı.** Karanlık ve yalnızlık, onun karşılanmamış temel ihtiyaçlarını uyandırır: **güvende hissetmek, yatıştırılmak, yalnız olmadığını bilmek** (Lockwood & Perris, 2012). "Yatınca düşünceler susmuyor" dediğiniz şey, çoğu zaman bu tarafın "beni fark et, beni sakinleştir" çağrısıdır.
 
+{% include gorsel.html src="/assets/blog/gece-kaygisi-uyku-oncesi-anksiyete/2.jpg" alt="Gece gökyüzünde ay ve ışığı yanan bir pencere" %}
+
 Endişelenmek ise bir tür **baş etme çabasıdır**: zihin, olası tehlikeleri önceden çözerek güvenliği garantilemeye çalışır. Ama bu, gerçekte güvende hissettirmez; sadece uykuyu kaçırır.
 
 ## Sakinleştiren bir gece rutini
 Amaç düşünceleri zorla susturmak değil; bedene ve o korkan tarafa "artık güvendeyiz, dinlenebiliriz" mesajını vermek.
+
+{% include gorsel.html src="/assets/blog/gece-kaygisi-uyku-oncesi-anksiyete/3.jpg" alt="Komodinde yanan bir abajur ve küçük bir bitki" %}
 
 ### 1. "Endişe saati"ni gündüze taşıyın
 Yatmadan 2–3 saat önce 10 dakikalık bir "endişe defteri" tutun: aklınızı kurcalayanları yazın. Gece zihniniz bir şey hatırlattığında kendinize "bunu yarın endişe saatinde ele alacağım" deyin. Bu, endişeye sınır koyar.
@@ -56,6 +66,8 @@ O korkan tarafa sakin bir "iç yetişkin" sesiyle dönün:
 ## Ne zaman bir uzmana danışmalı?
 
 Gece kaygısı uykunuzu düzenli olarak bozuyorsa, gündüz işlevinizi etkiliyorsa ya da haftalardır sürüyorsa bir uzmandan destek alın. Uyku ve kaygı çoğu zaman birbirini besler; bilişsel davranışçı terapi ve [şema terapisi]({{ '/sema-terapi-nedir/' | relative_url }}) bu döngüyü çözmede etkili olabilir (Peeters ve ark., 2022).
+
+{% include gorsel.html src="/assets/blog/gece-kaygisi-uyku-oncesi-anksiyete/4.jpg" alt="Yatak başında sıcak ışıklı bir lamba" %}
 
 Kaygı yalnızca geceye değil güne de yayılmışsa [sürekli tetikte olma hâlini]({{ '/surekli-kaygi-hali-kronik-kaygi/' | relative_url }}), neden tekrar ettiğini ise [kaygı yazısında]({{ '/kaygi-neden-tekrar-eder/' | relative_url }}) anlatıyorum.
 

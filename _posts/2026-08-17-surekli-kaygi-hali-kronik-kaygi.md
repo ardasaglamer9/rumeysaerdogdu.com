@@ -6,6 +6,10 @@ keywords: "sürekli kaygı hali, kronik kaygı, sürekli tetikte olmak, yaygın 
 category_name: "Kaygı"
 thumb: sarmal
 thumb_color: t1
+cover: "/assets/blog/surekli-kaygi-hali-kronik-kaygi/kapak.jpg"
+cover_alt: "Kalabalık bir caddede yürüyen insanlar"
+paylasim: "/assets/blog/surekli-kaygi-hali-kronik-kaygi/paylasim.jpg"
+last_modified_at: 2026-11-30
 permalink: /surekli-kaygi-hali-kronik-kaygi/
 excerpt_text: "Ortada somut bir tehlike yokken bedenin sürekli hazırda beklemesi. Kronik kaygıyı tanımak ve yavaşlatmak üzerine."
 summary: "Kronik kaygı, ortada somut bir tehlike yokken bedenin sürekli hazırda beklemesidir; zamanla o kadar tanıdık gelir ki kişi bunu kendi karakteri sanabilir. Bu yazıda tetikte hâlin nasıl hissettirdiğini, altında yatan örüntüyü ve bedeni gün içinde indirmekten endişeye sınır koymaya uzanan yavaşlatma yollarını ele alıyorum."
@@ -26,6 +30,8 @@ Ortada somut bir tehlike yok ama bir türlü rahatlayamıyorsunuz. Omuzlarınız
 - Beden hep "açık" durumdadır: gerginlik, yorgunluk, uykusuzluk, mide-bağırsak sorunları, konsantrasyon güçlüğü.
 - Rahatlamak bile zor gelir; boş an "bir şeyi kaçırıyormuşum" hissi verir.
 
+{% include gorsel.html src="/assets/blog/surekli-kaygi-hali-kronik-kaygi/1.jpg" alt="Gece şehrin bulanık ışıkları" %}
+
 Kısa süreli kaygı bizi korur ve harekete geçirir. Ama alarm sistemi **kapanmayı unuttuğunda**, sürekli düşük yoğunluklu bir stres hâli ortaya çıkar. Bu kronik uyarılmışlık, zamanla bedene de yük bindirir (McEwen, 1998).
 
 Sürekli açık duran bu alarm, zaman zaman [ani ve yoğun bir dalgaya]({{ '/panik-atak-aninda-ne-yapmali/' | relative_url }}) da dönüşebilir. Panik atağın bedene zarar verip vermediğini [ayrı bir yazıda]({{ '/panik-atak-zarar-verir-mi/' | relative_url }}) ele alıyorum.
@@ -34,11 +40,15 @@ Sürekli açık duran bu alarm, zaman zaman [ani ve yoğun bir dalgaya]({{ '/pan
 
 Sürekli tehlike tarayan zihin, çoğu zaman erken dönemde **dünyanın güvenli olmadığını** öğrenmiş bir tarafın devam eden savunmasıdır; [şema terapisinde]({{ '/sema-terapi-nedir/' | relative_url }}) buna sıklıkla **"tehlikelere/hastalıklara karşı savunmasızlık" şeması** eşlik eder. Altta yatan karşılanmamış ihtiyaç yine tanıdıktır: **güvende, korunmuş ve yatışmış hissetmek** (Lockwood & Perris, 2012).
 
+{% include gorsel.html src="/assets/blog/surekli-kaygi-hali-kronik-kaygi/2.jpg" alt="Karanlık bir masada bir fincan" %}
+
 Endişe etmek burada bir baş etme çabasıdır: "her şeyi önceden düşünürsem kötü sürprizi engellerim." Ama bu strateji güvenlik hissi getirmez; sadece bedeni yormaya devam eder. Ayrıca kaygıyla iç içe geçen bir başka güçlük de **duyguları fark edip düzenlemekte zorlanmaktır**; araştırmalar erken dönem şemalarının duygu düzenleme güçlükleriyle yakından ilişkili olduğunu gösteriyor (Pilkington ve ark., 2024; Tariq ve ark., 2021).
 
 ## Nasıl yavaşlatılır?
 
 Amaç kaygıyı "yok etmek" değil; alarmı gerçek tehlike düzeyine geri getirmek.
+
+{% include gorsel.html src="/assets/blog/surekli-kaygi-hali-kronik-kaygi/3.jpg" alt="Ormanın içinden geçen bir patika" %}
 
 ### 1. Bedeni gün içinde düzenli olarak indirin
 Günde birkaç kez, 2 dakikalık **4-7-8 nefes** ve kısa kas gevşetme yapın. Kaygı zirveye çıkmadan, düzenli "indirme" molaları alarm eşiğini düşürür.
@@ -57,6 +67,8 @@ Bu, güvenlik ihtiyacını sürekli tarama yaparak değil, sahiplenerek karşıl
 ## Ne zaman bir uzmana danışmalı?
 
 Kaygı çoğu gününüzü kaplıyor, en az birkaç aydır sürüyor ve işinizi, ilişkilerinizi ya da uykunuzu etkiliyorsa bu, yaygın anksiyete yönünde bir işaret olabilir. Bilişsel davranışçı terapinin etkinliği güçlü kanıtlarla desteklenir (Hofmann & Smits, 2008); kökleri eskiye dayanan, "hep böyleydim" denen kaygılarda **şema terapisi** de anlamlı bir seçenek olabilir (Peeters ve ark., 2022).
+
+{% include gorsel.html src="/assets/blog/surekli-kaygi-hali-kronik-kaygi/4.jpg" alt="Gözlerini kapatıp güneşte dinlenen bir kadın" %}
 
 Bu hâlin geceleri belirginleştiğini fark ediyorsanız [gece kaygısı yazısına]({{ '/gece-kaygisi-uyku-oncesi-anksiyete/' | relative_url }}), kaygının neden tekrar ettiğini ise [kaygı yazısında]({{ '/kaygi-neden-tekrar-eder/' | relative_url }}) bulabilirsiniz.
 

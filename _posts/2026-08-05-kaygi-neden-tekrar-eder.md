@@ -6,6 +6,10 @@ keywords: "kaygı, anksiyete, kaygı neden tekrar eder, kaygıyla baş etme, ka�
 category_name: "Kaygı"
 thumb: sarmal
 thumb_color: t2
+cover: "/assets/blog/kaygi-neden-tekrar-eder/kapak.jpg"
+cover_alt: "Sisli bir orman"
+paylasim: "/assets/blog/kaygi-neden-tekrar-eder/paylasim.jpg"
+last_modified_at: 2026-11-30
 permalink: /kaygi-neden-tekrar-eder/
 excerpt_text: "Kaygı neden geçmiyor ve neden aynı temalarda tekrar ediyor? Altındaki örüntüler, kaçınmanın rolü ve kaygıyla daha esnek bir ilişki kurmak üzerine."
 summary: "Kaygı çoğu zaman tek bir olayla ilgili değildir; belirli temalarda tekrar tekrar devreye giren bir örüntünün parçasıdır. Bu yazıda kaygının ne işe yaradığını, hangi şemaların kaygıyı beslediğini, kaçınmanın ve aşırı hazırlanmanın kaygıyı nasıl sürdürdüğünü ve kaygıyla daha esnek bir ilişki kurmanın ne anlama geldiğini ele alıyorum."
@@ -26,6 +30,8 @@ faq:
 
 Kaygı, tehlikeye karşı geliştirdiğimiz çok eski bir uyum mekanizmasıdır. Beden bir tehdit sezdiğinde hazırlanır: kalp hızlanır, kaslar gerilir, dikkat daralır, nefes yüzeyselleşir. Kısa vadede bu tepki koruyucudur ve işe yarar.
 
+{% include gorsel.html src="/assets/blog/kaygi-neden-tekrar-eder/1.jpg" alt="Suya düşen bir damlanın açtığı halkalar" %}
+
 Zorlanma, bu sistem gerçek bir tehlike yokken de sık sık devreye girdiğinde başlar. O zaman kaygı bir uyarı olmaktan çıkıp, günlük hayatın içinde sürekli açık kalan bir alarma dönüşür.
 
 Buradaki ayrım önemli: kaygı bir karakter zayıflığı ya da irade eksikliği değildir. Bedeninizin sizi korumaya çalışırken fazla çalışması hâlidir.
@@ -33,6 +39,8 @@ Buradaki ayrım önemli: kaygı bir karakter zayıflığı ya da irade eksikliğ
 ## Neden hep aynı konularda tekrar eder?
 
 Kaygının rastgele dağılmadığını fark etmişsinizdir. Çoğu kişide belirli temalar öne çıkar: değerlendirilmek, hata yapmak, reddedilmek, kontrolü kaybetmek, yakınlarına bir şey olması, yalnız kalmak.
+
+{% include gorsel.html src="/assets/blog/kaygi-neden-tekrar-eder/2.jpg" alt="Yukarıdan bakınca görünen döner merdiven" %}
 
 Bu temalar tesadüf değildir. Genellikle bizim için erkenden hassas hâle gelmiş alanlarla ilgilidir.
 
@@ -70,6 +78,8 @@ Bu son maddeye şema terapide **Kopuk Korungan** modu denir. Koruyucu bir işlev
 
 Kaçınma tek yol değil. Bazı kişilerde kaygı, şemanın tam tersini kanıtlamaya çalışmakla (**aşırı telafi** ile) yönetilir: her ayrıntıyı kontrol etmek, sürekli daha çok çalışmak, asla hazırlıksız yakalanmamak.
 
+{% include gorsel.html src="/assets/blog/kaygi-neden-tekrar-eder/3.jpg" alt="Pencere kenarında oturup dışarı bakan bir kadın" %}
+
 Bu, kısa vadede sonuç verdiği için pekişir. Ancak iki bedeli olur. Birincisi, yorucudur ve sürdürülebilir değildir. İkincisi, yeterince güçlü bir aksilik yaşandığında bu telafi çöker ve altındaki duygu bütün şiddetiyle geri döner. Uzun süre "her şeyi tutan" kişilerin ani tükenmişlik yaşamasının bir sebebi budur.
 
 Bazı kişilerde ise **[teslim olma]({{ '/cocukluk-anilari-ve-bas-etme/' | relative_url }})** öne çıkar: kaygının söylediğine baştan boyun eğmek, "ben zaten yapamam" diyerek denemekten vazgeçmek ve böylece o beklentiyi doğrulamak.
@@ -79,6 +89,8 @@ Bazı kişilerde ise **[teslim olma]({{ '/cocukluk-anilari-ve-bas-etme/' | relat
 ## Kaygıyla daha esnek bir ilişki kurmak
 
 Kaygıyla çalışmak onu yok etmeye çalışmak anlamına gelmez. Amaç daha çok, kaygının içinde boğulmadan durabilmeyi öğrenmektir. Bu birkaç yönde birlikte ilerler:
+
+{% include gorsel.html src="/assets/blog/kaygi-neden-tekrar-eder/4.jpg" alt="Durgun, koyu mavi su yüzeyi" %}
 
 - **Fark etmek.** Kaygının hangi durumlarda, hangi temalarla ve hangi bedensel işaretlerle devreye girdiğini tanımak. Örüntüyü görebilmek, onun içinde kaybolmamanın ilk adımıdır.
 - **Baş etme yolunu görünür kılmak.** Kaçınma mı, aşırı hazırlanma mı, boyun eğme mi? Hangisi olduğu, neyi deneyeceğimizi de belirler.
@@ -93,7 +105,7 @@ Bu fark etme çabası, otomatik tepki ile davranış arasında küçük bir aral
 
 Bunun için "yeterince kötü" olmayı beklemek gerekmiyor. Kaygı gündelik hayatınızı daraltmaya başladığında, uykunuzu, ilişkilerinizi ya da işinizi etkilediğinde, ya da yalnızca "bu şekilde devam etmek yorucu" dediğinizde birlikte bakmak için yeterli bir sebep vardır.
 
-Psikoterapide kaygıyla çalışırken hem güncel döngülere hem de bu döngülerin nereden geldiğine birlikte bakarız. Şema terapinin genel çerçevesini [şema terapi yazısında]({{ '/sema-terapi-nedir/' | relative_url }}), ilişkilerde tekrar eden örüntüleri ise [ilişki yazısında]({{ '/iliskilerde-tekrarlayan-oruntuler/' | relative_url }}) anlatıyorum. Çalıştığım konuları [Çalışma Alanları bölümünde]({{ '/#alanlar' | relative_url }}) görebilirsiniz.
+Psikoterapide kaygıyla çalışırken hem güncel döngülere hem de bu döngülerin nereden geldiğine birlikte bakarız. Şema terapinin genel çerçevesini [şema terapi yazısında]({{ '/sema-terapi-nedir/' | relative_url }}), ilişkilerde tekrar eden örüntüleri ise [ilişki yazısında]({{ '/iliskilerde-tekrarlayan-oruntuler/' | relative_url }}) anlatıyorum. Çalıştığım konuları [Uzmanlık alanlarım bölümünde]({{ '/#alanlar' | relative_url }}) görebilirsiniz.
 
 Kaygının gün boyu süren bir zemin hâline geldiği durumları [sürekli tetikte olma yazısında]({{ '/surekli-kaygi-hali-kronik-kaygi/' | relative_url }}), geceleri belirginleşmesini [gece kaygısı yazısında]({{ '/gece-kaygisi-uyku-oncesi-anksiyete/' | relative_url }}), ani ve yoğun dalgaları ise [panik atak yazısında]({{ '/panik-atak-aninda-ne-yapmali/' | relative_url }}) ele alıyorum.
 

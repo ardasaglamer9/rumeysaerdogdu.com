@@ -10,7 +10,7 @@ layout: default
 {% assign sure = kelime | divided_by: 140 | plus: 1 %}
 
 {% capture metaline %}<time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: "%-d" }} {{ months[mi] }} {{ page.date | date: "%Y" }}</time><span>{{ sure }} dakikalık okuma</span>{% if page.last_modified_at %}<span>Güncellendi: <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: "%-d" }} {{ months[gmi] }} {{ page.last_modified_at | date: "%Y" }}</time></span>{% endif %}<span>{{ site.author.title }} {{ site.author.name }}</span>{% endcapture %}
-{% include banner.html eyebrow=page.category_name title=page.title meta=metaline %}
+{% include banner.html eyebrow=page.category_name title=page.title meta=metaline kapak=page.cover %}
 
 <div class="article-wrap">
   {% if page.image %}
@@ -54,7 +54,7 @@ layout: default
     {%- comment -%} Yazıyı bitiren okuru başka sayfaya göndermeden form burada. {%- endcomment -%}
     <div class="cta-box" id="on-gorusme">
       <h2>Birlikte bakmak ister misiniz?</h2>
-      <p>Yetişkinlerle online ve yüz yüze çalışıyorum. Her görüşme süreci kısa bir ön görüşmeyle başlıyor; aşağıdaki formla ön görüşme talep edebilirsiniz.</p>
+      <p>Okuduklarınızda kendinizden bir şeyler bulduysanız, bunun üzerine birlikte çalışabiliriz. Yetişkinlerle Çankaya'da yüz yüze ve online görüşüyorum; süreç kısa bir ön görüşmeyle başlıyor.</p>
       <div class="iform-kart">
         {% include iletisim-formu.html sade=true %}
       </div>
@@ -96,6 +96,8 @@ layout: default
       </div>
     </div>
     {% endif %}
+
+    {% if page.cover %}<p class="gorsel-kaynak">Fotoğraflar: <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>{% endif %}
 
     <div class="author">
       <div class="av"><img src="{{ site.author.photo | relative_url }}" alt="{{ site.author.title }} {{ site.author.name }}" width="132" height="132" loading="lazy" onerror="this.style.display='none';"></div>

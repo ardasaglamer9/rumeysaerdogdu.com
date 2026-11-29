@@ -6,6 +6,10 @@ keywords: "şema terapi, şema terapi nedir, erken dönem uyum bozucu şema, ba�
 category_name: "Şema Terapi"
 thumb: halkalar
 thumb_color: t1
+cover: "/assets/blog/sema-terapi-nedir/kapak.jpg"
+cover_alt: "Geniş dallı yaşlı bir ağaç"
+paylasim: "/assets/blog/sema-terapi-nedir/paylasim.jpg"
+last_modified_at: 2026-11-30
 permalink: /sema-terapi-nedir/
 excerpt_text: "Şemalar nasıl oluşur, zorlandığımızda hangi baş etme biçimleri devreye girer ve bu örüntüleri yargılamadan tanımak neye alan açar? Yaklaşımın temellerine sade bir bakış."
 summary: "Şema terapi; çocuklukta karşılanmayan temel duygusal ihtiyaçlardan doğan ve yaşam boyu tekrar eden duygu, düşünce ve davranış örüntülerini anlamaya odaklanan bütüncül bir yaklaşımdır. Bu yazıda şemaların nasıl oluştuğunu, beş temel duygusal ihtiyacı, şema alanlarını, zorlandığımızda devreye giren üç baş etme biçimini (teslim olma, kaçınma, aşırı telafi), mod kavramını ve terapi sürecinin nasıl ilerlediğini sade bir dille ele alıyorum."
@@ -26,6 +30,8 @@ faq:
 
 Bazı şeyler hayatımızda tekrar eder. Farklı ilişkilerde benzer kırılganlıklar, benzer durumlarda aynı düşünceler, tanıdık bir çaresizlik hissi. Zaman geçse de bu döngülerin sürmesi çoğu insana "bende bir sorun mu var?" dedirtir.
 
+{% include gorsel.html src="/assets/blog/sema-terapi-nedir/1.jpg" alt="Eski siyah beyaz fotoğraflarla dolu bir albümü tutan eller" %}
+
 Şema terapi bu döngülere **erken dönem uyum bozucu şema** (kısaca şema) der. Şema; kendimize ve başkalarıyla ilişkilerimize dair, çocuklukta ya da ergenlikte oluşup yaşam boyu üzerine eklenen geniş ve kapsayıcı bir örüntüdür.
 
 Şemayı yalnızca bir "düşünce kalıbı" olarak düşünmemek önemli. İçinde anılar, duygular, düşünceler ve bedensel duyumlar birlikte yer alır. Bu yüzden bir şema tetiklendiğinde önce "fark etmeyiz", çoğu zaman doğrudan hissederiz.
@@ -37,6 +43,8 @@ Bazı şeyler hayatımızda tekrar eder. Farklı ilişkilerde benzer kırılganl
 ## Şemalar nasıl oluşur?
 
 Şema terapinin temel görüşü şu: şemalar, çocuklukta **karşılanmayan temel duygusal ihtiyaçlardan** doğar. Modelde beş temel duygusal ihtiyaç tanımlanır:
+
+{% include gorsel.html src="/assets/blog/sema-terapi-nedir/2.jpg" alt="Gökyüzüne doğru sallanan bir çocuk" %}
 
 - **Güvenli bağlanma:** güvenlik, istikrar, şefkatle bakılma, kabul görme ve aidiyet
 - **Özerklik, yeterlik ve kimlik duygusu:** yaşına uygun şeyleri kendi başına yapabilmek, kendisi hakkında gerçekçi geri bildirim alabilmek
@@ -70,6 +78,8 @@ Bu alanlar tanı etiketi değildir. Zorlanmanın hangi ihtiyaç etrafında topla
 
 Bir şema tetiklendiğinde bu, o kişi için bir **tehdit** anlamına gelir: hem karşılanmamış bir ihtiyaca dokunulmuştur hem de ortaya çıkan duygu yoğundur. Canlıların tehdide verdiği üç temel yanıt vardır (**savaş, kaç, donakal**) ve şema terapideki üç baş etme biçimi tam olarak bunlara karşılık gelir:
 
+{% include gorsel.html src="/assets/blog/sema-terapi-nedir/3.jpg" alt="Birbirine dolanmış ağaç kökleri" %}
+
 - **Teslim olma (donakal).** Kişi şemaya boyun eğer; onunla savaşmaz, ondan kaçmaz. Şemanın doğru olduğunu kabul eder, acısını doğrudan ve yoğun biçimde yaşar ve farkında olmadan şemayı **doğrulayan** biçimde davranır. Böylece yetişkinlikte, şemayı oluşturan çocukluk deneyimini tekrar tekrar yaşamaya devam eder.
 - **Kaçınma (kaç).** Kişi hayatını şema hiç tetiklenmeyecek şekilde düzenlemeye çalışır. Şemayı düşünmekten, onu hatırlatan durumlardan ve uyandırdığı duygudan uzaklaşır. Duygu yüzeye çıktığında refleks olarak geri bastırılır. Bu kaçınma bazen bütün bir yaşam alanının (yakın ilişkiler ya da iş hedefleri gibi) dışında kalmakla sonuçlanır.
 - **Aşırı telafi (savaş).** Kişi şemanın tam tersi doğruymuş gibi düşünür, hisseder ve davranır. Kendini değersiz hissettiyse kusursuz olmaya, boyun eğdirildiyse hiç kimseye boyun eğmemeye çalışır. Yüzeyde kendinden emin görünür; altta ise şemanın basıncı sürer.
@@ -97,6 +107,8 @@ Baş etme modlarının önemli bir yan etkisi var: kişi bu modlardayken acı ve
 
 Süreç bir "arıza bulup düzeltme" işi değildir. Model iki geniş aşamadan oluşur.
 
+{% include gorsel.html src="/assets/blog/sema-terapi-nedir/4.jpg" alt="Masada açık bir defter ve kalem" %}
+
 **Değerlendirme ve eğitim aşaması.** Şemaların tanınması, çocukluk ve ergenlikteki kökenlerinin anlaşılması ve bunların bugünkü zorlanmalarla ilişkisinin kurulması. Bu aşamada kişi kendi baş etme biçimlerini fark etmeye ve bu biçimlerin şemayı nasıl beslediğini görmeye başlar. Yalnızca zihinsel olarak anlamak değil, duygusal olarak da deneyimlemek hedeflenir.
 
 **Değişim aşaması.** Bilişsel, yaşantısal, davranışsal ve ilişkisel yolların birlikte kullanıldığı aşama:
@@ -112,7 +124,7 @@ Bütün bu yolların ortak hedefi tektir: kişinin temel duygusal ihtiyaçların
 
 Şema terapi özellikle **uzun süredir devam eden ve tekrar eden** zorlanmalarda anlamlı bir çerçeve sunar. Süreklilik kazanmış çökkünlük ve kaygı hâlleri, özdeğerle ilgili zorlanmalar, ilişkilerde yinelenen örüntüler ya da "nedenini bilmiyorum ama hep aynı yere geliyorum" duygusu bunların arasında sayılabilir.
 
-Nasıl ilerleneceği ve hangi konularla çalışılacağı kişiye göre değişir; en doğru cevap ilk görüşmelerde birlikte oluşur. Yaklaşımımı [Yaklaşım bölümünde]({{ '/#yaklasim' | relative_url }}), çalıştığım konuları ise [Çalışma Alanları'nda]({{ '/#alanlar' | relative_url }}) bulabilirsiniz.
+Nasıl ilerleneceği ve hangi konularla çalışılacağı kişiye göre değişir; en doğru cevap ilk görüşmelerde birlikte oluşur. Yaklaşımımı [Yaklaşım bölümünde]({{ '/#yaklasim' | relative_url }}), çalıştığım konuları ise [Uzmanlık alanlarım bölümünde]({{ '/#alanlar' | relative_url }}) bulabilirsiniz.
 
 Kaygının bu çerçevede nasıl ele alındığını [kaygı yazısında]({{ '/kaygi-neden-tekrar-eder/' | relative_url }}), ilişkilerdeki tekrarları ise [ilişki örüntüleri yazısında]({{ '/iliskilerde-tekrarlayan-oruntuler/' | relative_url }}) anlatıyorum. Baş etme biçimlerinin çocukluk anılarını nasıl hatırladığımızla ilişkisine ise [tez çalışmamı anlattığım yazıda]({{ '/cocukluk-anilari-ve-bas-etme/' | relative_url }}) bakıyorum. Kaygının süreklilik kazanmış hâlini [sürekli tetikte olma yazısında]({{ '/surekli-kaygi-hali-kronik-kaygi/' | relative_url }}), panik atağı ise [panik atak yazısında]({{ '/panik-atak-aninda-ne-yapmali/' | relative_url }}) ele alıyorum.
 

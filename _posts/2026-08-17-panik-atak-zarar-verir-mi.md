@@ -6,6 +6,10 @@ keywords: "panik atak zarar verir mi, panik atak zararlı mı, panik atak bayıl
 category_name: "Panik Atak"
 thumb: nabiz
 thumb_color: t4
+cover: "/assets/blog/panik-atak-zarar-verir-mi/kapak.jpg"
+cover_alt: "Bulutların arasından ovaya düşen ışık"
+paylasim: "/assets/blog/panik-atak-zarar-verir-mi/paylasim.jpg"
+last_modified_at: 2026-11-30
 permalink: /panik-atak-zarar-verir-mi/
 excerpt_text: "Ölür müyüm, bayılır mıyım, delirir miyim? Panik atakla ilgili en çok korkulan yedi soruya sakin cevaplar."
 summary: "Panik atak sırasında akla gelen korkular gerçek hissettirir ama bedenin doğal alarm tepkisinden kaynaklanır. Bu yazıda ölüm, bayılma, kontrolü kaybetme ve kalıcı zarar gibi en çok korkulan yedi soruyu tek tek ele alıp sakin ve kanıta dayalı cevaplar veriyorum."
@@ -19,12 +23,16 @@ Panik atağı korkutan şey çoğu zaman atağın kendisi değil, atak sırasın
 
 Panik atak, bedendeki normal duyumların (çarpıntı, nefes değişimi) **"felaket geliyor"** diye yorumlanmasıyla büyür (Clark, 1986). Yani korkularınız mantıksız değil; bedeniniz gerçekten alarm veriyor. Ama o alarmın işaret ettiği "tehlike" gerçek bir tehlike değil, yanlış okunmuş bir duyumdur. Aşağıdaki cevaplar tam da bu yanlış okumayı düzeltmek için.
 
+{% include gorsel.html src="/assets/blog/panik-atak-zarar-verir-mi/1.jpg" alt="Koyu fırtına bulutları" %}
+
 Atak tam şu anda oluyorsa, o an uygulayabileceğiniz dört adımı [panik atak anında ne yapmalı yazısında]({{ '/panik-atak-aninda-ne-yapmali/' | relative_url }}) anlattım.
 
 ## 7 Soru, 7 Sakin Cevap
 
 **1. Panik atak sırasında ölür müyüm?**
 Hayır. Panik atak, bedenin doğal "savaş-kaç" tepkisidir; kalbinizi durdurmaz, sizi öldürmez. (Yine de göğüs belirtileri ilk kez oluyorsa ya da kola/çeneye yayılıyorsa tıbbi kontrol şart; önce güvenlik.)
+
+{% include gorsel.html src="/assets/blog/panik-atak-zarar-verir-mi/2.jpg" alt="Yükselip kırılmak üzere olan bir dalga" %}
 
 **2. Kalp krizi geçiriyor olabilir miyim?**
 Belirtiler benzeyebilir; bu yüzden tekrarlayan çarpıntılarda kalbinizi bir kez hekime kontrol ettirmek doğrudur. Kalbinizin sağlam olduğu doğrulandığında, aynı belirti geldiğinde "bu tanıdık panik, tehlikeli değil" diyebilmek atağı küçültür.
@@ -48,9 +56,13 @@ Ele geçirmesi şart değil. Panik atak, öğrenilmiş bir alarm tepkisidir ve *
 Tüm bu "ya olursa" soruları, içinizdeki çok korkmuş, güvende hissetmeyen bir tarafın sesidir: ["kırılgan çocuk" tarafı]({{ '/sema-terapi-nedir/' | relative_url }}). Karşılanmamış temel ihtiyacı yine **güvende ve korunmuş hissetmektir** (Lockwood & Perris, 2012). Bu yüzden bu korkulara verilecek en iyi yanıt, onları küçümsemek değil; sakin, güven veren bir **"iç yetişkin"** sesiyle karşılamaktır:
 > "Çok korktun. Ama bu his tehlikeli değil ve geçecek. Buradayım, güvendeyiz." (Yakın & Arntz, 2023)
 
+{% include gorsel.html src="/assets/blog/panik-atak-zarar-verir-mi/3.jpg" alt="Parkta bankta oturan biri" %}
+
 ## Ne zaman bir uzmana danışmalı?
 
 Panik ataklar tekrarlıyor, "yine olur" korkusuyla yerlerden/durumlardan [kaçınmaya]({{ '/kaygi-neden-tekrar-eder/' | relative_url }}) başladıysanız ya da yaşamınızı daraltıyorsa destek alın. Bilişsel davranışçı terapi bu alanda en yerleşik yöntemdir; şema terapisi de kökleri eskiye dayanan güvenlik kaygılarında umut verici olabilir (Peeters ve ark., 2022).
+
+{% include gorsel.html src="/assets/blog/panik-atak-zarar-verir-mi/4.jpg" alt="Bulutların arasından sızan güneş ışığı" %}
 
 ---
 

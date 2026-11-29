@@ -6,6 +6,10 @@ keywords: "panik atak anında ne yapmalı, panik atak belirtileri, panik atak ne
 category_name: "Panik Atak"
 thumb: nabiz
 thumb_color: t2
+cover: "/assets/blog/panik-atak-aninda-ne-yapmali/kapak.jpg"
+cover_alt: "Durgun, mavi bir göl"
+paylasim: "/assets/blog/panik-atak-aninda-ne-yapmali/paylasim.jpg"
+last_modified_at: 2026-11-30
 permalink: /panik-atak-aninda-ne-yapmali/
 excerpt_text: "Kalbiniz küt küt atıyor, nefesiniz yetmiyor. Panik atak korkutucudur ama tehlikeli değildir ve geçer. Anında uygulayabileceğiniz dört adım."
 summary: "Panik atak, ortada gerçek bir tehlike yokken bedenin alarm moduna geçmesidir; korkutucu hissettirir ama tehlikeli değildir. Bu yazıda panik atağın nasıl bir kısır döngüyle büyüdüğünü, altındaki karşılanmamış güvende hissetme ihtiyacını ve atak anında uygulayabileceğiniz dört adımı (topraklanma, 4-7-8 nefesi, kas gevşetme ve 5-4-3-2-1 tekniği) anlatıyorum."
@@ -30,10 +34,14 @@ Kalbiniz küt küt atıyor, nefesiniz yetmiyor, "galiba ölüyorum" ya da "kontr
 
 Panik atak, ortada gerçek bir tehlike yokken bedenin aniden "alarm" moduna geçmesidir. Kalp çarpıntısı, nefes darlığı, göğüs sıkışması, baş dönmesi, terleme ve yoğun bir korku birkaç dakika içinde tepe yapar.
 
+{% include gorsel.html src="/assets/blog/panik-atak-aninda-ne-yapmali/1.jpg" alt="Gözlerini kapatıp derin nefes alan bir kadın" %}
+
 Nedeni çoğu zaman şudur: beden küçük bir sinyali (örneğin hızlanan kalp atışı) yakalar, zihin bunu **"bir şeyler çok kötü"** diye yorumlar, bu yorum korkuyu artırır, korku bedeni daha da hızlandırır ve bir kısır döngü kurulur (Clark, 1986). İyi haber: bu döngü kendiliğinden söner. Panik atak genellikle **birkaç dakikada zirveye ulaşır, çoğunlukla 15–30 dakikada geçer.**
 
 ## Panik atağın altında ne var?
 Panik anında içinizde çok korkmuş, küçük ve çaresiz hisseden bir taraf devreye girer; [şema terapisinde]({{ '/sema-terapi-nedir/' | relative_url }}) buna **"kırılgan çocuk" tarafı** denir. O tarafın karşılanmamış temel ihtiyacı çoğu zaman aynıdır: **güvende hissetmek ve yatıştırılmak** (Lockwood & Perris, 2012).
+
+{% include gorsel.html src="/assets/blog/panik-atak-aninda-ne-yapmali/2.jpg" alt="Göğsünün üzerinde birleşen eller" %}
 
 Yani panik atak, "bende bir bozukluk var" demek değil. Çoğu zaman, uzun süredir güvende hissedememiş bir tarafın alarm zilini fazla erken ve fazla yüksek çalmasıdır. Bu yüzden aşağıdaki adımların amacı da o korkmuş tarafı **bastırmak değil, sakinleştirmek.**
 
@@ -69,11 +77,15 @@ Bu teknik, "içerideki felaket"ten "dışarıdaki gerçek an"a bir köprü kurar
 
 Bu, en çok korkulan soru. Panik atağın belirtileri (çarpıntı, göğüs sıkışması) kalp sorunlarını taklit edebilir. **Ama emin olmanın tek yolu tıbbi değerlendirmedir.** İlk kez yaşıyorsanız, göğüs ağrınız kola/çeneye yayılıyorsa ya da en ufak bir şüpheniz varsa **mutlaka acile başvurun ya da 112'yi arayın.** Panik atak tehlikesizdir; ama kalbinizi kontrol ettirmek her zaman doğru karardır.
 
+{% include gorsel.html src="/assets/blog/panik-atak-aninda-ne-yapmali/3.jpg" alt="Çimenlere basan çıplak ayaklar" %}
+
 "Kalbime bir şey olur mu, bayılır mıyım, delirir miyim" gibi soruların hepsini [panik atağın zarar verip vermediğini ele aldığım yazıda]({{ '/panik-atak-zarar-verir-mi/' | relative_url }}) tek tek yanıtlıyorum.
 
 ## Atak geçtikten sonra kendinize ne söyleyebilirsiniz?
 
 Panik geçtiğinde içinizde çok korkmuş bir taraf kalır. İyileştirici olan şey, o tarafa **sizin sakin tarafınızdan** seslenmektir (Yakın & Arntz, 2023). Yani bir bakıma kendinizin iki yanı konuşur: korkan yanınız ve onu yatıştırabilen yanınız.
+
+{% include gorsel.html src="/assets/blog/panik-atak-aninda-ne-yapmali/4.jpg" alt="Sakin bir deniz ve ufuk çizgisi" %}
 
 Sakin yanınızdan, korkan yanınıza şöyle diyebilirsiniz:
 > "Çok korktun, biliyorum. Ama yanındayım ve artık güvendeyiz. Bu his seni yönetmek zorunda değil; birlikte geçireceğiz."

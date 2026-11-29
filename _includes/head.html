@@ -33,20 +33,20 @@
 {% if page.layout == 'post' %}<meta property="article:published_time" content="{{ page.date | date: '%Y-%m-%d' }}">
 <meta property="article:modified_time" content="{{ page.last_modified_at | default: page.date | date: '%Y-%m-%d' }}">
 <meta property="article:section" content="{{ page.category_name }}">{% endif %}
-{% if page.image %}
-{%- comment -%} Sayfaya özel görsel varsa (yazı başı görselleri 1280x720) paylaşım kartında o kullanılır {%- endcomment -%}
-<meta property="og:image" content="{{ page.image | absolute_url }}">
-<meta property="og:image:width" content="1280">
-<meta property="og:image:height" content="720">
-<meta property="og:image:alt" content="{{ page.image_alt | default: page.title }}">
-{% else %}
-<meta property="og:image" content="{{ '/rumeysa-saglamer-paylasim.png' | absolute_url }}">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Klinik Psikolog Rümeysa Sağlamer, Ankara: online ve yüz yüze görüşmeler">
+{%- comment -%}
+  Paylaşım görseli sırası: paylasim (yazılarda 1200x630, başlık gömülü) →
+  image (yazı başı görseli, 1280x720) → sitenin genel paylaşım görseli.
+{%- endcomment -%}
+{% if page.paylasim %}{% assign ogimg = page.paylasim %}{% assign ogw = 1200 %}{% assign ogh = 630 %}{% assign ogalt = page.title | append: ', ' | append: site.author.title | append: ' ' | append: site.author.name %}
+{% elsif page.image %}{% assign ogimg = page.image %}{% assign ogw = 1280 %}{% assign ogh = 720 %}{% assign ogalt = page.image_alt | default: page.title %}
+{% else %}{% assign ogimg = '/rumeysa-saglamer-paylasim.png' %}{% assign ogw = 1200 %}{% assign ogh = 630 %}{% assign ogalt = "Klinik Psikolog Rümeysa Sağlamer, Ankara: online ve yüz yüze görüşmeler" %}
 {% endif %}
+<meta property="og:image" content="{{ ogimg | absolute_url }}">
+<meta property="og:image:width" content="{{ ogw }}">
+<meta property="og:image:height" content="{{ ogh }}">
+<meta property="og:image:alt" content="{{ ogalt }}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ '/rumeysa-saglamer-paylasim.png' | absolute_url }}{% endif %}">
+<meta name="twitter:image" content="{{ ogimg | absolute_url }}">
 <meta name="twitter:title" content="{% if page.url == '/' %}{{ site.home_title }}{% else %}{{ page.title }}{% endif %}">
 <meta name="twitter:description" content="{{ desc }}">
 
@@ -57,6 +57,7 @@
 <link rel="stylesheet" href="{{ fonturl }}" media="print" onload="this.media='all'">
 <noscript><link rel="stylesheet" href="{{ fonturl }}"></noscript>
 {% if page.url == "/" %}<link rel="preload" as="image" href="{{ '/rumeysa-saglamer.jpeg' | relative_url }}" fetchpriority="high">{% endif %}
+{% if page.cover %}<link rel="preload" as="image" href="{{ page.cover | relative_url }}" fetchpriority="high">{% endif %}
 {%- comment -%} ?v= derleme zamanı: push sonrası tarayıcı/CDN eski CSS'i göstermesin {%- endcomment -%}
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 
@@ -71,7 +72,7 @@
  "worksFor":{"@id":"{{ site.url }}/#practice"},
  "sameAs":["{{ site.contact.instagram_url }}"],
  "alumniOf":[{"@type":"CollegeOrUniversity","name":"Orta Doğu Teknik Üniversitesi"},{"@type":"CollegeOrUniversity","name":"Başkent Üniversitesi"}],
- "knowsAbout":["Şema terapi","Psikoterapi","Kaygı","Panik atak","Depresyon","Özdeğer ve öz-şefkat","İlişkilerde tekrarlayan örüntüler","Yetişkin psikolojisi"]},
+ "knowsAbout":["Şema terapi","Psikoterapi","Kaygı","Panik atak","Depresyon","Yeme bozuklukları","Kişilik örüntüleri","Kişilik bozuklukları","İlişki sorunları","Aile sorunları","Yetişkin psikolojisi"]},
 {"@type":["ProfessionalService","MedicalBusiness"],"@id":"{{ site.url }}/#practice",
  "name":"{{ site.author.title }} {{ site.author.name }}",
  "description":"{{ site.description }}",
@@ -101,7 +102,7 @@
  "keywords":{{ page.keywords | jsonify }},{% endif %}
  "articleSection":{{ page.category_name | jsonify }},
  "url":"{{ page.url | absolute_url }}",
- "image":{"@type":"ImageObject","url":"{% if page.image %}{{ page.image | absolute_url }}{% else %}{{ '/rumeysa-saglamer-paylasim.png' | absolute_url }}{% endif %}","width":{% if page.image %}1280{% else %}1200{% endif %},"height":{% if page.image %}720{% else %}630{% endif %}},
+ "image":{% if page.cover %}[{"@type":"ImageObject","url":"{{ page.cover | absolute_url }}","width":1600,"height":900},{"@type":"ImageObject","url":"{{ ogimg | absolute_url }}","width":{{ ogw }},"height":{{ ogh }}}]{% else %}{"@type":"ImageObject","url":"{{ ogimg | absolute_url }}","width":{{ ogw }},"height":{{ ogh }}}{% endif %},
  "mainEntityOfPage":{"@type":"WebPage","@id":"{{ page.url | absolute_url }}"},
  "author":{"@type":"Person","@id":"{{ site.url }}/#person","name":"{{ site.author.name }}","jobTitle":"{{ site.author.title }}","url":"{{ site.url }}/"},
  "publisher":{"@type":"Person","@id":"{{ site.url }}/#person","name":"{{ site.author.name }}","url":"{{ site.url }}/","image":"{{ '/rumeysa-saglamer.jpeg' | absolute_url }}"},

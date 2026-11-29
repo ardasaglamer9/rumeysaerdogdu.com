@@ -8,6 +8,10 @@ thumb: dalga
 thumb_color: t4
 image: "/psikolog-rumeysa-saglamer.jpg"
 image_alt: "Başkent Üniversitesi Klinik Psikoloji Yüksek Lisans tez kapağı"
+cover: "/assets/blog/cocukluk-anilari-ve-bas-etme/kapak.jpg"
+cover_alt: "Masaya dağılmış eski fotoğraflar"
+paylasim: "/assets/blog/cocukluk-anilari-ve-bas-etme/paylasim.jpg"
+last_modified_at: 2026-11-30
 permalink: /cocukluk-anilari-ve-bas-etme/
 excerpt_text: "Zor anıları kimimiz toparlı bir hikâye gibi, kimimiz dağınık parçalar hâlinde hatırlar. Tezimde baş etme biçimleriyle bu fark arasındaki bağa baktım."
 summary: "Yüksek lisans tezimde, şema terapinin tanımladığı baş etme biçimleriyle çocukluk anılarının nasıl hatırlandığı arasındaki ilişkiye baktım. 120 genç yetişkinle yürüttüğüm çalışmada, boyun eğerek baş etme eğilimi güçlü olan kişilerin olumsuz çocukluk anılarını daha dağınık ve bütünlüğü zayıf biçimde anlattığını gördüm. Bu yazıda çalışmanın sorusunu, yöntemini ve bulgularını sade bir dille aktarıyorum."
@@ -30,6 +34,8 @@ Peki bu fark nereden geliyor? Yüksek lisans tezimde tam olarak bu soruya baktı
 
 Kötü bir şey yaşadığımızda ya da canımız acıdığında hepimiz bir şekilde başa çıkarız. Ama yollarımız birbirinden farklıdır. [Şema terapi]({{ '/sema-terapi-nedir/' | relative_url }}) bu yolları üç ana başlıkta toplar:
 
+{% include gorsel.html src="/assets/blog/cocukluk-anilari-ve-bas-etme/1.jpg" alt="Çimenlikte koşan bir çocuk" %}
+
 - **Teslim olmak:** "Zaten hep böyle olur, benim elimden bir şey gelmez" deyip boyun eğmek, kabullenmek.
 - **Kaçınmak:** Konuyu değiştirmek, düşünmemeye çalışmak, hatta hatırlamaktan bile uzak durmak.
 - **Aşırı telafi:** Tam tersini yapmak: hiç etkilenmemiş, hep güçlüymüş gibi davranmak.
@@ -40,15 +46,21 @@ Bunların hiçbiri "kötü" değil; hepsi bir zamanlar bizi korumuş yollar. Ama
 
 Çoğumuz anılarımızı kafamızda saklı bir video gibi düşünürüz: "Ne olduysa aynen orada durur." Oysa öyle değil. Bir anıyı her hatırladığımızda onu yeniden kurarız; o günkü ruh hâlimize, ihtiyaçlarımıza, kendimize dair düşüncelerimize göre anlatı her seferinde biraz yeniden şekillenir.
 
+{% include gorsel.html src="/assets/blog/cocukluk-anilari-ve-bas-etme/2.jpg" alt="Hareketten bulanıklaşmış renkli bir görüntü" %}
+
 Ben de bu yüzden anıların ne kadar "detaylı" hatırlandığına değil, kişinin o anıyı ne kadar toparlı ve anlamlı bir hikâye hâline getirebildiğine baktım. Olayı başı sonu belli, bütünlüklü bir şekilde anlatabiliyor mu? Yoksa anlatı havada mı kalıyor, dağılıyor mu?
 
 ## Ne yaptım?
 
 18–26 yaş arası 120 genç yetişkinden, çocukluklarına ait olumsuz bir anıyı yazıyla anlatmalarını istedim. Ayrıca zorluklarla nasıl baş ettiklerini ölçen bir anket doldurdular. Sonra bu ikisi arasında bir bağ olup olmadığına baktım.
 
+{% include gorsel.html src="/assets/blog/cocukluk-anilari-ve-bas-etme/3.jpg" alt="Ahşap bir kutunun içinde eski fotoğraflar" %}
+
 ## Ne buldum?
 
 En dikkat çekici sonuç şuydu: Zor durumlar karşısında kendini ve ihtiyaçlarını geri planda tutan, olanı "değiştiremem, bana düşen katlanmak" diyerek olduğu gibi kabul eden, yani boyun eğerek baş etme eğilimi güçlü olan kişiler, o zor anıyı daha dağınık biçimde anlatıyordu: Anlatının ana fikri belirsiz kalıyor, başı sonu tam oturmuyor, olayın kişide ne bıraktığına dair bir kapanış pek bulunmuyordu.
+
+{% include gorsel.html src="/assets/blog/cocukluk-anilari-ve-bas-etme/4.jpg" alt="Masada polaroid fotoğraflar" %}
 
 Yani bir kişide "zaten hep böyle olur, kabulleneyim gitsin" tavrı ne kadar baskınsa, anı da o kadar bütünlüğü zayıf, anlamı üzerinde pek durulmamış bir hikâyeye dönüşüyordu.
 
