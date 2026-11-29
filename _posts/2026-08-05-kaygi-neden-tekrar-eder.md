@@ -1,5 +1,6 @@
 ---
 title: "Kaygı Neden Tekrar Eder? Altında Yatan Kalıplar"
+kisa_baslik: "Kaygı neden geri gelir?"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Kaygı Neden Tekrar Eder?"
 description: "Kaygı neden geçmiyor, neden hep aynı konularda tekrar ediyor? Kaçınmanın rolünü ve daha rahat bir ilişki kurmayı anlatıyorum."
 keywords: "kaygı, anksiyete, kaygı neden tekrar eder, kaygıyla baş etme, kaçınma, şema terapi, kaygı ve şema, Ankara psikolog"

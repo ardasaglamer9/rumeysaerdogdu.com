@@ -1,5 +1,7 @@
 ---
 title: "Kendime Neden Bu Kadar Acımasızım? İç Eleştirmen ve Öz-Şefkat"
+date: 2026-11-30 00:03:00 +0300
+kisa_baslik: "İçimdeki sert ses"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Kendime Neden Bu Kadar Acımasızım?"
 description: "İçinizdeki sert ses nereden geliyor? İç eleştirmeni tanımak ve kendinize daha şefkatli davranmak üzerine sade bir yazı."
 keywords: "kendime karşı çok acımasızım, iç eleştirmen, öz-şefkat, öz-şefkat nedir, öz-şefkat nasıl geliştirilir, mükemmeliyetçilik, cezalandırıcı ebeveyn modu, talepkâr ebeveyn modu, sağlıklı yetişkin, şema terapi"

@@ -1,5 +1,6 @@
 ---
 title: "Zor Çocukluk Anılarını Neden Bulanık Hatırlarız?"
+kisa_baslik: "Bulanık hatırlanan anılar"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Zor Anıları Neden Bulanık Hatırlarız?"
 description: "Başkalarına uyum sağlama eğilimi güçlendikçe zor anılar daha bulanık hatırlanabiliyor. Tezimin bulgularını anlatıyorum."
 keywords: "çocukluk anıları, otobiyografik bellek, baş etme biçimleri, teslim olma, şema terapi, anı bütünlüğü, klinik psikoloji tezi"

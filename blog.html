@@ -45,6 +45,9 @@ last_modified_at: 2026-11-30   # içerik değişince güncelle (site haritasınd
           {% include thumb-motif.html motif=post.thumb %}
           {%- endif %}
           <span class="cat">{{ post.category_name }}</span>
+          {%- if post.kisa_baslik and post.cover %}
+          <span class="kart-soz" aria-hidden="true">{{ post.kisa_baslik }}</span>
+          {%- endif %}
         </div>
         <div class="post-body">
           <div class="post-date">{{ post.date | date: "%-d" }} {{ months[mi] }} {{ post.date | date: "%Y" }}</div>

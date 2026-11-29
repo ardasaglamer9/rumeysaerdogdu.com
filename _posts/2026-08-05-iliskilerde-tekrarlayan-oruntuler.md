@@ -1,5 +1,6 @@
 ---
 title: "İlişkilerde Aynı Şeyleri Neden Tekrarlıyoruz?"
+kisa_baslik: "Hep aynı döngü mü?"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "İlişkilerde Neden Aynı Şeyleri Yaşarız?"
 description: "Neden hep benzer insanlara çekiliyor, neden aynı kırılmaları yaşıyoruz? Bu döngü nereden geliyor, nasıl fark edilir?"
 keywords: "ilişkilerde tekrarlayan örüntüler, şema kimyası, ilişki örüntüleri, aynı hataları tekrarlamak, terk edilme şeması, duygusal yoksunluk, şema terapi, Ankara psikolog"
