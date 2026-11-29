@@ -1333,3 +1333,12 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
   background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 44'%3E%3Cpath d='M20 2C7 11 7 31 20 42C33 31 33 11 20 2Z' fill='%23fff'/%3E%3C/svg%3E") no-repeat center/contain;
   transform:rotate(-24deg);}
 .card .t{padding-right:56px;}
+
+
+/* Başlık bandının alt kenarı: köşedeki lila ışık (ph-b2) ve kapak
+   fotoğrafı bandın sonunda düz bir çizgiyle kesiliyordu; altındaki
+   dalga ise düz orman yeşiliyle başlıyor. Bu katman bandın son kısmını
+   dalganın rengine yumuşakça bağlar. */
+.page-hero .ph-alt{position:absolute;left:0;right:0;bottom:0;height:140px;z-index:1;pointer-events:none;
+  background:linear-gradient(180deg,rgba(44,74,56,0) 0%,rgba(44,74,56,.85) 60%,#2C4A38 100%);}
+.page-hero-foto .ph-alt{height:170px;}
