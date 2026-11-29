@@ -8,10 +8,10 @@ keywords: "duygusal yeme neden olur, sürekli telefona bakmak, kendini meşgul t
 category_name: "Duygusal Zorlanmalar"
 thumb: sarmal
 thumb_color: t1
-cover: "/assets/blog/zor-duygudan-kacmak/kapak.jpg"
+cover: "/assets/blog/ekran-suresi-zor-duygulardan-kacis/kapak.jpg"
 cover_alt: "Karanlıkta telefonunu tutan eller"
-paylasim: "/assets/blog/zor-duygudan-kacmak/paylasim.jpg"
-permalink: /zor-duygudan-kacmak/
+paylasim: "/assets/blog/ekran-suresi-zor-duygulardan-kacis/paylasim.jpg"
+permalink: /ekran-suresi-zor-duygulardan-kacis/
 excerpt_text: "Zorlandığımız anlarda elimiz neden telefona, mutfağa ya da bitmeyen işlere gider? Bu alışkanlığın neyi koruduğuna ve yasaklamak yerine fark etmenin neye alan açtığına bakıyorum."
 summary: "Zorlandığımız anlarda elimizin otomatik olarak gittiği alışkanlıklar (ekran, yemek, bitmeyen meşguliyet) çoğu zaman o an hissetmek istemediğimiz bir duyguyu uyuşturmaya yarar. Şema terapi bu hali Kopuk Kendini Avutan Mod olarak adlandırır. Bu yazıda dinlenmek ile uyuşmak arasındaki farkı, bu tarafın sizi neyden koruduğunu, alışkanlığı yasaklamak yerine altındaki duyguyu ve ihtiyacı fark etmenin neden daha anlamlı olduğunu ve terapide bu tarafla nasıl çalıştığımızı ele alıyorum."
 faq:
@@ -39,7 +39,7 @@ Bu konuyu kısa bir videoda da anlattım: [Instagram'da izleyin](https://www.ins
 
 Zorlandığınız anlarda elinizin otomatik olarak gittiği o alışkanlık, farkında olmadan asıl meseleden uzaklaşma biçiminiz olabilir.
 
-{% include gorsel.html src="/assets/blog/zor-duygudan-kacmak/1.jpg" alt="Yatakta telefonun ışığıyla aydınlanan bir kadın" %}
+{% include gorsel.html src="/assets/blog/ekran-suresi-zor-duygulardan-kacis/1.jpg" alt="Yatakta telefonun ışığıyla aydınlanan bir kadın" %}
 
 "Otomatik" sözcüğü burada önemli. Çoğu zaman bir karar anı yoktur. "Şimdi üzüldüm, telefona bakayım" demezsiniz; telefon çoktan elinizdedir. Duygu ile davranış arasındaki mesafe o kadar kısadır ki duyguyu fark etmeye fırsat kalmaz.
 
@@ -58,7 +58,7 @@ Bu yolların bazıları kolay fark edilir, bazıları ise iyi gizlenir. Telefon 
 
 Dışarıdan bakıldığında "kafa dağıtmak" ya da "dinlenmek" gibi görünen bu davranışlar, çoğu zaman o an yüzleşmek istemediğiniz duyguları uyuşturmaya yarar.
 
-{% include gorsel.html src="/assets/blog/zor-duygudan-kacmak/2.jpg" alt="Televizyona doğru tutulan bir kumanda" %}
+{% include gorsel.html src="/assets/blog/ekran-suresi-zor-duygulardan-kacis/2.jpg" alt="Televizyona doğru tutulan bir kumanda" %}
 
 Aradaki farkı dışarıdan görmek zordur, çünkü aynı davranış ikisi de olabilir. Bir dizi bölümü bir akşam gerçekten dinlendirir, başka bir akşam yalnızca hissetmemenizi sağlar. Ayırt etmeye yardımcı olabilecek birkaç soru:
 
@@ -87,7 +87,7 @@ Bir not: mod bir tanı ya da kişilik etiketi değildir. Hemen herkesin zaman za
 
 Sergilediğiniz o davranış sorunun kendisi değil; ruhunuzun o an bildiği en iyi baş etme yoludur.
 
-{% include gorsel.html src="/assets/blog/zor-duygudan-kacmak/3.jpg" alt="Karanlıkta telefon ekranının ışığı" %}
+{% include gorsel.html src="/assets/blog/ekran-suresi-zor-duygulardan-kacis/3.jpg" alt="Karanlıkta telefon ekranının ışığı" %}
 
 Bu cümle, konuya bakışı değiştirir. "Neden kendimi tutamıyorum?" sorusunun yerine şu soru gelir: "Bu taraf beni neyle karşılaşmaktan koruyor?"
 
@@ -101,7 +101,7 @@ Bu yüzden bu tarafa kızmak yerine onu anlamaya çalışmak daha anlamlıdır. 
 
 Bu alışkanlıkları fark eden çoğu kişinin ilk tepkisi yasak koymaktır: "Artık akşamları telefona bakmayacağım", "Bir daha gece yemeyeceğim." Birkaç gün sürer, sonra zor bir an gelir ve el yine aynı yere gider. Arkasından da suçluluk gelir.
 
-{% include gorsel.html src="/assets/blog/zor-duygudan-kacmak/4.jpg" alt="Masada ekranı kapalı duran bir telefon" %}
+{% include gorsel.html src="/assets/blog/ekran-suresi-zor-duygulardan-kacis/4.jpg" alt="Masada ekranı kapalı duran bir telefon" %}
 
 Bunun anlaşılır bir sebebi var. Yasak, davranışı hedef alır; ihtiyaç ise yerinde durur. Üstelik kendimize sert davrandığımızda ortaya çıkan utanç ve yetersizlik hissi, uzaklaşmak istediğimiz duyguların ta kendisidir. Böylece döngü kendini besler.
 
