@@ -12,7 +12,7 @@ cover: "/assets/blog/anlatiyorum-ama-anlasilmiyorum/kapak.jpg"
 cover_alt: "Masada kahve fincanlarını tutarak konuşan iki kişinin elleri"
 paylasim: "/assets/blog/anlatiyorum-ama-anlasilmiyorum/paylasim.jpg"
 permalink: /anlatiyorum-ama-anlasilmiyorum/
-excerpt_text: "Yaşadıklarınızı en ince ayrıntısına kadar anlatıyor ama hala anlaşılmamış hissediyorsanız, belki anlatının dışında kalan bir şey vardır: ne hissettiğiniz."
+excerpt_text: "Yaşadıklarınızı en ince ayrıntısına kadar anlatıyor ama hâlâ anlaşılmamış hissediyorsanız, belki anlatının dışında kalan bir şey vardır: ne hissettiğiniz."
 summary: "Derdimizi uzun uzun anlattığımız halde anlaşılmamış hissetmek yaygın bir deneyimdir. Bu yazıda yakınlarımızın neden çoğu zaman öneriyle karşılık verdiğini, olanı anlatırken hissettiğimizi nasıl dışarıda bırakabildiğimizi, şema terapinin şikayet eden koruyucu mod dediği tarafın bizi neden koruduğunu ve terapide bu duvarın arkasına nasıl birlikte baktığımızı ele alıyorum."
 faq:
   - q: "Neden derdimi anlatınca daha iyi hissetmiyorum?"
@@ -27,9 +27,9 @@ faq:
     a: "Hayır. Amaç anlatmayı bırakmak değil. Yaşadıklarınız gerçek ve anlatılmaya değer. Çalışmanın yönü, olayların yanına onların sizde ne hissettirdiğini ve neye ihtiyaç duyduğunuzu da ekleyebilmektir; yani bu sefer kendinizi anlatabilmek."
 ---
 
-## Anlatıyorsunuz ama hala anlaşılmamış hissediyorsunuz
+## Anlatıyorsunuz ama hâlâ anlaşılmamış hissediyorsunuz
 
-Derdinizi anlatıyorsunuz, anlatıyorsunuz... ama hala anlaşılmamış mı hissediyorsunuz?
+Derdinizi anlatıyorsunuz, anlatıyorsunuz... ama hâlâ anlaşılmamış mı hissediyorsunuz?
 
 {% include gorsel.html src="/assets/blog/anlatiyorum-ama-anlasilmiyorum/1.jpg" alt="Birbirine uzanan ama dokunmayan iki el" %}
 
@@ -98,7 +98,7 @@ Ve bir şey daha öğrenir: olanı anlatırsanız insanlar size ilgi gösterir, 
 
 Şema terapinin [baş etme yollarına]({{ '/cocukluk-anilari-ve-bas-etme/' | relative_url }}) bakışı da böyledir: bunlar bir zamanlar işe yaramış, bizi korumuş yollardır. Bir süre bu yol sizin için de işe yaramış olabilir.
 
-Peki hala işe yarıyor mu?
+Peki hâlâ işe yarıyor mu?
 
 Bugün aynı yol sizi çoğu zaman en baştaki döngüye geri götürür. Anlatırsınız, öneri gelir, anlaşılmamış hissedersiniz, daha çok anlatırsınız. Karşınızdaki kişi ise bir süre sonra ne yapacağını bilemez; önerileri işe yaramadıkça çaresizleşir, yorulur. En yakınlarınız bile yavaş yavaş uzaklaşabilir. Bu da "kimse beni anlamıyor" duygusunu derinleştirir.
 
@@ -124,7 +124,7 @@ Bu tarafın ne zaman devreye girdiğini fark etmek, döngüyü kırmak için iht
 
 ## Terapide bu duvarın arkasına nasıl bakarız?
 
-Terapide bu tarafın sizi nasıl döngülere soktuğuna, hangi durumlarda artık işe yaramadığına beraber bakarız. Onu ortadan kaldırmaya çalışmayız; neyi koruduğunu anlamaya çalışırız. Çünkü çoğu zaman bu duvarın arkasında, bir zamanlar incinmiş ve hala görülmeyi bekleyen bir taraf vardır.
+Terapide bu tarafın sizi nasıl döngülere soktuğuna, hangi durumlarda artık işe yaramadığına beraber bakarız. Onu ortadan kaldırmaya çalışmayız; neyi koruduğunu anlamaya çalışırız. Çünkü çoğu zaman bu duvarın arkasında, bir zamanlar incinmiş ve hâlâ görülmeyi bekleyen bir taraf vardır.
 
 Sonra, anlattığınız olayların altında kalan duyguları ve ihtiyaçları yavaş yavaş yüzeye çıkarırız. Bu, kendi hızınızda ilerleyen bir süreçtir. Duyguların güvenle söylenebildiği bir ilişkiyi önce terapi odasında deneyimlemek, bunu başka ilişkilere taşımayı da kolaylaştırabilir. Ne kadar süreceği ve nasıl ilerleyeceği kişiye ve konuya göre değişir.
 
