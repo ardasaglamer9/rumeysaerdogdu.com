@@ -1402,3 +1402,30 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 .hakkimda-devam > p{animation:hdAcil .35s ease;}
 @keyframes hdAcil{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 @media(prefers-reduced-motion:reduce){.hakkimda-devam > p{animation:none;}}
+
+/* =========================================================
+   HERO — güven satırı ve daha kısa açılış (Kasım 2026)
+   Düğmenin altında üç kısa bilgi: ziyaretçinin "ne olacak, ne kadar
+   beklerim, bu kişi kim" sorularına ilk ekranda cevap. Ara nokta yok;
+   her bilgi ayrı öğe. Açılış canlandırması kısaltıldı: düğme ~0,9 sn'de
+   tam görünür (önceden ~1,5 sn).
+   ========================================================= */
+.hero-guven{list-style:none;margin:var(--sp-cta) 0 0;padding:0;
+  display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px;
+  font-size:14px;line-height:1.4;color:rgba(255,255,255,.78);
+  opacity:0;animation:fadeUp .6s ease .36s forwards;}
+.hero-guven li{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;}
+.hero-guven svg{flex:none;color:#AFC6BC;}
+@media(min-width:900px){.hero-guven{justify-content:flex-start;margin-top:28px;}}
+@media(max-width:600px){.hero-guven{font-size:13.5px;gap:8px 18px;}}
+
+.hero-portrait{animation:fadeUp .6s ease 0s forwards;}
+.hero .eyebrow{animation:fadeUp .6s ease .04s forwards;}
+.hero h1{animation:fadeUp .6s ease .1s forwards;}
+.hero p{animation:fadeUp .6s ease .18s forwards;}
+.hero .btn,.hero .hero-cta .btn{animation:fadeUp .6s ease .26s forwards;}
+.hero-link{animation:fadeUp .6s ease .3s forwards;}
+
+@media (prefers-reduced-motion:reduce){
+  .hero-guven{opacity:1 !important;transform:none !important;animation:none !important;}
+}
