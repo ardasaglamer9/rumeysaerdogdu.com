@@ -36,7 +36,8 @@ _posts/              → BLOG YAZILARI (Markdown) — dosya adı: YYYY-AA-GG-yaz
 assets/css/style.css → (kaynak stiller)
 style.css            → Kök dizindeki stil dosyası
 index.html           → Ana sayfa
-blog.html            → Blog listesi (adres: /blog/)
+blog.html            → Blog listesi (adres: /blog/), arama kutusu ve konu süzgeci
+arama.json           → Blog aramasının dizini (yazılardan otomatik üretilir, elle düzenlenmez)
 404.html             → Özel "sayfa bulunamadı"
 r-*.html             → Eski adreslerden yönlendirme dosyaları — SİLME
 sitemap.xml, robots.txt → SEO

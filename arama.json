@@ -1,0 +1,24 @@
+---
+layout: null
+permalink: /arama.json
+sitemap: false
+---
+{%- comment -%}
+  Blog sayfasındaki arama kutusunun dizini. Sayfa ilk açıldığında değil,
+  ziyaretçi arama kutusuna dokunduğunda indirilir (blog.html).
+  Uzantılı adres olduğu için site haritasına girmez.
+{%- endcomment -%}
+[
+{%- for p in site.posts %}
+  {%- capture sss %}{% for f in p.faq %}{{ f.q }} {{ f.a }} {% endfor %}{% endcapture %}
+  {
+    "url": {{ p.url | relative_url | jsonify }},
+    "baslik": {{ p.title | jsonify }},
+    "kisa": {{ p.kisa_baslik | default: "" | jsonify }},
+    "konu": {{ p.category_name | default: "" | jsonify }},
+    "anahtar": {{ p.keywords | default: "" | jsonify }},
+    "ozet": {{ p.excerpt_text | default: p.description | append: " " | append: p.summary | strip | jsonify }},
+    "metin": {{ p.content | strip_html | append: " " | append: sss | normalize_whitespace | strip | jsonify }}
+  }{% unless forloop.last %},{% endunless %}
+{%- endfor %}
+]

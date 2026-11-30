@@ -26,7 +26,8 @@ _layouts/
 _posts/              → BLOG YAZILARI buraya (Markdown)
 assets/css/style.css → Tüm stiller tek dosyada
 index.html           → Ana sayfa
-blog.html            → Blog listesi (adres: /blog/)
+blog.html            → Blog listesi (adres: /blog/), arama kutusu ve konu süzgeci
+arama.json           → Blog aramasının dizini; yeni yazı eklenince kendiliğinden güncellenir
 404.html             → Özel "sayfa bulunamadı" sayfası
 r-*.html             → Eski adreslerden yönlendirme dosyaları (silmeyin)
 sitemap.xml          → Otomatik üretilir

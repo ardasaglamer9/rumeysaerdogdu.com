@@ -1474,3 +1474,29 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 @media (prefers-reduced-motion:reduce){
   .surec-dolu,.surec-adim,.surec-yol .nokta{transition:none !important;}
 }
+
+/* =========================================================
+   Blog araması (Kasım 2026)
+   Kutu konu düğmelerinin üstünde; JS yoksa .blog-arac gizli kalır.
+   ========================================================= */
+.blog-arac[hidden],.blog-bos[hidden]{display:none;}
+.blog-ara{position:relative;max-width:560px;margin:0 0 18px;}
+.blog-ara-ikon{position:absolute;left:18px;top:50%;transform:translateY(-50%);color:var(--sage-dark);pointer-events:none;}
+.blog-ara input{width:100%;box-sizing:border-box;font:inherit;font-size:16.5px;color:var(--ink);
+  background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:14px 20px 14px 50px;
+  transition:border-color .2s,box-shadow .2s;-webkit-appearance:none;appearance:none;}
+.blog-ara input::placeholder{color:#8a948e;}
+.blog-ara input:hover{border-color:var(--sage);}
+.blog-ara input:focus{outline:none;border-color:var(--forest);box-shadow:0 0 0 4px rgba(138,163,153,.28);}
+.blog-ara input::-webkit-search-cancel-button{cursor:pointer;}
+.blog-arac .konu-suzgec{margin-bottom:14px;}
+.blog-sonuc{margin:0 0 22px;font-size:14.5px;color:var(--ink-soft);min-height:1.4em;}
+.post-ozet mark{background:rgba(216,166,76,.32);color:inherit;border-radius:3px;padding:0 1px;}
+.post-ozet.eslesme{font-style:normal;}
+.blog-bos{max-width:560px;padding:4px 0 10px;}
+.blog-bos p{font-size:17px;color:var(--ink-soft);margin:0 0 20px;}
+@media(max-width:600px){
+  .blog-ara{margin-bottom:14px;}
+  .blog-ara input{font-size:16px;padding:13px 18px 13px 46px;}
+  .blog-ara-ikon{left:16px;}
+}
