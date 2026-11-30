@@ -56,7 +56,7 @@ Form `/iletisim/` sayfasında, aydınlatma metni `/aydinlatma-metni/` adresinde.
 
 ## Ziyaret ölçümü
 
-Hazır ama **kapalı**. Açılınca çerez kullanmayan bir servis ziyaretleri ve
+**Açık** (GoatCounter, panel: `https://rumeysasaglamer.goatcounter.com`). Çerez kullanmayan bir servis ziyaretleri ve
 birkaç önemli tıklamayı sayar; çerez bandı gerekmez. Ayarı `_config.yml` →
 `analytics:` bölümünde, kodu `_includes/analytics.html` içinde.
 

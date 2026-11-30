@@ -40,7 +40,7 @@ office:
   # Haritada açma bağlantısı (gömülü harita yok: sayfayı yavaşlatır ve ziyaretçi verisini Google'a gönderir)
   maps_url: "https://www.google.com/maps/search/?api=1&query=Mustafa+Kemal+Mah.+2129.+Sk.+No%3A13+06510+%C3%87ankaya%2FAnkara"
 
-# ---- Ziyaret ölçümü (kapalı) ----
+# ---- Ziyaret ölçümü (açık: GoatCounter) ----
 # Çerezsiz bir ölçüm servisi seçilince açılır; ayrıntı KURULUM.md → "Ziyaret ölçümü".
 # provider boşken sitede hiçbir ölçüm kodu yoktur. Seçenekler:
 #   "goatcounter" → goatcounter_code: https://KOD.goatcounter.com adresindeki KOD
@@ -48,8 +48,8 @@ office:
 #   "umami"       → umami_website_id: Umami'nin verdiği "Website ID"
 # Yalnızca seçilen servisin alanını doldurmak yeterli. Bu kimlikler gizli değildir.
 analytics:
-  provider: ""
-  goatcounter_code: ""
+  provider: "goatcounter"
+  goatcounter_code: "rumeysasaglamer"
   plausible_script_id: ""
   umami_website_id: ""
 
