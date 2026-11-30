@@ -2,7 +2,7 @@
 title: "Panik Atak Zarar Verir mi? En Çok Korkulan 7 Soruya Sakin Cevaplar"
 kisa_baslik: "En çok korkulan yedi soru"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Panik Atak Zarar Verir mi? 7 Soru"
-description: "Panik atak zarar verir mi, ölür müyüm, delirir miyim? En çok korkulan 7 soruya sakin ve açık cevaplar."
+description: "Panik atak zarar verir mi, bayılır mıyım, delirir miyim? En çok korkulan 7 soruya sakin, açık ve kaynaklara dayanan cevaplar."
 keywords: "panik atak zarar verir mi, panik atak zararlı mı, panik atak bayılma, panik atakta kontrolü kaybetmek, panik atak delirme korkusu"
 category_name: "Panik Atak"
 thumb: nabiz
@@ -14,6 +14,17 @@ last_modified_at: 2026-11-30
 permalink: /panik-atak-zarar-verir-mi/
 excerpt_text: "Ölür müyüm, bayılır mıyım, delirir miyim? Panik atakla ilgili en çok korkulan yedi soruya sakin cevaplar."
 summary: "Panik atak sırasında akla gelen korkular gerçek hissettirir ama bedenin doğal alarm tepkisinden kaynaklanır. Bu yazıda ölüm, bayılma, kontrolü kaybetme ve kalıcı zarar gibi en çok korkulan yedi soruyu tek tek ele alıp sakin ve kanıta dayalı cevaplar veriyorum."
+faq:
+  - q: "Panik atak zarar verir mi?"
+    a: "Hayır. Panik atak çok rahatsız edici hissettirir ama bedene ya da beyne kalıcı bir zarar bırakmaz. Belirtiler, bedenin doğal alarm tepkisinden kaynaklanır."
+  - q: "Panik atakta bayılır mıyım?"
+    a: "Çok düşük bir ihtimal. Panik sırasında kan basıncı genellikle yükselir; bayılma ise çoğunlukla düşük tansiyonla ilişkilidir. Baş dönmesi hissi gerçektir ama genellikle bayılmaya dönüşmez."
+  - q: "Panik atak mı, kalp krizi mi, nasıl anlarım?"
+    a: "Belirtiler benzeyebilir. Bu yüzden tekrarlayan çarpıntılarda ya da yeni, alışılmadık göğüs belirtilerinde önce bir hekime başvurmak doğrudur. Kalbinizin sağlıklı olduğu doğrulandıktan sonra, aynı belirtileri tanıdık bir panik olarak karşılamak atağı küçültebilir."
+  - q: "Panik ataklar geçer mi?"
+    a: "Panik atak öğrenilmiş bir alarm tepkisidir ve öğrenilen şey değişebilir. Uygun tekniklerle ve gerektiğinde terapiyle pek çok kişi belirgin biçimde rahatlar; bu süreç kişiden kişiye değişir."
+  - q: "Panik atak için ne zaman bir uzmana başvurmalı?"
+    a: "Ataklar tekrarlıyorsa, \"yine olur\" korkusuyla bazı yerlerden ya da durumlardan kaçınmaya başladıysanız veya yaşamınız daralıyorsa destek almak iyi gelebilir."
 ---
 
 Panik atağı korkutan şey çoğu zaman atağın kendisi değil, atak sırasında aklınıza gelen **"ya bana kalıcı bir şey olursa"** düşünceleridir. Bu yazıda, panik atakla ilgili en çok korkulan 7 soruyu tek tek, sakin ve kanıta dayalı biçimde ele alıyorum.

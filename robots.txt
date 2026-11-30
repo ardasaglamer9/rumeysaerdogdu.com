@@ -4,5 +4,7 @@ permalink: /robots.txt
 ---
 User-agent: *
 Allow: /
+# Blog aramasının dizini; sayfa değil, taranmasına gerek yok
+Disallow: /arama.json
 
 Sitemap: {{ site.url }}/sitemap.xml

@@ -3,7 +3,7 @@ title: "Depresyonda mıyım, Yoksa Sadece Mutsuz muyum?"
 date: 2026-11-30 00:07:00 +0300
 kisa_baslik: "Mutsuzluk mu, depresyon mu?"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Depresyonda mıyım, Yoksa Mutsuz muyum?"
-description: "Her mutsuzluk depresyon değildir. Hangi işaretler dikkat ister, ne zaman destek almak iyi gelir?"
+description: "Her mutsuzluk depresyon değildir. Mutsuzlukla depresyon arasındaki fark, dikkat isteyen işaretler ve ne zaman destek almanın iyi gelebileceği."
 keywords: "depresyonda mıyım nasıl anlarım, depresyonda mıyım, mutsuzluk ile depresyon arasındaki fark, hiçbir şeyden zevk alamıyorum, depresyon nasıl geçer, kış depresyonu"
 category_name: "Depresyon"
 thumb: dalga
