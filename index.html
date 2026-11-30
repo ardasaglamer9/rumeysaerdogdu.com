@@ -38,12 +38,6 @@ last_modified_at: 2026-11-30   # içerik değişince güncelle (site haritasınd
         <a href="#iletisim" class="btn">Ön görüşme talep edin</a>
         <a href="#yaklasim" class="hero-link">Görüşme sürecini inceleyin</a>
       </div>
-
-      <ul class="hero-guven">
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/><path d="M12 7.5V12l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>15 dakikalık ön görüşme</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M4.5 7l7.5 5.5L19.5 7" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>2 iş günü içinde dönüş</li>
-        <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3l7 3v5.5c0 4.3-3 7.6-7 9.5-4-1.9-7-5.2-7-9.5V6l7-3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>Türk Psikologlar Derneği üyesi</li>
-      </ul>
     </div>
   </div>
 
@@ -130,17 +124,109 @@ last_modified_at: 2026-11-30   # içerik değişince güncelle (site haritasınd
       <h2 class="grad-title">Süreç birlikte nasıl ilerler?</h2>
       <p class="lead" style="margin:0 auto;">Tekrar eden duygu, düşünce ve davranışları yargılamadan anlamaya çalışırız. Süreç sizinle birlikte, sizin hızınızda ilerler.</p>
     </div>
-    <div class="steps">
-      <div class="step s0 reveal"><span class="stepglow" aria-hidden="true"></span><div class="num">01</div><h3>Tanış</h3><p>15 dakikalık bir ön görüşmeyle tanışırız. Neyle ilgili destek aradığınızı konuşur, birlikte çalışmanın size uygun olup olmadığına bakarız.</p></div>
-      <div class="arrow" aria-hidden="true"><svg width="26" height="34" viewBox="0 0 26 34" fill="none"><path d="M13 0v30M13 30l-10-10M13 30l10-10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="step s1 reveal"><span class="stepglow" aria-hidden="true"></span><div class="num">02</div><h3>Anla</h3><p>Yaşam öykünüzü, ilişkilerinizi ve şu an sizi zorlayan konuları konuşuruz.</p></div>
-      <div class="arrow" aria-hidden="true"><svg width="26" height="34" viewBox="0 0 26 34" fill="none"><path d="M13 0v30M13 30l-10-10M13 30l10-10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="step s2 reveal"><span class="stepglow" aria-hidden="true"></span><div class="num">03</div><h3>Fark et</h3><p>Tekrar eden örüntüleri ve onları besleyen şemaları birlikte fark eder, nereden geldiklerini anlamaya çalışırız.</p></div>
-      <div class="arrow" aria-hidden="true"><svg width="26" height="34" viewBox="0 0 26 34" fill="none"><path d="M13 0v30M13 30l-10-10M13 30l10-10" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      <div class="step s3 reveal"><span class="stepglow" aria-hidden="true"></span><div class="num">04</div><h3>Dönüştür</h3><p>Fark ettiğiniz örüntülerin yerine, ihtiyaçlarınıza daha iyi karşılık veren yeni yolları birlikte denemeye başlarız.</p></div>
+    <div class="surec" data-surec>
+      <div class="surec-yol" role="tablist" aria-label="Görüşme sürecinin adımları">
+        <span class="surec-ray" aria-hidden="true"><span class="surec-dolu"></span></span>
+        <button type="button" role="tab" id="surec-sekme-0" aria-controls="surec-adim-0" aria-selected="true" tabindex="0"><span class="nokta" aria-hidden="true"></span><span class="ad">Tanış</span></button>
+        <button type="button" role="tab" id="surec-sekme-1" aria-controls="surec-adim-1" aria-selected="false" tabindex="-1"><span class="nokta" aria-hidden="true"></span><span class="ad">Anla</span></button>
+        <button type="button" role="tab" id="surec-sekme-2" aria-controls="surec-adim-2" aria-selected="false" tabindex="-1"><span class="nokta" aria-hidden="true"></span><span class="ad">Fark et</span></button>
+        <button type="button" role="tab" id="surec-sekme-3" aria-controls="surec-adim-3" aria-selected="false" tabindex="-1"><span class="nokta" aria-hidden="true"></span><span class="ad">Dönüştür</span></button>
+      </div>
+      <div class="surec-paneller">
+        <div class="surec-adim etkin" role="tabpanel" id="surec-adim-0" aria-labelledby="surec-sekme-0">
+          <span class="surec-no">01</span>
+          <h3>Tanış</h3>
+          <p>15 dakikalık bir ön görüşmeyle tanışırız. Neyle ilgili destek aradığınızı konuşur, birlikte çalışmanın size uygun olup olmadığına bakarız.</p>
+        </div>
+        <div class="surec-adim" role="tabpanel" id="surec-adim-1" aria-labelledby="surec-sekme-1">
+          <span class="surec-no">02</span>
+          <h3>Anla</h3>
+          <p>Yaşam öykünüzü, ilişkilerinizi ve şu an sizi zorlayan konuları konuşuruz.</p>
+        </div>
+        <div class="surec-adim" role="tabpanel" id="surec-adim-2" aria-labelledby="surec-sekme-2">
+          <span class="surec-no">03</span>
+          <h3>Fark et</h3>
+          <p>Tekrar eden örüntüleri ve onları besleyen şemaları birlikte fark eder, nereden geldiklerini anlamaya çalışırız.</p>
+        </div>
+        <div class="surec-adim" role="tabpanel" id="surec-adim-3" aria-labelledby="surec-sekme-3">
+          <span class="surec-no">04</span>
+          <h3>Dönüştür</h3>
+          <p>Fark ettiğiniz örüntülerin yerine, ihtiyaçlarınıza daha iyi karşılık veren yeni yolları birlikte denemeye başlarız.</p>
+        </div>
+      </div>
+      <div class="surec-alt"><a href="#iletisim" class="btn surec-cta">Ön görüşme talep edin</a></div>
     </div>
   </div>
 </section>
+
+<script>
+/* Süreç bölümü: sekmeli adımlar.
+   Bölüm ekrana girince adımlar BİR KEZ kendiliğinden ilerler (adım başına 4 sn)
+   ve son adımda durur. Ziyaretçi adımların üzerine gelir, dokunur, tıklar ya da
+   klavyeyle odaklanırsa hareket hemen biter. Hareketi azaltma ayarı açıksa hiç
+   oynamaz. JS yoksa dört adım alt alta görünür. */
+(function(){
+  var k = document.querySelector('[data-surec]');
+  if(!k) return;
+  var sekmeler = [].slice.call(k.querySelectorAll('[role="tab"]'));
+  var adimlar = [].slice.call(k.querySelectorAll('[role="tabpanel"]'));
+  var dolu = k.querySelector('.surec-dolu');
+  var n = sekmeler.length, etkin = 0, zaman = null, bitti = false, SURE = 4000;
+  k.classList.add('hazir');
+
+  function goster(i, akis){
+    etkin = i;
+    sekmeler.forEach(function(s, j){
+      s.setAttribute('aria-selected', j === i ? 'true' : 'false');
+      s.tabIndex = j === i ? 0 : -1;
+      s.classList.toggle('gecildi', j < i);
+    });
+    adimlar.forEach(function(a, j){ a.classList.toggle('etkin', j === i); });
+    var ilerliyor = akis && i < n - 1;
+    dolu.style.transitionDuration = ilerliyor ? SURE + 'ms' : '';
+    dolu.style.transitionTimingFunction = ilerliyor ? 'linear' : '';
+    dolu.style.width = ((ilerliyor ? i + 1 : i) / (n - 1) * 100) + '%';
+  }
+  function dur(){
+    if(zaman){ clearTimeout(zaman); zaman = null; }
+    if(!bitti){ bitti = true; goster(etkin, false); }
+  }
+  function ilerle(){
+    if(bitti) return;
+    goster(etkin, true);
+    zaman = setTimeout(function(){
+      if(bitti) return;
+      if(etkin + 1 >= n - 1){ bitti = true; goster(n - 1, false); }
+      else { etkin++; ilerle(); }
+    }, SURE);
+  }
+
+  sekmeler.forEach(function(s, i){
+    s.addEventListener('click', function(){ dur(); goster(i, false); });
+    s.addEventListener('keydown', function(e){
+      var h = {ArrowRight: i + 1, ArrowLeft: i - 1, Home: 0, End: n - 1}[e.key];
+      if(h === undefined) return;
+      e.preventDefault();
+      h = (h + n) % n;
+      dur(); goster(h, false); sekmeler[h].focus();
+    });
+  });
+  k.querySelector('.surec-yol').addEventListener('pointerenter', dur);
+  k.addEventListener('pointerdown', dur);
+  k.addEventListener('focusin', dur);
+  document.addEventListener('visibilitychange', function(){ if(document.hidden && zaman) dur(); });
+
+  var azHareket = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(azHareket || !('IntersectionObserver' in window)){ bitti = true; return; }
+  var io = new IntersectionObserver(function(en){
+    if(!en[0].isIntersecting) return;
+    io.disconnect();
+    setTimeout(ilerle, 700);
+  }, {threshold: 0.6});
+  io.observe(k);
+})();
+</script>
+
 
 <svg class="wave" viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="margin-top:-1px;">
   <path fill="#2C4A38" d="M0,0 L1440,0 L1440,26 C1080,74 720,74 360,44 C240,34 120,36 0,50 Z"></path>

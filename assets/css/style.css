@@ -1404,21 +1404,9 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 @media(prefers-reduced-motion:reduce){.hakkimda-devam > p{animation:none;}}
 
 /* =========================================================
-   HERO — güven satırı ve daha kısa açılış (Kasım 2026)
-   Düğmenin altında üç kısa bilgi: ziyaretçinin "ne olacak, ne kadar
-   beklerim, bu kişi kim" sorularına ilk ekranda cevap. Ara nokta yok;
-   her bilgi ayrı öğe. Açılış canlandırması kısaltıldı: düğme ~0,9 sn'de
-   tam görünür (önceden ~1,5 sn).
+   HERO — daha kısa açılış (Kasım 2026)
+   Düğme ~0,9 sn'de tam görünür (önceden ~1,5 sn).
    ========================================================= */
-.hero-guven{list-style:none;margin:var(--sp-cta) 0 0;padding:0;
-  display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px;
-  font-size:14px;line-height:1.4;color:rgba(255,255,255,.78);
-  opacity:0;animation:fadeUp .6s ease .36s forwards;}
-.hero-guven li{display:inline-flex;align-items:center;gap:7px;white-space:nowrap;}
-.hero-guven svg{flex:none;color:#AFC6BC;}
-@media(min-width:900px){.hero-guven{justify-content:flex-start;margin-top:28px;}}
-@media(max-width:600px){.hero-guven{font-size:13.5px;gap:8px 18px;}}
-
 .hero-portrait{animation:fadeUp .6s ease 0s forwards;}
 .hero .eyebrow{animation:fadeUp .6s ease .04s forwards;}
 .hero h1{animation:fadeUp .6s ease .1s forwards;}
@@ -1426,6 +1414,63 @@ footer :focus-visible,.cta-box :focus-visible{outline-color:#F6EFB6;}
 .hero .btn,.hero .hero-cta .btn{animation:fadeUp .6s ease .26s forwards;}
 .hero-link{animation:fadeUp .6s ease .3s forwards;}
 
+
+/* =========================================================
+   SÜREÇ BÖLÜMÜ — sekmeli adımlar (Kasım 2026)
+   Dört kutu yerine tek bir yol: çizgi üzerinde dört nokta ve tek panel.
+   Çizginin dolgusu hero başlığının sıcak gradyanını taşır; bölümün tek
+   gösterişli öğesi o. Kendiliğinden ilerleyiş bir kez oynar (index.html'deki
+   betik). JS yoksa .hazir eklenmez ve adımlar alt alta görünür.
+   ========================================================= */
+.surec{position:relative;z-index:1;max-width:880px;margin:56px auto 0;text-align:left;}
+
+.surec-yol{position:relative;display:grid;grid-template-columns:repeat(4,1fr);}
+.surec:not(.hazir) .surec-yol{display:none;}
+.surec-ray{position:absolute;top:9.5px;left:12.5%;right:12.5%;height:3px;border-radius:2px;
+  background:rgba(255,255,255,.16);pointer-events:none;}
+.surec-dolu{display:block;height:100%;width:0;border-radius:inherit;
+  background:linear-gradient(90deg,#F6EFB6 0%,#F9D8C0 50%,#F3A9CC 100%);
+  transition:width .45s ease;}
+
+.surec-yol [role="tab"]{position:relative;display:flex;flex-direction:column;align-items:center;gap:14px;
+  background:none;border:0;padding:0 4px 6px;cursor:pointer;font:inherit;
+  color:rgba(255,255,255,.6);font-size:16px;font-weight:600;transition:color .3s;}
+.surec-yol [role="tab"]:hover{color:rgba(255,255,255,.88);}
+.surec-yol [role="tab"][aria-selected="true"]{color:#fff;}
+.surec-yol .nokta{width:22px;height:22px;border-radius:50%;box-sizing:border-box;
+  background:var(--forest);border:2px solid rgba(255,255,255,.34);
+  transition:background .35s,border-color .35s,box-shadow .35s,transform .35s;}
+.surec-yol .gecildi .nokta{background:#F6E6C4;border-color:#F6E6C4;}
+.surec-yol [aria-selected="true"] .nokta{background:#F9D8C0;border-color:#F9D8C0;
+  box-shadow:0 0 0 7px rgba(249,216,192,.16);transform:scale(1.08);}
+.surec-yol [role="tab"]:focus-visible{outline:2px solid #F9D8C0;outline-offset:6px;border-radius:12px;}
+
+.surec-paneller{display:grid;margin-top:36px;padding-top:36px;border-top:1px solid rgba(255,255,255,.12);}
+.surec-adim{grid-area:1/1;display:grid;grid-template-columns:minmax(0,240px) minmax(0,1fr);
+  grid-template-areas:"no metin" "baslik metin";column-gap:56px;align-content:start;
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .4s ease,transform .4s ease,visibility 0s linear .4s;}
+.surec-adim.etkin{opacity:1;visibility:visible;transform:none;transition-delay:0s;}
+.surec:not(.hazir) .surec-adim{grid-area:auto;opacity:1;visibility:visible;transform:none;margin-bottom:36px;}
+.surec-no{grid-area:no;font-family:'Fraunces',serif;font-size:15px;font-weight:600;color:#AFC6BC;margin-bottom:4px;}
+.surec-adim h3{grid-area:baslik;font-size:clamp(34px,4.2vw,50px);line-height:1.08;color:#fff;margin:0;letter-spacing:-0.015em;}
+.surec-adim p{grid-area:metin;font-size:19px;line-height:1.7;color:rgba(255,255,255,.86);max-width:46ch;margin:0;}
+.surec-alt{margin-top:28px;padding-left:calc(240px + 56px);}
+.sec-forest .surec-cta{
+  background:var(--cream);color:var(--forest);box-shadow:0 10px 26px rgba(0,0,0,.2);}
+.sec-forest .surec-cta:hover{background:#fff;color:var(--forest-deep);}
+
+@media(max-width:680px){
+  .surec{margin-top:40px;}
+  .surec-yol [role="tab"]{font-size:14px;gap:12px;}
+  .surec-yol .nokta{width:18px;height:18px;}
+  .surec-ray{top:7.5px;}
+  .surec-paneller{margin-top:28px;padding-top:28px;}
+  .surec-adim{grid-template-columns:1fr;grid-template-areas:"no" "baslik" "metin";}
+  .surec-alt{padding-left:0;}
+  .surec-adim h3{margin-bottom:12px;}
+  .surec-adim p{font-size:17px;}
+}
 @media (prefers-reduced-motion:reduce){
-  .hero-guven{opacity:1 !important;transform:none !important;animation:none !important;}
+  .surec-dolu,.surec-adim,.surec-yol .nokta{transition:none !important;}
 }

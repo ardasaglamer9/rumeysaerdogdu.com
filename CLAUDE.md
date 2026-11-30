@@ -165,7 +165,7 @@ Site, frontend-design rehberine göre şablon hissinden arındırıldı (Kasım 
 - Buton ve bağlantı metninin sonuna ok ekleme; buton ne olacağını söylesin ("Ön görüşme talep edin", "Ön görüşme talebimi gönder").
 - Bilgi satırlarında ara nokta (·) yerine boşluk ya da ayrı öğe kullan.
 - Sıra olmayan içeriğe 01/02/03 numarası verme (Görüşme süreci adımları sıra olduğu için numaralı).
-- Bölümlere kaydırınca belirme efekti ekleme; tek hareketli an hero'nun açılışı.
+- Bölümlere kaydırınca belirme efekti ekleme. Kendiliğinden oynayan hareket yalnızca iki yerde: hero'nun açılışı ve ana sayfadaki süreç adımlarının bir kez kendiliğinden ilerleyişi (ziyaretçi dokununca durur, hareketi azaltma ayarında oynamaz). Yenisini ekleme.
 - Gradyanlı başlıklar, hero ve renk paleti bilinçli tercih; koru.
 
 ## Genel çalışma ilkeleri
