@@ -24,6 +24,7 @@ contact:
   # Google İşletme Profili (Aralık 2026'da onaylandı). Yapısal verideki
   # sameAs'e girer; Google siteyle profili aynı işletme olarak eşleştirir.
   # /g/... kimliği profilin "Paylaş" bağlantısından çıkarıldı.
+  # Sayfalardaki adres bağlantıları da buraya gider (boşsa office.maps_url).
   google_profile_url: "https://www.google.com/search?kgmid=/g/11_0lvnx6h"
   # İletişim formu (/iletisim/). form_action boşken form, ziyaretçinin kendi
   # e-posta uygulamasını dolu bir taslakla açar; araya hiçbir servis girmez.

@@ -2,7 +2,7 @@
 title: "Panik Atak Zarar Verir mi? En Çok Korkulan 7 Soruya Sakin Cevaplar"
 kisa_baslik: "En çok korkulan yedi soru"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Panik Atak Zarar Verir mi? 7 Soru"
-description: "Panik atak zarar verir mi, bayılır mıyım, delirir miyim? En çok korkulan 7 soruya sakin, açık ve kaynaklara dayanan cevaplar."
+description: "Panik atak zarar verir mi, bayılır mıyım, kontrolü kaybeder miyim? Atak sırasında aklınızdan geçen en yaygın 7 soruya sakin ve kaynaklara dayanan cevaplar."
 keywords: "panik atak zarar verir mi, panik atak zararlı mı, panik atak bayılma, panik atakta kontrolü kaybetmek, panik atak delirme korkusu"
 category_name: "Panik Atak"
 thumb: nabiz

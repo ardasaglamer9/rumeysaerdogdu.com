@@ -2,7 +2,7 @@
 title: "Gece Neden Daha Çok Kaygılanıyoruz? Uyku Öncesi Anksiyete"
 kisa_baslik: "Gece gelen kaygı"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Gece Kaygısı: Neden Artar, Nasıl Yatışır?"
-description: "Gece kaygısı neden artar, yatmadan önce ne yapabilirsiniz? Gecenin kaygıyı neden büyüttüğü ve zihni yatıştıran adım adım bir uyku öncesi rutini."
+description: "Gün boyu iyiydiniz, başınızı yastığa koyunca zihin mi hızlandı? Gece kaygısının neden arttığını ve zihni yatıştıran küçük bir uyku öncesi rutini anlatıyorum."
 keywords: "gece kaygısı, uyku öncesi anksiyete, gece anksiyetesi, geceleri kaygı, uyuyamama kaygı, yatınca düşünceler"
 category_name: "Kaygı"
 thumb: gece

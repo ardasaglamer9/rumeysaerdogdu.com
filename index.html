@@ -102,7 +102,7 @@ last_modified_at: 2026-12-01   # içerik değişince güncelle (site haritasınd
           <div class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.7"/></svg></div>
           <h3>Yüz yüze</h3>
           <p>Çankaya'daki ofisimde, sakin bir odada görüşüyoruz.</p>
-          <p class="scard-adres"><a href="{{ site.office.maps_url }}" target="_blank" rel="noopener">{{ site.office.address }}<span class="gorunmez"> (haritada, yeni sekmede açılır)</span></a></p>
+          <p class="scard-adres"><a href="{{ site.contact.google_profile_url | default: site.office.maps_url }}" target="_blank" rel="noopener">{{ site.office.address }}<span class="gorunmez"> (Google işletme profilinde, yeni sekmede açılır)</span></a></p>
         </div>
       </div>
     </div>
