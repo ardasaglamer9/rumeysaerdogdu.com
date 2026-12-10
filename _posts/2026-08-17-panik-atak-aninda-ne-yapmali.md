@@ -2,7 +2,7 @@
 title: "Panik Atak Anında Ne Yapmalı? Uygulayabileceğiniz 4 Adım"
 kisa_baslik: "Atak anında dört adım"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Panik Atak Anında Ne Yapmalı? 4 Adım"
-description: "Panik atak anında ne yapmalı? Nefesinizi yavaşlatmak, bedeninizi gevşetmek ve şimdiye dönmek için dört adım anlatıyorum."
+description: "Panik atak anında ne yapmalı? Nefesinizi yavaşlatmak, bedeninizi gevşetmek ve şimdiye dönmek için uygulayabileceğiniz dört adımı sakin bir dille anlatıyorum."
 keywords: "panik atak anında ne yapmalı, panik atak belirtileri, panik atak nefes egzersizi, panik atak mı kalp krizi mi, panik atak kaç dakika sürer"
 category_name: "Panik Atak"
 thumb: nabiz

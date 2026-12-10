@@ -58,6 +58,13 @@ Form `/iletisim/` sayfasında, aydınlatma metni `/aydinlatma-metni/` adresinde.
 - Aydınlatma metnindeki aktarım ve saklama süresi kısımları avukat
   kontrolünden geçmeli; dosyanın başındaki yorumda listeli.
 
+## Alt bilgideki harita
+
+Ofisin Google haritası `_config.yml` → `office.maps_embed` adresinden gelir;
+boş bırakılırsa harita kalkar. Harita yüklendiğinde Google ziyaretçinin IP
+adresini alır ve çerez bırakabilir. Bu yüzden aydınlatma metnine harita ile
+ilgili bir paragraf ve gerekirse bir çerez bandı eklenmesi avukata danışılmalı.
+
 ## Ziyaret ölçümü
 
 **Açık** (GoatCounter, panel: `https://rumeysasaglamer.goatcounter.com`). Çerez kullanmayan bir servis ziyaretleri ve

@@ -3,7 +3,7 @@ title: "Neden Hayır Diyemiyorum? İnsanları Memnun Etme Döngüsü"
 date: 2026-11-30 00:05:00 +0300
 kisa_baslik: "Hayır diyememek"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Neden Hayır Diyemiyorum?"
-description: "Hayır demek neden bu kadar zor, hayır deyince neden suçluluk duyarız? İnsanları memnun etme döngüsünü anlamak."
+description: "Hayır demek neden bu kadar zor, hayır deyince neden suçluluk duyarız? İnsanları memnun etme döngüsünü, altındaki şemaları ve küçük sınır denemelerini anlatıyorum."
 keywords: "hayır diyememek, hayır diyememek neden olur, insanları memnun etme, sınır koymak, hayır deyince suçluluk, boyun eğicilik şeması, kendini feda etme şeması, uyumlu teslimci mod, şema terapi, Ankara psikolog"
 category_name: "İlişkiler"
 thumb: dugum

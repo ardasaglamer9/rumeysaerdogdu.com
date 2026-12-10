@@ -3,7 +3,7 @@ title: "Ekran Süren Aslında Zor Duygularından Bir Kaçış mı?"
 date: 2026-11-30 00:01:00 +0300
 kisa_baslik: "Ekrana kaçmak"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Ekran Süresi Zor Duygulardan Kaçış mı?"
-description: "Zorlandığımızda neden ekrana, yemeğe ya da meşguliyete yöneliriz? Bu alışkanlığın neyi koruduğunu sade bir dille anlatıyorum."
+description: "Zorlandığımızda neden ekrana, yemeğe ya da meşguliyete yöneliriz? Bu alışkanlığın sizi neyden koruduğunu ve altındaki duyguyu fark etmeyi sade bir dille anlatıyorum."
 keywords: "duygusal yeme neden olur, sürekli telefona bakmak, kendini meşgul tutmak, duygulardan kaçmak, kopuk kendini avutan mod, şema terapi modlar, duyguları bastırmak"
 category_name: "Duygusal Zorlanmalar"
 thumb: sarmal

@@ -3,7 +3,7 @@ title: "Neden Kendimi Değersiz Hissediyorum?"
 date: 2026-11-30 00:04:00 +0300
 kisa_baslik: "Değersizlik hissi"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Neden Kendimi Değersiz Hissediyorum?"
-description: "Kendinizi değersiz hissetmek nereden gelir, neden bazı anlarda büyür? Bu hisle daha yumuşak bir ilişki kurmanın yolları."
+description: "Kendinizi değersiz hissetmek nereden gelir, neden bazı anlarda büyür? Bu hissin kökenlerine ve onunla daha yumuşak bir ilişki kurmanın yollarına bakıyorum."
 keywords: "kendimi değersiz hissediyorum, değersizlik hissi, değersizlik hissi neden olur, değersizlik hissi nasıl geçer, kusurluluk şeması, utanç, özdeğer, özgüven eksikliği, şema terapi, Ankara psikolog"
 category_name: "Özdeğer"
 thumb: sarmal

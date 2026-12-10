@@ -38,6 +38,7 @@
   image (yazı başı görseli, 1280x720) → sitenin genel paylaşım görseli.
 {%- endcomment -%}
 {% if page.paylasim %}{% assign ogimg = page.paylasim %}{% assign ogw = 1200 %}{% assign ogh = 630 %}{% assign ogalt = page.title | append: ', ' | append: site.author.title | append: ' ' | append: site.author.name %}
+{% elsif page.cover %}{% assign ogimg = page.cover %}{% assign ogw = 1600 %}{% assign ogh = 900 %}{% assign ogalt = page.cover_alt | default: page.title %}
 {% elsif page.image %}{% assign ogimg = page.image %}{% assign ogw = 1280 %}{% assign ogh = 720 %}{% assign ogalt = page.image_alt | default: page.title %}
 {% else %}{% assign ogimg = '/rumeysa-saglamer-paylasim.png' %}{% assign ogw = 1200 %}{% assign ogh = 630 %}{% assign ogalt = "Klinik Psikolog Rümeysa Sağlamer, Ankara: online ve yüz yüze görüşmeler" %}
 {% endif %}
@@ -85,7 +86,8 @@
  "areaServed":[{"@type":"City","name":"{{ site.office.region }}"},{"@type":"Country","name":"Türkiye"}],
  "sameAs":["{{ site.contact.instagram_url }}"],
  "availableLanguage":"tr",
- "provider":{"@id":"{{ site.url }}/#person"}},
+ "provider":{"@id":"{{ site.url }}/#person"},
+ "hasOfferCatalog":{"@type":"OfferCatalog","name":"Uzmanlık alanları","itemListElement":[{% assign ilk = true %}{% for a in site.data.alanlar %}{% assign doc = site.alanlar | where: "url", a.adres | first %}{% if doc %}{% unless ilk %},{% endunless %}{% assign ilk = false %}{"@type":"Offer","itemOffered":{"@type":"Service","name":{{ a.ad | jsonify }},"url":"{{ doc.url | absolute_url }}"}}{% endif %}{% endfor %}]}},
 {"@type":"WebSite","@id":"{{ site.url }}/#website","url":"{{ site.url }}/","name":"{{ site.title }}","alternateName":"{{ site.author.name }}","inLanguage":"tr-TR","publisher":{"@id":"{{ site.url }}/#person"}}
 ]}
 </script>

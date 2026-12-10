@@ -25,7 +25,7 @@ layout: default
     <div class="ab-ic ab-dar">
       <nav class="breadcrumb" aria-label="Sayfa yolu"><a href="{{ '/' | relative_url }}">Ana sayfa</a> <span aria-hidden="true">&nbsp;›&nbsp;</span> <a href="{{ '/#alanlar' | relative_url }}">Uzmanlık alanları</a></nav>
       {% if page.giris %}<p class="alan-giris">{{ page.giris }}</p>{% endif %}
-      <p class="alan-yazar">
+      <p class="alan-yazar" data-nosnippet>
         <img src="{{ site.author.photo | relative_url }}" alt="" width="88" height="88" loading="lazy" onerror="this.style.display='none';">
         <span><a href="{{ '/#hakkimda' | relative_url }}">{{ site.author.title }} {{ site.author.name }}</a><br>Yetişkinlerle, şema terapi yaklaşımıyla</span>
       </p>
@@ -160,7 +160,7 @@ layout: default
     <div class="ab-ic ab-dar">
       <h2 id="ab-form-baslik" class="grad-title">Ön görüşme talep edin</h2>
       <p class="ab-onsoz">Terapi süreci 15 dakikalık bir ön görüşmeyle başlıyor. Bilgilerinizi bıraktığınızda, uygun bir zaman belirlemek için 2 iş günü içinde size dönüş yapıyorum.</p>
-      <div class="iform-kart">
+      <div class="iform-kart" data-nosnippet>
         {% include iletisim-formu.html sade=true %}
       </div>
     </div>

@@ -3,7 +3,7 @@ title: "Kaygılı Bağlanma: İlişkide Neden Hep Terk Edilmekten Korkarız?"
 date: 2026-11-30 00:02:00 +0300
 kisa_baslik: "Terk edilme korkusu"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Kaygılı Bağlanma: Terk Edilme Korkusu"
-description: "İlişkide sürekli terk edilmekten korkmak, mesajlara takılmak nereden gelir? Kaygılı bağlanmayı yargılamadan anlamak."
+description: "İlişkide terk edilmekten korkmak, mesajlara takılmak nereden gelir? Kaygılı bağlanmayı, terk edilme şemasını ve bağlanmanın nasıl değişebileceğini anlatıyorum."
 keywords: "kaygılı bağlanma, kaygılı bağlanma nedir, terk edilme korkusu, bağlanma stilleri, kaçıngan bağlanma, kazanılmış güvenli bağlanma, terk edilme şeması, şema terapi, Ankara psikolog"
 category_name: "İlişkiler"
 thumb: dugum

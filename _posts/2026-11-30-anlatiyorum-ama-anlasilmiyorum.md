@@ -3,7 +3,7 @@ title: "Anlatıyorum Ama Anlaşılmıyorum: Duygularımızı Neden Anlatamayız?
 date: 2026-11-30 00:00:00 +0300
 kisa_baslik: "Anlatıp anlaşılmamak"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Anlatıyorum Ama Anlaşılmıyorum"
-description: "Derdinizi anlatıyor ama anlaşılmış hissetmiyor musunuz? Olanı anlatıp hissettiğimizi neden dışarıda bıraktığımıza bakıyorum."
+description: "Derdinizi anlatıyor ama anlaşılmış hissetmiyor musunuz? Olanı anlatıp hissettiğimizi neden dışarıda bıraktığımıza ve bu korumanın nereden geldiğine bakıyorum."
 keywords: "anlaşılmamak, anlaşılmadığını hissetmek, duygularını anlatamamak, duyguları ifade etmek, şikâyet eden koruyucu mod, şema modları, şema terapi, Ankara psikolog"
 category_name: "İlişkiler"
 thumb: halkalar

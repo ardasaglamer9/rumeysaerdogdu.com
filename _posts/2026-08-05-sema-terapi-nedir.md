@@ -2,7 +2,7 @@
 title: "Şema Terapi Nedir? Tekrar Eden Kalıpları Anlamak"
 kisa_baslik: "Tekrar eden kalıpları anlamak"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Şema Terapi Nedir? Tekrar Eden Kalıplar"
-description: "Şema terapi nedir, bu kalıplar nasıl oluşur ve neden tekrar eder? Baştan sona, gündelik bir dille ve örneklerle anlatıyorum."
+description: "Şema terapi nedir, şemalar nasıl oluşur ve neden tekrar eder? Şemaları, modları ve terapi sürecini baştan sona, gündelik bir dille ve örneklerle anlatıyorum."
 keywords: "şema terapi, şema terapi nedir, erken dönem uyum bozucu şema, baş etme biçimleri, şema modları, sağlıklı yetişkin, Ankara klinik psikolog"
 category_name: "Şema Terapi"
 thumb: halkalar

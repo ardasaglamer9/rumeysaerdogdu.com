@@ -55,7 +55,24 @@ layout: default
     <div class="cta-box" id="on-gorusme">
       <h2>Birlikte bakmak ister misiniz?</h2>
       <p>Okuduklarınızda kendinizden bir şeyler bulduysanız, bunun üzerine çalışabiliriz. Yetişkinlerle Çankaya'da yüz yüze ve online görüşüyorum; ilk adım 15 dakikalık bir ön görüşme.</p>
-      <div class="iform-kart">
+      {%- comment -%}
+        Yazıyı ilgili uzmanlık alanı sayfasına bağlar: yazıyı "Bu konuda
+        okuyabilecekleriniz" listesinin başına koyan alan; yoksa listesinde
+        geçen ilk alan (_data/alanlar.yml sırasıyla). Yoksa satır çıkmaz.
+      {%- endcomment -%}
+      {%- assign ilgili_alan = nil -%}{%- assign yedek_alan = nil -%}
+      {%- for a in site.data.alanlar -%}
+        {%- assign doc = site.alanlar | where: "url", a.adres | first -%}
+        {%- if doc and doc.yazilar contains page.url -%}
+          {%- if doc.yazilar.first == page.url and ilgili_alan == nil -%}{%- assign ilgili_alan = doc -%}{%- endif -%}
+          {%- if yedek_alan == nil -%}{%- assign yedek_alan = doc -%}{%- endif -%}
+        {%- endif -%}
+      {%- endfor -%}
+      {%- assign ilgili_alan = ilgili_alan | default: yedek_alan -%}
+      {%- if ilgili_alan %}
+      <p class="cta-alan">Bu konuda nasıl çalıştığımı <a href="{{ ilgili_alan.url | relative_url }}">{{ ilgili_alan.title }}</a> sayfasında anlatıyorum.</p>
+      {%- endif %}
+      <div class="iform-kart" data-nosnippet>
         {% include iletisim-formu.html sade=true %}
       </div>
     </div>
@@ -99,7 +116,12 @@ layout: default
 
     {% if page.cover %}<p class="gorsel-kaynak">Fotoğraflar: <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>{% endif %}
 
-    <div class="author">
+    {%- comment -%}
+      data-nosnippet: Google arama sonucundaki açıklamayı yazar kutusundan,
+      formdan ve alt bilgiden almasın; yazının açıklamasını ya da metnini
+      kullansın. Kutu sayfada aynen görünür.
+    {%- endcomment %}
+    <div class="author" data-nosnippet>
       <div class="av"><img src="{{ site.author.photo | relative_url }}" alt="{{ site.author.title }} {{ site.author.name }}" width="132" height="132" loading="lazy" onerror="this.style.display='none';"></div>
       <div>
         <h3>{{ site.author.title }} {{ site.author.name }}</h3>

@@ -2,7 +2,7 @@
 title: "Sürekli Tetikteyim: Kronik Kaygı Hâlini Tanımak ve Yavaşlatmak"
 kisa_baslik: "Hep tetikte olmak"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Neden Sürekli Tetikteyim? Kronik Kaygı"
-description: "Neden sürekli tetikte hissederiz? Bu hâli nasıl tanıyacağınızı ve nasıl yavaşlatabileceğinizi sade bir dille anlatıyorum."
+description: "Neden sürekli tetikte hissederiz? Kronik kaygı hâlini nasıl tanıyacağınızı, altında neler olabileceğini ve bu hâli nasıl yavaşlatabileceğinizi anlatıyorum."
 keywords: "sürekli kaygı hali, kronik kaygı, sürekli tetikte olmak, yaygın anksiyete, sürekli endişe, kaygının bedene etkisi"
 category_name: "Kaygı"
 thumb: sarmal

@@ -3,7 +3,7 @@ title: "Psikoloğa Ne Zaman Gidilir? İlk Görüşmede Neler Olur?"
 date: 2026-11-30 00:06:00 +0300
 kisa_baslik: "Terapiye ilk adım"   # bantta ve kartta büyük yazılan kısa söz
 seo_title: "Psikoloğa Ne Zaman Gidilir? İlk Görüşme"
-description: "Psikoloğa gitme zamanı geldi mi? İlk görüşmede neler konuşulur, psikolog ile psikiyatrist farkı ne? Merak edilenler."
+description: "Psikoloğa gitme zamanı geldi mi? Ne zaman destek almanın iyi gelebileceği, ilk görüşmede neler konuşulduğu ve psikolog ile psikiyatrist arasındaki fark."
 keywords: "psikoloğa ne zaman gidilir, terapiye ne zaman gidilir, ilk terapi seansı, ilk görüşmede ne konuşulur, psikolog psikiyatrist farkı, online terapi, terapi ne kadar sürer, Ankara klinik psikolog"
 category_name: "Terapi Süreci"
 thumb: halkalar

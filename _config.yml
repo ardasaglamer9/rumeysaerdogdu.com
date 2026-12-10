@@ -37,8 +37,16 @@ office:
   street: "Mustafa Kemal Mah. 2129. Sk. No:13"
   postal_code: "06510"
   address: "Mustafa Kemal Mah. 2129. Sk. No:13, 06510 Çankaya/Ankara"   # tek satır, sayfalarda gösterilen
-  # Haritada açma bağlantısı (gömülü harita yok: sayfayı yavaşlatır ve ziyaretçi verisini Google'a gönderir)
+  # Haritada açma bağlantısı (adres satırları buna gider)
   maps_url: "https://www.google.com/maps/search/?api=1&query=Mustafa+Kemal+Mah.+2129.+Sk.+No%3A13+06510+%C3%87ankaya%2FAnkara"
+  # Alt bilgideki gömülü Google haritası. Boş bırakılırsa harita çıkmaz.
+  # Dikkat: harita yüklenince Google ziyaretçinin IP adresini alır ve çerez
+  # bırakabilir; aydınlatma metni ve çerez bandı için avukata danışılmalı.
+  # Koordinat (2129. Sokak'ın ortası, OpenStreetMap): adresle arama yapan
+  # gömme adresinde işaret bazen çıkmıyordu, koordinatla her zaman çıkıyor.
+  # Tam bina için Google Haritalar → Paylaş → Harita yerleştir'den alınan
+  # adres (https://www.google.com/maps/embed?pb=...) buraya yazılabilir.
+  maps_embed: "https://www.google.com/maps?q=39.911772,32.769996&hl=tr&z=15&output=embed"
 
 # ---- Ziyaret ölçümü (açık: GoatCounter) ----
 # Çerezsiz bir ölçüm servisi seçilince açılır; ayrıntı KURULUM.md → "Ziyaret ölçümü".
