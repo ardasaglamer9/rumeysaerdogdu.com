@@ -49,6 +49,17 @@
     }
   })();
 
+  // --- Menüdeki açılır liste: Escape kapatır, fare ya da odak çıkınca yeniden açılabilir ---
+  (function(){
+    document.querySelectorAll('.nav-acilir').forEach(function(k){
+      k.addEventListener('keydown',function(e){
+        if(e.key==='Escape'){ k.classList.add('kapali'); var a=k.querySelector('a'); if(a) a.focus(); }
+      });
+      k.addEventListener('mouseleave',function(){ k.classList.remove('kapali'); });
+      k.addEventListener('focusout',function(e){ if(!k.contains(e.relatedTarget)) k.classList.remove('kapali'); });
+    });
+  })();
+
   (function(){
     var els=document.querySelectorAll('.reveal');
     document.querySelectorAll('.stagger').forEach(function(g){ g.querySelectorAll('.reveal').forEach(function(el,i){ el.style.transitionDelay=(i*0.08)+'s'; }); });

@@ -1,10 +1,10 @@
 ---
 layout: default
 title: "Klinik Psikolog Rümeysa Sağlamer"
-description: "Klinik psikolog Rümeysa Sağlamer ile Ankara Çankaya'da ve online yetişkin psikoterapisi: kaygı, panik atak, depresyon, yeme bozuklukları, ilişkiler."
+description: "Klinik psikolog Rümeysa Sağlamer ile Ankara Çankaya'da ve online yetişkin psikoterapisi: depresyon, kaygı, panik atak, OKB, kişilik bozuklukları, ilişkiler."
 keywords: "Ankara klinik psikolog, psikolog Ankara, yetişkin psikolojisi, kaygı, ilişkiler, kendini anlama, Rümeysa Sağlamer"
 permalink: /
-last_modified_at: 2026-11-30   # içerik değişince güncelle (site haritasındaki tarih buradan)
+last_modified_at: 2026-12-01   # içerik değişince güncelle (site haritasındaki tarih buradan)
 ---
 
 
@@ -72,12 +72,14 @@ last_modified_at: 2026-11-30   # içerik değişince güncelle (site haritasınd
       <p class="lead">Danışanlarımla en sık üzerine çalıştığım alanlar.</p>
     </div>
     <div class="cards stagger">
-      <div class="card c1 reveal"><span class="t">Kaygı ve panik atak</span></div>
-      <div class="card c2 reveal"><span class="t">Depresyon</span></div>
-      <div class="card c3 reveal"><span class="t">Yeme bozuklukları</span></div>
-      <div class="card c4 reveal"><span class="t">Kişilik örüntüleri</span></div>
-      <div class="card c5 reveal"><span class="t">İlişki sorunları</span></div>
-      <div class="card c6 reveal"><span class="t">Aile sorunları</span></div>
+      {%- for alan in site.data.alanlar %}
+      {%- assign alan_sayfa = site.alanlar | where: "url", alan.adres | first %}
+      {%- if alan_sayfa %}
+      <a class="card {{ alan.renk }} reveal" href="{{ alan.adres | relative_url }}"><span class="t">{{ alan.ad }}</span></a>
+      {%- else %}
+      <div class="card {{ alan.renk }} reveal"><span class="t">{{ alan.ad }}</span></div>
+      {%- endif %}
+      {%- endfor %}
     </div>
   </div>
 </section>
@@ -127,32 +129,18 @@ last_modified_at: 2026-11-30   # içerik değişince güncelle (site haritasınd
     <div class="surec" data-surec>
       <div class="surec-yol" role="tablist" aria-label="Görüşme sürecinin adımları">
         <span class="surec-ray" aria-hidden="true"><span class="surec-dolu"></span></span>
-        <button type="button" role="tab" id="surec-sekme-0" aria-controls="surec-adim-0" aria-selected="true" tabindex="0"><span class="nokta" aria-hidden="true"></span><span class="ad">Tanış</span></button>
-        <button type="button" role="tab" id="surec-sekme-1" aria-controls="surec-adim-1" aria-selected="false" tabindex="-1"><span class="nokta" aria-hidden="true"></span><span class="ad">Anla</span></button>
-        <button type="button" role="tab" id="surec-sekme-2" aria-controls="surec-adim-2" aria-selected="false" tabindex="-1"><span class="nokta" aria-hidden="true"></span><span class="ad">Fark et</span></button>
-        <button type="button" role="tab" id="surec-sekme-3" aria-controls="surec-adim-3" aria-selected="false" tabindex="-1"><span class="nokta" aria-hidden="true"></span><span class="ad">Dönüştür</span></button>
+        {%- for adim in site.data.surec %}{% assign i = forloop.index0 %}
+        <button type="button" role="tab" id="surec-sekme-{{ i }}" aria-controls="surec-adim-{{ i }}" aria-selected="{% if i == 0 %}true{% else %}false{% endif %}" tabindex="{% if i == 0 %}0{% else %}-1{% endif %}"><span class="nokta" aria-hidden="true"></span><span class="ad">{{ adim.ad }}</span></button>
+        {%- endfor %}
       </div>
       <div class="surec-paneller">
-        <div class="surec-adim etkin" role="tabpanel" id="surec-adim-0" aria-labelledby="surec-sekme-0">
-          <span class="surec-no">01</span>
-          <h3>Tanış</h3>
-          <p>15 dakikalık bir ön görüşmeyle başlarız. Neyle ilgili destek aradığınızı konuşur, birlikte çalışmanın size uygun olup olmadığına bakarız.</p>
+        {%- for adim in site.data.surec %}{% assign i = forloop.index0 %}
+        <div class="surec-adim{% if i == 0 %} etkin{% endif %}" role="tabpanel" id="surec-adim-{{ i }}" aria-labelledby="surec-sekme-{{ i }}">
+          <span class="surec-no">0{{ forloop.index }}</span>
+          <h3>{{ adim.ad }}</h3>
+          <p>{{ adim.metin }}</p>
         </div>
-        <div class="surec-adim" role="tabpanel" id="surec-adim-1" aria-labelledby="surec-sekme-1">
-          <span class="surec-no">02</span>
-          <h3>Anla</h3>
-          <p>Yaşam öykünüze, ilişkilerinize ve şu an sizi zorlayan konulara bakarız.</p>
-        </div>
-        <div class="surec-adim" role="tabpanel" id="surec-adim-2" aria-labelledby="surec-sekme-2">
-          <span class="surec-no">03</span>
-          <h3>Fark et</h3>
-          <p>Tekrar eden örüntüleri ve onları besleyen şemaları fark eder, nereden geldiklerini anlamaya çalışırız.</p>
-        </div>
-        <div class="surec-adim" role="tabpanel" id="surec-adim-3" aria-labelledby="surec-sekme-3">
-          <span class="surec-no">04</span>
-          <h3>Dönüştür</h3>
-          <p>Fark ettiğiniz örüntülerin yerine, ihtiyaçlarınıza daha iyi karşılık veren yeni yolları denemeye başlarız.</p>
-        </div>
+        {%- endfor %}
       </div>
       <div class="surec-alt"><a href="#iletisim" class="btn surec-cta">Ön görüşme talep edin</a></div>
     </div>

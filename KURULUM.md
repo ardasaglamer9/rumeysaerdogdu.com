@@ -23,6 +23,10 @@ _includes/
 _layouts/
   default.html       → Genel sayfa şablonu
   post.html          → Blog yazısı şablonu (özet, içindekiler, S.S.S., ilgili yazılar)
+  alan.html          → Uzmanlık alanı sayfası şablonu
+_alanlar/            → UZMANLIK ALANI SAYFALARI (Markdown)
+_data/alanlar.yml    → Uzmanlık alanlarının listesi ve sırası (ana sayfadaki kutular)
+_data/surec.yml      → Görüşme sürecinin 4 adımı
 _posts/              → BLOG YAZILARI buraya (Markdown)
 assets/css/style.css → Tüm stiller tek dosyada
 index.html           → Ana sayfa
@@ -90,6 +94,7 @@ Sayılan tıklamalar (servis panelinde "Events" ya da "Goals" altında):
 | `instagram-tik` | Instagram bağlantısına tıklandı |
 | `hero-on-gorusme` | Ana sayfadaki "Ön görüşme talep edin" düğmesi |
 | `surec-on-gorusme` | Ana sayfada süreç bölümündeki "Ön görüşme talep edin" düğmesi |
+| `alan-on-gorusme` | Uzmanlık alanı sayfalarındaki "Ön görüşme talep edin" düğmeleri |
 | `yazi-sabit-buton` | Blog yazılarında telefonda sabit duran "Ön görüşme talep edin" düğmesi |
 | `menu-iletisim` | Menüdeki "İletişim" düğmesi |
 
@@ -101,6 +106,18 @@ bilgi eklenmez.
 - Kapatmak için `provider: ""` yapmanız yeterli.
 - Açmadan önce aydınlatma metnine ölçümle ilgili kısa bir paragraf eklenmesi
   ve avukat kontrolü önerilir.
+
+## Uzmanlık alanı sayfası eklemek
+
+`_alanlar/` klasörüne alanın adresiyle bir dosya ekleyin (örnek:
+`_alanlar/kaygi-ve-panik-atak.md`); en kolayı mevcut dosyayı kopyalayıp
+metinleri değiştirmek. Dosyadaki `permalink`, `_data/alanlar.yml`'deki
+`adres` ile aynı olmalı. Sayfa yayına girince ana sayfadaki kutu kendiliğinden
+o sayfaya bağlanır. Alt kısımdaki yazılar, görüşme süreci, form ve diğer
+alanlar şablondan gelir; elle yazılmaz.
+
+Ana sayfadaki kutuların adı ve sırası `_data/alanlar.yml`'den, görüşme
+sürecinin adımları `_data/surec.yml`'den değiştirilir.
 
 ## Yeni blog yazısı eklemek
 

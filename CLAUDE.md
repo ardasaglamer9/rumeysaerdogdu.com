@@ -32,6 +32,10 @@ _layouts/
   default.html       → Genel sayfa şablonu (head + nav + içerik + footer + scripts)
   post.html          → Blog yazısı şablonu (özet, içindekiler, S.S.S., ilgili yazılar, yazar kutusu)
   redirect.html      → Eski adresten yeni adrese yönlendirme
+  alan.html          → Uzmanlık alanı sayfası (kısa üst kısım + her sayfada aynı alt bantlar)
+_alanlar/            → UZMANLIK ALANI SAYFALARI (Markdown), adres permalink'ten
+_data/alanlar.yml    → Uzmanlık alanlarının listesi ve sırası (ana sayfa kutuları, "Diğer alanlar")
+_data/surec.yml      → Görüşme sürecinin 4 adımı (ana sayfa + alan sayfaları)
 _posts/              → BLOG YAZILARI (Markdown) — dosya adı: YYYY-AA-GG-yazi-adi.md
 assets/css/style.css → (kaynak stiller)
 style.css            → Kök dizindeki stil dosyası
@@ -104,6 +108,43 @@ Yazı içi fotoğraflar (her yazıda en az 4): `assets/blog/<yazi-adi>/1.jpg`…
 Otomatik olan (elle yapma): İçindekiler tablosu `##` başlıklarından üretilir, okuma süresi ve tarih hesaplanır, ilgili yazılar / blog listesi / sitemap güncellenir, S.S.S. `faq:` alanından oluşur. Yazı yayınlamak için commit + push yeterli.
 
 **İleri tarihli yayın:** Dosya adındaki tarih ileride ise yazı o gün gelene kadar sitede görünmez (GitHub Pages `future: false`). `.github/workflows/haftalik-yayin.yml` her salı 09:00'da (Türkiye) Pages derlemesini yeniden başlatır; o haftaya kadar tarihi gelen yazılar böylece push gerekmeden yayına çıkar. Takvimdeki yazılar salı tarihli olmalı; başka bir gün çıkacaksa Actions → "Haftalık yayın" → Run workflow ile elle tetiklenir. Yerelde ileri tarihli yazıları görmek için `jekyll serve --future`.
+
+### Uzmanlık alanı sayfası ekleme
+`_alanlar/` içine `adres.md` (en kolayı mevcut bir dosyayı kopyalamak). Adres `_data/alanlar.yml`'deki `adres` ile aynı olmalı; sayfa eklenince ana sayfadaki kutu, menüdeki "Uzmanlık alanlarım" açılır listesi ve alt bilgideki liste kendiliğinden güncellenir. Adreslere "ankara" eklenmez; Ankara başlıkta ve metinde geçer.
+
+```yaml
+---
+title: "Kaygı ve panik atak"                 # H1, kutudaki adla aynı
+seo_title: "Kaygı ve Panik Atak Terapisi Ankara | Rümeysa Sağlamer"   # ≤ 65 karakter
+no_suffix: true
+description: "120–165 karakter"
+alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
+permalink: /kaygi-ve-panik-atak/
+last_modified_at: 2026-12-01
+cover: "/assets/blog/<yazi>/kapak.jpg"       # başlık bandı fotoğrafı (blog fotoğrafları yeniden kullanılır)
+cover_alt: "Fotoğrafın tarifi"
+giris: "Büyük, ortalı 1-2 cümlelik giriş."
+belirtiler:                                  # 3 renkli kart; maddeler 2-4 kelime, cümle değil
+  - baslik: "Bedeninizde"
+    simge: beden                             # beden | zihin | davranis | duygu | iliski | is | gecmis
+    maddeler: ["Çarpıntı ve nefes darlığı", "Kas gerginliği", "Ani gelen dalgalar"]
+dongu_baslik: "Kaygı neden geri gelir?"
+dongu_aciklama: "Tek cümle."
+dongu_merkez: "Kaygı döngüsü"
+dongu: ["Bir tetikleyici", "Kaygı yükselir", "Kaçınma ya da kontrol", "Kısa bir rahatlama", "Kaygı güçlenerek döner"]   # 4 ya da 5 adım
+calisma:                                     # 3 blok, her biri tek cümle
+  - baslik: "Tanımak"
+    metin: "Tek cümle."
+vurgu: "Fotoğraf üstünde tek büyük cümle."
+vurgu_gorsel: "/assets/blog/<yazi>/3.jpg"    # sakin bir kare; sıkıntıyı dramatize eden fotoğraf seçme
+faq:                                         # 3 soru
+  - q: "Soru?"
+    a: "Cevap."
+yazilar: ["/kaygi-neden-tekrar-eder/"]       # "Bu konuda okuyabilecekleriniz" kartları (sırayla)
+---
+```
+
+Sayfa kısa tutulur (görünen metin ~450 kelime); bilgilendirici "X nedir" içeriği blog yazılarına aittir. Alttaki bantlar (görüşme süreci, online ve yüz yüze, form, diğer alanlar) şablondan gelir, elle yazılmaz. Tasarım: metin ortalı, bantlar zemin rengi, çizgi ve fotoğrafla ayrılır. Sayfalarda ilaç ya da hekime yönlendirme önerisi yer almaz. Metinler Rümeysa'nın onayından geçmeden yayına alınmaz.
 
 ### Bir yazıyı taşıma / kaldırma
 - **Taşıma:** yazının `permalink`'ini değiştir, eski adres için `layout: redirect` kullanan bir `r-*.html` dosyası ekle (`redirect_to` yeni adrese).

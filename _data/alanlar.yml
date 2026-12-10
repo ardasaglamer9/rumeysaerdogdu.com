@@ -1,0 +1,29 @@
+# Uzmanlık alanları: ana sayfadaki kutular ve alan sayfalarının altındaki
+# "Diğer uzmanlık alanları" listesi buradan okunur (tek kaynak).
+# adres: alanın sayfası. _alanlar/ içinde o adreste bir sayfa yoksa kutu
+# bağlantısız görünür; sayfa eklenince kendiliğinden bağlanır.
+# renk: ana sayfadaki kutu zemini (c1-c6, CSS'te tanımlı).
+- ad: "Depresyon"
+  adres: "/depresyon/"
+  renk: c1
+- ad: "Kaygı ve panik atak"
+  adres: "/kaygi-ve-panik-atak/"
+  renk: c2
+- ad: "Obsesif kompulsif bozukluk"
+  adres: "/obsesif-kompulsif-bozukluk/"
+  renk: c3
+- ad: "Kişilik bozuklukları"
+  adres: "/kisilik-bozukluklari/"
+  renk: c4
+- ad: "İlişki sorunları"
+  adres: "/iliski-sorunlari/"
+  renk: c5
+- ad: "Aile sorunları"
+  adres: "/aile-sorunlari/"
+  renk: c6
+- ad: "Çocukluk travmaları"
+  adres: "/cocukluk-travmalari/"
+  renk: c2
+- ad: "İş stresi, tükenmişlik ve mobbing"
+  adres: "/tukenmislik-ve-mobbing/"
+  renk: c1

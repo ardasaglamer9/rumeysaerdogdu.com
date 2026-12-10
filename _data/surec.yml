@@ -1,0 +1,14 @@
+# Görüşme sürecinin adımları. Ana sayfadaki süreç bölümü (metin) ve alan
+# sayfalarının altındaki "Görüşme süreci" (kisa) buradan okunur.
+- ad: "Tanış"
+  kisa: "15 dakikalık bir ön görüşme"
+  metin: "15 dakikalık bir ön görüşmeyle başlarız. Neyle ilgili destek aradığınızı konuşur, birlikte çalışmanın size uygun olup olmadığına bakarız."
+- ad: "Anla"
+  kisa: "Öykünüze ve bugününüze bakmak"
+  metin: "Yaşam öykünüze, ilişkilerinize ve şu an sizi zorlayan konulara bakarız."
+- ad: "Fark et"
+  kisa: "Tekrar eden örüntüleri görmek"
+  metin: "Tekrar eden örüntüleri ve onları besleyen şemaları fark eder, nereden geldiklerini anlamaya çalışırız."
+- ad: "Dönüştür"
+  kisa: "Yeni yolları denemek"
+  metin: "Fark ettiğiniz örüntülerin yerine, ihtiyaçlarınıza daha iyi karşılık veren yeni yolları denemeye başlarız."

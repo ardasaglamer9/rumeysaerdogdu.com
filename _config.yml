@@ -2,7 +2,7 @@
 title: "Klinik Psikolog Rümeysa Sağlamer"
 home_title: "Klinik Psikolog Rümeysa Sağlamer | Ankara ve Online Psikoterapi"
 tagline: "Ankara"
-description: "Klinik psikolog Rümeysa Sağlamer ile Ankara Çankaya'da ve online yetişkin psikoterapisi: kaygı, panik atak, depresyon, yeme bozuklukları, ilişkiler."
+description: "Klinik psikolog Rümeysa Sağlamer ile Ankara Çankaya'da ve online yetişkin psikoterapisi: depresyon, kaygı, panik atak, OKB, kişilik bozuklukları, ilişkiler."
 url: "https://rumeysasaglamer.com"
 baseurl: ""
 lang: "tr"
@@ -61,6 +61,7 @@ nav:
     url: "/#yaklasim"
   - title: "Uzmanlık alanlarım"
     url: "/#alanlar"
+    alt: "alanlar"   # altında _data/alanlar.yml'deki sayfalar açılır liste olarak çıkar
   - title: "Blog"
     url: "/blog/"
   - title: "İletişim"
@@ -75,12 +76,23 @@ kramdown:
 permalink: /:title.html
 timezone: Europe/Istanbul
 
+# Uzmanlık alanı sayfaları: _alanlar/ içindeki her dosya bir sayfa.
+# Ana sayfadaki kutular ve sıra _data/alanlar.yml'den gelir.
+collections:
+  alanlar:
+    output: true
+
 defaults:
   - scope:
       path: ""
       type: "posts"
     values:
       layout: "post"
+  - scope:
+      path: ""
+      type: "alanlar"
+    values:
+      layout: "alan"
 
 exclude:
   - KURULUM.md

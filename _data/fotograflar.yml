@@ -175,3 +175,6 @@ ekran-suresi-zor-duygulardan-kacis:
     unsplash: "https://unsplash.com/photos/sgNc8aY6Z7E"
   - dosya: "4.jpg"
     unsplash: "https://unsplash.com/photos/aM9sj98dI2A"
+
+# Uzmanlık alanı sayfaları (_alanlar/) yeni fotoğraf indirmez; yukarıdaki
+# yazıların kapak ve iç fotoğraflarını yeniden kullanır (cover, vurgu_gorsel).

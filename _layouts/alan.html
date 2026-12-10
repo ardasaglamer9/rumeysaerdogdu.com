@@ -1,0 +1,182 @@
+---
+layout: default
+---
+{%- comment -%}
+  Uzmanlık alanı sayfası. Metin ortalı ve kısa; sayfa renk, çizgi ve
+  fotoğrafla ayrılan bantlardan oluşur. Hareket yok (CLAUDE.md).
+
+  Sayfaya özgü bantlar (front matter):
+    cover, cover_alt          → fotoğraflı başlık bandı + ön görüşme düğmesi
+    giris                     → büyük giriş cümlesi + küçük yazar satırı
+    belirtiler                → 3 sütun: { baslik, simge, maddeler[] } (2-4 kelimelik ifadeler)
+    dongu, dongu_baslik, dongu_aciklama, dongu_merkez → döngü şeması (4 ya da 5 adım)
+    calisma                   → "Birlikte nasıl çalışırız": 3 × { baslik, metin } (tek cümle)
+    vurgu, vurgu_gorsel       → fotoğraf üstünde tek büyük cümle + düğme
+    faq                       → 3-4 soru
+    yazilar                   → bu konudaki blog yazılarının adresleri (sırayla)
+  Her alan sayfasında aynı olan bantlar: görüşme süreci (_data/surec.yml),
+  online ve yüz yüze, ön görüşme formu, diğer alanlar (_data/alanlar.yml).
+{%- endcomment -%}
+{% include banner.html title=page.title sub=page.alt_baslik kapak=page.cover buton="Ön görüşme talep edin" buton_adres="#on-gorusme" buton_sinif="alan-cta" %}
+
+<div class="alan">
+
+  <section class="ab ab-giris" aria-label="Giriş">
+    <div class="ab-ic ab-dar">
+      <nav class="breadcrumb" aria-label="Sayfa yolu"><a href="{{ '/' | relative_url }}">Ana sayfa</a> <span aria-hidden="true">&nbsp;›&nbsp;</span> <a href="{{ '/#alanlar' | relative_url }}">Uzmanlık alanları</a></nav>
+      {% if page.giris %}<p class="alan-giris">{{ page.giris }}</p>{% endif %}
+      <p class="alan-yazar">
+        <img src="{{ site.author.photo | relative_url }}" alt="" width="88" height="88" loading="lazy" onerror="this.style.display='none';">
+        <span><a href="{{ '/#hakkimda' | relative_url }}">{{ site.author.title }} {{ site.author.name }}</a><br>Yetişkinlerle, şema terapi yaklaşımıyla</span>
+      </p>
+    </div>
+  </section>
+
+  {% if page.belirtiler %}
+  <section class="ab ab-isaret" aria-labelledby="ab-isaret-baslik">
+    <div class="ab-ic">
+      <h2 id="ab-isaret-baslik">{{ page.belirti_baslik | default: "Kendinizde fark edebileceğiniz şeyler" }}</h2>
+      <div class="belirti-izgara">
+        {% for b in page.belirtiler %}
+        <div class="belirti-kart belirti-{{ forloop.index }}">
+          <span class="belirti-simge">{% include simge.html ad=b.simge %}</span>
+          <h3>{{ b.baslik }}</h3>
+          <ul>{% for m in b.maddeler %}<li>{{ m }}</li>{% endfor %}</ul>
+        </div>
+        {% endfor %}
+      </div>
+      <p class="ab-not">Bunlar bir tanı listesi değil; hangilerinin size tanıdık geldiğine birlikte bakabiliriz.</p>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if page.dongu %}
+  {% include dalga.html ust="#FCFAF5" alt="#2C4A38" %}
+  <section class="ab ab-dongu" aria-labelledby="ab-dongu-baslik">
+    <div class="ab-ic">
+      <h2 id="ab-dongu-baslik" class="grad-title">{{ page.dongu_baslik | default: "Döngü nasıl sürer?" }}</h2>
+      {% if page.dongu_aciklama %}<p class="ab-onsoz">{{ page.dongu_aciklama }}</p>{% endif %}
+      {% include dongu.html adimlar=page.dongu merkez=page.dongu_merkez %}
+    </div>
+  </section>
+  {% include dalga.html ust="#2C4A38" alt="#F5F1E9" %}
+  {% endif %}
+
+  {% if page.calisma %}
+  <section class="ab ab-calisma" aria-labelledby="ab-calisma-baslik">
+    <div class="ab-ic">
+      <h2 id="ab-calisma-baslik">Birlikte nasıl çalışırız</h2>
+      <div class="calisma-izgara">
+        {% for c in page.calisma %}
+        <div><h3>{{ c.baslik }}</h3><p>{{ c.metin }}</p></div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  {% if page.vurgu %}
+  <section class="ab ab-vurgu"{% if page.vurgu_gorsel %} style="--vurgu-gorsel:url('{{ page.vurgu_gorsel | relative_url }}')"{% endif %} aria-label="Ön görüşme">
+    <div class="ab-ic ab-dar">
+      <p class="vurgu-soz">{{ page.vurgu }}</p>
+      <p class="vurgu-alt">İlk adım 15 dakikalık bir ön görüşme.</p>
+      <a href="#on-gorusme" class="btn alan-cta">Ön görüşme talep edin</a>
+    </div>
+  </section>
+  {% endif %}
+
+  {%- assign govde = content | strip_html | strip -%}
+  {% if govde != "" %}
+  <section class="ab ab-metin">
+    <div class="ab-ic ab-dar alan-metin">{{ content }}</div>
+  </section>
+  {% endif %}
+
+  {% if page.faq %}
+  <section class="ab ab-sss" aria-labelledby="sss">
+    <div class="ab-ic ab-dar">
+      <h2 id="sss">Sık sorulan sorular</h2>
+      <div class="postfaq">
+        {% for f in page.faq %}
+        <details><summary>{{ f.q }}<svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M5 8l5 5 5-5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></summary><div class="a">{{ f.a }}</div></details>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  {%- comment -%} ===== Her alan sayfasında aynı olan bantlar ===== {%- endcomment -%}
+
+  {% if page.yazilar %}
+  <section class="ab ab-yazilar" aria-labelledby="ab-yazilar-baslik">
+    <div class="ab-ic">
+      <h2 id="ab-yazilar-baslik">Bu konuda okuyabilecekleriniz</h2>
+      <div class="yazi-izgara">
+        {% for adres in page.yazilar %}{% assign p = site.posts | where: "url", adres | first %}{% if p %}
+        {%- assign dk = p.content | number_of_words | divided_by: 140 | plus: 1 %}
+        <a class="yazi-kart" href="{{ p.url | relative_url }}">
+          <span class="yazi-konu">{{ p.category_name }}</span>
+          <span class="yazi-ad">{{ p.kisa_baslik | default: p.title }}</span>
+          <span class="yazi-sure">{{ dk }} dakikalık okuma</span>
+        </a>
+        {% endif %}{% endfor %}
+      </div>
+    </div>
+  </section>
+  {% endif %}
+
+  <section class="ab ab-surec" aria-labelledby="ab-surec-baslik">
+    <div class="ab-ic">
+      <h2 id="ab-surec-baslik">Görüşme süreci</h2>
+      <ol class="surec-cizgi">
+        {% for adim in site.data.surec %}
+        <li><span class="surec-nokta" aria-hidden="true"></span><h3>{{ adim.ad }}</h3><p>{{ adim.kisa }}</p></li>
+        {% endfor %}
+      </ol>
+    </div>
+  </section>
+
+  <section class="ab ab-gorusme" aria-labelledby="ab-gorusme-baslik">
+    <div class="ab-ic">
+      <h2 id="ab-gorusme-baslik">Online ve yüz yüze</h2>
+      <div class="gorusme-iki">
+        <div>
+          <span class="gorusme-ikon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><rect x="2.5" y="6" width="12" height="12" rx="2.5" stroke="currentColor" stroke-width="1.7"/><path d="M14.5 10.5l5-3v9l-5-3z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>
+          <h3>Online</h3>
+          <p>Nerede olursanız olun, görüntülü bir bağlantıyla.</p>
+        </div>
+        <div>
+          <span class="gorusme-ikon" aria-hidden="true"><svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.6" stroke="currentColor" stroke-width="1.7"/></svg></span>
+          <h3>Yüz yüze</h3>
+          <p>Çankaya'daki ofisimde, sakin bir odada.</p>
+          <p class="gorusme-adres"><a href="{{ site.office.maps_url }}" target="_blank" rel="noopener">{{ site.office.address }}<span class="gorunmez"> (haritada, yeni sekmede açılır)</span></a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  {% include dalga.html ust="#E9EFEB" alt="#2C4A38" %}
+  <section class="ab ab-form" aria-labelledby="ab-form-baslik" id="on-gorusme">
+    <div class="ab-ic ab-dar">
+      <h2 id="ab-form-baslik" class="grad-title">Ön görüşme talep edin</h2>
+      <p class="ab-onsoz">Terapi süreci 15 dakikalık bir ön görüşmeyle başlıyor. Bilgilerinizi bıraktığınızda, uygun bir zaman belirlemek için 2 iş günü içinde size dönüş yapıyorum.</p>
+      <div class="iform-kart">
+        {% include iletisim-formu.html sade=true %}
+      </div>
+    </div>
+  </section>
+  {% include dalga.html ust="#2C4A38" alt="#F5F1E9" %}
+
+  <section class="ab ab-diger" aria-labelledby="ab-diger-baslik">
+    <div class="ab-ic">
+      <h2 id="ab-diger-baslik">Diğer uzmanlık alanları</h2>
+      <ul class="diger-haplar">
+        {% for alan in site.data.alanlar %}{% if alan.adres != page.url %}
+        {%- assign alan_sayfa = site.alanlar | where: "url", alan.adres | first %}
+        <li>{% if alan_sayfa %}<a href="{{ alan.adres | relative_url }}">{{ alan.ad }}</a>{% else %}<span>{{ alan.ad }}</span>{% endif %}</li>
+        {% endif %}{% endfor %}
+      </ul>
+      {% if page.cover %}<p class="gorsel-kaynak">Fotoğraflar: <a href="https://unsplash.com/" target="_blank" rel="noopener">Unsplash</a></p>{% endif %}
+    </div>
+  </section>
+</div>

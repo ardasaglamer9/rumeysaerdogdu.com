@@ -44,6 +44,16 @@ permalink: /sitemap.xml
     {%- endif %}
   </url>
   {%- endfor %}
+  {%- for alan in site.alanlar %}
+  <url>
+    <loc>{{ alan.url | absolute_url }}</loc>
+    {%- if alan.last_modified_at %}
+    <lastmod>{{ alan.last_modified_at | date: "%Y-%m-%d" }}</lastmod>
+    {%- endif %}
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  {%- endfor %}
   {%- for post in site.posts %}
   <url>
     <loc>{{ post.url | absolute_url }}</loc>

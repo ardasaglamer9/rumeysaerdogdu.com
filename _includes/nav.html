@@ -3,7 +3,24 @@
     <a href="{{ '/' | relative_url }}" class="brand"><img src="{{ '/logo.png' | relative_url }}" alt="" class="brand-logo" width="128" height="128" fetchpriority="high"><span>{{ site.author.name }}</span></a>
     <div class="navlinks">
       {% for item in site.nav %}{% unless item.cta %}
+      {%- if item.alt == "alanlar" %}
+      {%- comment -%}
+        Açılır liste: üzerine gelince ya da klavyeyle odaklanınca açılır
+        (CSS :hover / :focus-within). Escape kapatır (scripts.html).
+      {%- endcomment %}
+      <div class="nav-acilir">
+        <a href="{{ item.url | relative_url }}"{% if page.layout == 'alan' %} class="active"{% endif %}>{{ item.title }}<svg class="nav-ok" width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M3 4.5l3 3 3-3" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav-acilir-panel">
+          <ul>
+            {%- for alan in site.data.alanlar %}{% assign alan_sayfa = site.alanlar | where: "url", alan.adres | first %}{% if alan_sayfa %}
+            <li><a href="{{ alan.adres | relative_url }}"{% if alan.adres == page.url %} aria-current="page"{% endif %}>{{ alan.ad }}</a></li>
+            {%- endif %}{% endfor %}
+          </ul>
+        </div>
+      </div>
+      {%- else %}
       <a href="{{ item.url | relative_url }}"{% if item.url == page.url or (page.layout == 'post' and item.url == '/blog/') %} class="active"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {%- endif %}
       {% endunless %}{% endfor %}
     </div>
     {%- comment -%}
@@ -29,7 +46,14 @@
     </button>
     <nav class="navdrawer-links" aria-label="Site menüsü">
       {% for item in site.nav %}{% unless item.cta %}
-      <a href="{{ item.url | relative_url }}"{% if item.url == page.url or (page.layout == 'post' and item.url == '/blog/') %} class="active"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      <a href="{{ item.url | relative_url }}"{% if item.url == page.url or (page.layout == 'post' and item.url == '/blog/') or (page.layout == 'alan' and item.alt == 'alanlar') %} class="active"{% endif %}{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>
+      {%- if item.alt == "alanlar" %}
+      <div class="navdrawer-alt">
+        {%- for alan in site.data.alanlar %}{% assign alan_sayfa = site.alanlar | where: "url", alan.adres | first %}{% if alan_sayfa %}
+        <a href="{{ alan.adres | relative_url }}"{% if alan.adres == page.url %} class="active" aria-current="page"{% endif %}>{{ alan.ad }}</a>
+        {%- endif %}{% endfor %}
+      </div>
+      {%- endif %}
       {% endunless %}{% endfor %}
       {% for item in site.nav %}{% if item.cta %}
       <a href="{{ item.url | relative_url }}" class="drawer-cta"{% if item.url == page.url %} aria-current="page"{% endif %}>{{ item.title }}</a>

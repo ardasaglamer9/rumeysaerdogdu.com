@@ -12,6 +12,7 @@
     instagram-tik     Instagram bağlantısına tıklandı
     hero-on-gorusme   ana sayfadaki "Ön görüşme talep edin" düğmesi
     surec-on-gorusme  ana sayfada süreç bölümündeki "Ön görüşme talep edin" düğmesi
+    alan-on-gorusme   uzmanlık alanı sayfalarındaki "Ön görüşme talep edin" düğmeleri
     yazi-sabit-buton  blog yazılarında telefonda sabit duran "Ön görüşme talep edin" düğmesi
     menu-iletisim     menüdeki "İletişim" düğmesi (masaüstü ve mobil)
   Formun gönderildiği bilgisi _includes/iletisim-formu.html içindeki
@@ -70,6 +71,7 @@
     else if(/(^|\.|\/)instagram\.com\//i.test(href)) ilet('instagram-tik');
     else if(a.matches('.hero-cta .btn')) ilet('hero-on-gorusme');
     else if(a.matches('.surec-cta')) ilet('surec-on-gorusme');
+    else if(a.matches('.alan-cta')) ilet('alan-on-gorusme');
     else if(a.matches('.yazi-sabit-cta')) ilet('yazi-sabit-buton');
     else if(a.matches('.nav-cta, .drawer-cta') && /\/iletisim\/?([?#].*)?$/.test(href)) ilet('menu-iletisim');
   });

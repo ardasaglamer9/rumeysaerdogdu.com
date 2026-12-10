@@ -7,6 +7,14 @@
         <p>Yetişkinlerle online ve yüz yüze psikoterapi. {{ site.office.district }}, {{ site.office.region }}.</p>
         <a href="{{ '/blog/' | relative_url }}" style="display:inline-flex;align-items:center;gap:8px;margin-top:16px;color:var(--sage);font-weight:700;font-size:15px;">Blog yazıları</a>
       </div>
+      <div class="footer-col footer-alanlar">
+        <h2>Uzmanlık alanları</h2>
+        <ul>
+          {%- for alan in site.data.alanlar %}{% assign alan_sayfa = site.alanlar | where: "url", alan.adres | first %}{% if alan_sayfa %}
+          <li><a href="{{ alan.adres | relative_url }}">{{ alan.ad }}</a></li>
+          {%- endif %}{% endfor %}
+        </ul>
+      </div>
       <div class="footer-col">
         <h2>İletişim</h2>
         <ul>
