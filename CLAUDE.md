@@ -209,6 +209,7 @@ Site, frontend-design rehberine göre şablon hissinden arındırıldı (Kasım 
 - Sıra olmayan içeriğe 01/02/03 numarası verme (Görüşme süreci adımları sıra olduğu için numaralı).
 - Bölümlere kaydırınca belirme efekti ekleme. Kendiliğinden oynayan hareket yalnızca iki yerde: hero'nun açılışı ve ana sayfadaki süreç adımlarının bir kez kendiliğinden ilerleyişi (ziyaretçi dokununca durur, hareketi azaltma ayarında oynamaz). Yenisini ekleme.
 - Gradyanlı başlıklar, hero ve renk paleti bilinçli tercih; koru.
+- Solukluk yaratma (Aralık 2026'da temizlendi): fotoğraflara `saturate()` gibi soldurma filtresi koyma; fotoğraf üstündeki yeşil katman yalnızca yazının arkasında koyu olsun. Koyu zeminde beyaz metin en az %88 opak. Okunması gereken metin `--ink`; `--ink-soft` yalnızca tarih, not, yardım metni gibi ikincil bilgide. Ayırıcı çizgiler `--line` (orman yeşilinin saydam hâli).
 
 ## Genel çalışma ilkeleri
 

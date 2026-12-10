@@ -71,7 +71,7 @@
  "image":"{{ '/rumeysa-saglamer.jpeg' | absolute_url }}",
  "description":{{ site.author.bio | jsonify }},
  "worksFor":{"@id":"{{ site.url }}/#practice"},
- "sameAs":["{{ site.contact.instagram_url }}"],
+ "sameAs":["{{ site.contact.instagram_url }}"{% if site.contact.google_profile_url %},"{{ site.contact.google_profile_url }}"{% endif %}],
  "alumniOf":[{"@type":"CollegeOrUniversity","name":"Orta Doğu Teknik Üniversitesi"},{"@type":"CollegeOrUniversity","name":"Başkent Üniversitesi"}],
  "memberOf":{"@type":"Organization","name":"Türk Psikologlar Derneği","url":"https://www.psikolog.org.tr/"},
  "knowsAbout":["Şema terapi","Psikoterapi","Depresyon","Kaygı","Anksiyete","Panik atak","Obsesif kompulsif bozukluk","Kişilik bozuklukları","İlişki sorunları","Aile sorunları","Çocukluk travmaları","İş stresi","Tükenmişlik","Mobbing","Yetişkin psikolojisi"]},
@@ -84,7 +84,7 @@
  "address":{"@type":"PostalAddress",{% if site.office.street %}"streetAddress":"{{ site.office.street }}","postalCode":"{{ site.office.postal_code }}",{% endif %}"addressLocality":"{{ site.office.district | default: site.office.region }}","addressRegion":"{{ site.office.region }}","addressCountry":"TR"},{% if site.office.maps_url %}
  "hasMap":"{{ site.office.maps_url }}",{% endif %}
  "areaServed":[{"@type":"City","name":"{{ site.office.region }}"},{"@type":"Country","name":"Türkiye"}],
- "sameAs":["{{ site.contact.instagram_url }}"],
+ "sameAs":["{{ site.contact.instagram_url }}"{% if site.contact.google_profile_url %},"{{ site.contact.google_profile_url }}"{% endif %}],
  "availableLanguage":"tr",
  "provider":{"@id":"{{ site.url }}/#person"},
  "hasOfferCatalog":{"@type":"OfferCatalog","name":"Uzmanlık alanları","itemListElement":[{% assign ilk = true %}{% for a in site.data.alanlar %}{% assign doc = site.alanlar | where: "url", a.adres | first %}{% if doc %}{% unless ilk %},{% endunless %}{% assign ilk = false %}{"@type":"Offer","itemOffered":{"@type":"Service","name":{{ a.ad | jsonify }},"url":"{{ doc.url | absolute_url }}"}}{% endif %}{% endfor %}]}},

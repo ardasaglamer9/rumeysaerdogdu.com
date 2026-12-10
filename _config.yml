@@ -21,6 +21,10 @@ contact:
   email: "iletisim@rumeysasaglamer.com"   # posta kutusu ms7.guzel.net.tr üzerinde
   instagram_url: "https://www.instagram.com/pskrumeysasaglamer/"
   instagram_handle: "@pskrumeysasaglamer"
+  # Google İşletme Profili (Aralık 2026'da onaylandı). Yapısal verideki
+  # sameAs'e girer; Google siteyle profili aynı işletme olarak eşleştirir.
+  # /g/... kimliği profilin "Paylaş" bağlantısından çıkarıldı.
+  google_profile_url: "https://www.google.com/search?kgmid=/g/11_0lvnx6h"
   # İletişim formu (/iletisim/). form_action boşken form, ziyaretçinin kendi
   # e-posta uygulamasını dolu bir taslakla açar; araya hiçbir servis girmez.
   # Bir form servisi bağlanınca adresini buraya yaz, form mesajı doğrudan
@@ -42,11 +46,11 @@ office:
   # Alt bilgideki gömülü Google haritası. Boş bırakılırsa harita çıkmaz.
   # Dikkat: harita yüklenince Google ziyaretçinin IP adresini alır ve çerez
   # bırakabilir; aydınlatma metni ve çerez bandı için avukata danışılmalı.
-  # Koordinat (2129. Sokak'ın ortası, OpenStreetMap): adresle arama yapan
-  # gömme adresinde işaret bazen çıkmıyordu, koordinatla her zaman çıkıyor.
-  # Tam bina için Google Haritalar → Paylaş → Harita yerleştir'den alınan
-  # adres (https://www.google.com/maps/embed?pb=...) buraya yazılabilir.
-  maps_embed: "https://www.google.com/maps?q=39.911772,32.769996&hl=tr&z=15&output=embed"
+  # Koordinat: Duru Apartmanı, 2129. Sk. No:13 (2124. Cd ve 2130. Sk.
+  # kavşaklarının OpenStreetMap konumundan hesaplandı). Adla ya da adresle
+  # arayan gömme adresinde Google işareti bazen koymuyor, bazen başka semte
+  # gidiyordu; koordinatla her zaman doğru yerde çıkıyor.
+  maps_embed: "https://www.google.com/maps?q=39.91247,32.76962&hl=tr&z=16&output=embed"
 
 # ---- Ziyaret ölçümü (açık: GoatCounter) ----
 # Çerezsiz bir ölçüm servisi seçilince açılır; ayrıntı KURULUM.md → "Ziyaret ölçümü".
