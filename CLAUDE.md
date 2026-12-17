@@ -68,7 +68,7 @@ Gemfile              → Jekyll bağımlılıkları
 ### İletişim formu
 `_includes/iletisim-formu.html` (iletişim sayfasında). `contact.form_action` boşsa form ziyaretçinin e-posta uygulamasını açar; doluysa o servise gönderir. Form bilerek sağlık bilgisi istemez ve yalnızca "okudum ve anladım" onayı alır (KVKK 2026/347 ilke kararı: açık rıza gereksizse istenmez). Alan eklerken `aydinlatma-metni.html`'deki "Hangi bilgiler işlenir?" listesini de güncelle.
 
-Formun üstündeki davet metni tek yerden gelir: `_config.yml` → `contact.on_gorusme_metni`. Görünen form kısa tutulur (ad, telefon, e-posta); isteğe bağlı her şey (görüşme tercihi, uygun zaman, not) katlanır bölümdedir. Yanıt süresi gibi söz veren ayrıntı ("2 iş günü") yazma. Düğmenin altındaki güven cümlesi aydınlatma metniyle aynı şeyi söylemeli.
+Formun üstündeki davet metni tek yerden gelir: `_config.yml` → `contact.on_gorusme_metni`. Görünen form kısa tutulur (ad, telefon, e-posta); isteğe bağlı her şey (görüşme tercihi, uygun zaman, not) katlanır bölümdedir. Yanıt süresi gibi söz veren ayrıntı ("2 iş günü") yazma. Düğmenin altına güvence cümlesi eklenmez (kaldırılması istendi).
 
 ### Ziyaret ölçümü
 `_config.yml` → `analytics.provider` (boşsa kapalı; `goatcounter` | `plausible` | `umami`) ve ilgili kimlik; kod `_includes/analytics.html`'de, olay adları ve açma adımları `KURULUM.md` → "Ziyaret ölçümü"nde.

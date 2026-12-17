@@ -1791,6 +1791,5 @@ a.card:focus-visible{outline:3px solid var(--forest);outline-offset:3px;}
    düğmenin altında kısa bir güven cümlesi. */
 .iform-not .iform-cumle-ek{margin-top:8px;}
 .iform-not-etiket{display:block;font-size:14.5px;font-weight:700;color:var(--ink);margin:20px 0 4px;}
-.iform-kart .iform-guven{font-size:14px;line-height:1.55;color:var(--ink);margin:12px 0 0;}
 /* Formun üstündeki kısa davet: son kelime tek başına alt satıra düşmesin. */
 .page-hero-kompakt .inner p,.ab-onsoz,.contact-inner .lead{text-wrap:balance;}
