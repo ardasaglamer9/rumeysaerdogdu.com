@@ -96,6 +96,7 @@ Sayılan tıklamalar (servis panelinde "Events" ya da "Goals" altında):
 
 | Ad | Ne zaman |
 |---|---|
+| `form-basladi` | Ziyaretçi forma yazmaya başladı (sayfa başına bir kez); `form-gonderildi` ile oranı formun ne kadar tamamlandığını gösterir |
 | `form-gonderildi` | İletişim formu gönderildi (`servis`: mesaj iletildi, `eposta`: e-posta uygulaması açıldı) |
 | `eposta-tik` | E-posta adresine tıklandı |
 | `instagram-tik` | Instagram bağlantısına tıklandı |

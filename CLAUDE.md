@@ -68,6 +68,8 @@ Gemfile              → Jekyll bağımlılıkları
 ### İletişim formu
 `_includes/iletisim-formu.html` (iletişim sayfasında). `contact.form_action` boşsa form ziyaretçinin e-posta uygulamasını açar; doluysa o servise gönderir. Form bilerek sağlık bilgisi istemez ve yalnızca "okudum ve anladım" onayı alır (KVKK 2026/347 ilke kararı: açık rıza gereksizse istenmez). Alan eklerken `aydinlatma-metni.html`'deki "Hangi bilgiler işlenir?" listesini de güncelle.
 
+Formun üstündeki davet metni tek yerden gelir: `_config.yml` → `contact.on_gorusme_metni`. Görünen form kısa tutulur (ad, telefon, e-posta); isteğe bağlı her şey (görüşme tercihi, uygun zaman, not) katlanır bölümdedir. Yanıt süresi gibi söz veren ayrıntı ("2 iş günü") yazma. Düğmenin altındaki güven cümlesi aydınlatma metniyle aynı şeyi söylemeli.
+
 ### Ziyaret ölçümü
 `_config.yml` → `analytics.provider` (boşsa kapalı; `goatcounter` | `plausible` | `umami`) ve ilgili kimlik; kod `_includes/analytics.html`'de, olay adları ve açma adımları `KURULUM.md` → "Ziyaret ölçümü"nde.
 
@@ -118,12 +120,12 @@ title: "Kaygı ve panik atak"                 # H1, kutudaki adla aynı
 seo_title: "Kaygı ve Panik Atak Terapisi Ankara | Rümeysa Sağlamer"   # ≤ 65 karakter
 no_suffix: true
 description: "120–165 karakter"
-alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
+alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."   # başlık bandındaki yazar satırının 2. satırı
 permalink: /kaygi-ve-panik-atak/
 last_modified_at: 2026-12-01
-cover: "/assets/blog/<yazi>/kapak.jpg"       # başlık bandı fotoğrafı (blog fotoğrafları yeniden kullanılır)
+cover: "/assets/blog/<yazi>/kapak.jpg"       # başlıktaki yuvarlak fotoğraf (blog fotoğrafları yeniden kullanılır)
 cover_alt: "Fotoğrafın tarifi"
-giris: "Büyük, ortalı 1-2 cümlelik giriş."
+giris: "Başlık bandında, başlığın altında 2 sade cümle: konu ne, terapide ne yapılır."
 belirtiler:                                  # 3 renkli kart; maddeler 2-4 kelime, cümle değil
   - baslik: "Bedeninizde"
     simge: beden                             # beden | zihin | davranis | duygu | iliski | is | gecmis
@@ -209,6 +211,7 @@ Site, frontend-design rehberine göre şablon hissinden arındırıldı (Kasım 
 - Sıra olmayan içeriğe 01/02/03 numarası verme (Görüşme süreci adımları sıra olduğu için numaralı).
 - Bölümlere kaydırınca belirme efekti ekleme. Kendiliğinden oynayan hareket yalnızca iki yerde: hero'nun açılışı ve ana sayfadaki süreç adımlarının bir kez kendiliğinden ilerleyişi (ziyaretçi dokununca durur, hareketi azaltma ayarında oynamaz). Yenisini ekleme.
 - Gradyanlı başlıklar, hero ve renk paleti bilinçli tercih; koru.
+- Uzmanlık alanı sayfalarının başlığı blog başlığından bilerek farklı: açık, alana özgü zemin (ana sayfadaki kutunun rengi, `_data/alanlar.yml` → `renk`), ortada kapak fotoğrafından yuvarlak bir taş ve ondan iki yana yayılan ince halkalar (yazıların üstünden geçmez); başlık düz koyu yeşil. Blog başlığını (`banner.html`) bu sayfalarda kullanma.
 - Solukluk yaratma (Aralık 2026'da temizlendi): fotoğraflara `saturate()` gibi soldurma filtresi koyma; fotoğraf üstündeki yeşil katman yalnızca yazının arkasında koyu olsun. Koyu zeminde beyaz metin en az %88 opak. Okunması gereken metin `--ink`; `--ink-soft` yalnızca tarih, not, yardım metni gibi ikincil bilgide. Ayırıcı çizgiler `--line` (orman yeşilinin saydam hâli).
 
 ## Genel çalışma ilkeleri

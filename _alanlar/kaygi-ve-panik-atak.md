@@ -6,10 +6,10 @@ description: "Kaygı ve panik atak için Ankara Çankaya'da yüz yüze ve online
 keywords: "kaygı terapisi, panik atak terapisi, anksiyete, kaygı bozukluğu, panik atak psikolog Ankara, online terapi, şema terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /kaygi-ve-panik-atak/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/kaygi-neden-tekrar-eder/kapak.jpg"
 cover_alt: "Sisli bir orman"
-giris: "Kaygı bazen gün boyu süren bir tetikte olma hâli, bazen de birdenbire gelen yoğun bir dalga olarak yaşanır. İkisinde de zihin sizi korumaya çalışır."
+giris: "Kaygı bazen sürekli bir tetikte olma hâli, bazen de aniden gelen bir panik atak olarak yaşanır. Terapide kaygınızı neyin beslediğini anlamaya ve onunla daha rahat yaşamaya çalışırız."
 belirtiler:
   - baslik: "Bedeninizde"
     simge: beden

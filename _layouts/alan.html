@@ -6,8 +6,9 @@ layout: default
   fotoğrafla ayrılan bantlardan oluşur. Hareket yok (CLAUDE.md).
 
   Sayfaya özgü bantlar (front matter):
-    cover, cover_alt          → fotoğraflı başlık bandı + ön görüşme düğmesi
-    giris                     → büyük giriş cümlesi + küçük yazar satırı
+    cover                     → başlık bandındaki yuvarlak fotoğraf
+    giris                     → başlık bandında, başlığın altındaki giriş cümlesi
+    alt_baslik                → başlık bandındaki yazar satırının ikinci satırı
     belirtiler                → 3 sütun: { baslik, simge, maddeler[] } (2-4 kelimelik ifadeler)
     dongu, dongu_baslik, dongu_aciklama, dongu_merkez → döngü şeması (4 ya da 5 adım)
     calisma                   → "Birlikte nasıl çalışırız": 3 × { baslik, metin } (tek cümle)
@@ -17,20 +18,37 @@ layout: default
   Her alan sayfasında aynı olan bantlar: görüşme süreci (_data/surec.yml),
   online ve yüz yüze, ön görüşme formu, diğer alanlar (_data/alanlar.yml).
 {%- endcomment -%}
-{% include banner.html title=page.title sub=page.alt_baslik kapak=page.cover buton="Ön görüşme talep edin" buton_adres="#on-gorusme" buton_sinif="alan-cta" %}
-
-<div class="alan">
-
-  <section class="ab ab-giris" aria-label="Giriş">
-    <div class="ab-ic ab-dar">
-      <nav class="breadcrumb" aria-label="Sayfa yolu"><a href="{{ '/' | relative_url }}">Ana sayfa</a> <span aria-hidden="true">&nbsp;›&nbsp;</span> <a href="{{ '/#alanlar' | relative_url }}">Uzmanlık alanları</a></nav>
-      {% if page.giris %}<p class="alan-giris">{{ page.giris }}</p>{% endif %}
-      <p class="alan-yazar" data-nosnippet>
-        <img src="{{ site.author.photo | relative_url }}" alt="" width="88" height="88" loading="lazy" onerror="this.style.display='none';">
-        <span><a href="{{ '/#hakkimda' | relative_url }}">{{ site.author.title }} {{ site.author.name }}</a><br>Yetişkinlerle, şema terapi yaklaşımıyla</span>
+{%- comment -%}
+  Başlık bandı (blog başlığından bilerek farklı): açık zemin, ortada
+  kapak fotoğrafından yuvarlak bir "taş", ondan suya yayılan halkalar
+  (logodaki halkalar ve sayfanın anlattığı tekrar eden döngüler).
+  Zemin ve halka rengi ana sayfadaki kutunun rengidir (_data/alanlar.yml
+  → renk). Hareket yok.
+{%- endcomment -%}
+{%- assign alan_bilgi = site.data.alanlar | where: "adres", page.url | first -%}
+<header class="alan-bas ah-{{ alan_bilgi.renk | default: 'c5' }}">
+  <div class="wrap alan-bas-ic">
+    <nav class="breadcrumb" aria-label="Sayfa yolu"><a href="{{ '/' | relative_url }}">Ana sayfa</a> <span aria-hidden="true">&nbsp;›&nbsp;</span> <a href="{{ '/#alanlar' | relative_url }}">Uzmanlık alanları</a></nav>
+    <div class="alan-bas-tas">
+      <svg class="alan-bas-halkalar" viewBox="-640 -640 1280 1280" aria-hidden="true" focusable="false">
+        <circle r="98"/><circle r="142"/><circle r="200"/><circle r="276"/><circle r="372"/><circle r="490"/><circle r="626"/>
+        <circle class="alan-bas-nokta" cx="198.1" cy="-27.8" r="6"/>
+      </svg>
+      {% if page.cover %}<img src="{{ page.cover | relative_url }}" alt="" width="296" height="296">{% endif %}
+    </div>
+    <h1>{{ page.title }}</h1>
+    {% if page.giris %}<p class="alan-bas-giris">{{ page.giris }}</p>{% endif %}
+    <div class="alan-bas-eylem">
+      <a href="#on-gorusme" class="btn alan-cta">Ön görüşme talep edin</a>
+      <p class="alan-bas-yazar" data-nosnippet>
+        <img src="{{ site.author.photo | relative_url }}" alt="" width="88" height="88" onerror="this.style.display='none';">
+        <span><a href="{{ '/#hakkimda' | relative_url }}">{{ site.author.title }} {{ site.author.name }}</a><br>{{ page.alt_baslik }}</span>
       </p>
     </div>
-  </section>
+  </div>
+</header>
+
+<div class="alan">
 
   {% if page.belirtiler %}
   <section class="ab ab-isaret" aria-labelledby="ab-isaret-baslik">
@@ -159,7 +177,7 @@ layout: default
   <section class="ab ab-form" aria-labelledby="ab-form-baslik" id="on-gorusme">
     <div class="ab-ic ab-dar">
       <h2 id="ab-form-baslik" class="grad-title">Ön görüşme talep edin</h2>
-      <p class="ab-onsoz">Terapi süreci 15 dakikalık bir ön görüşmeyle başlıyor. Bilgilerinizi bıraktığınızda, uygun bir zaman belirlemek için 2 iş günü içinde size dönüş yapıyorum.</p>
+      <p class="ab-onsoz">{{ site.contact.on_gorusme_metni }}</p>
       <div class="iform-kart" data-nosnippet>
         {% include iletisim-formu.html sade=true %}
       </div>

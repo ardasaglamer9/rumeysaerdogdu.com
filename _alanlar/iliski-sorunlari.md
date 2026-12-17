@@ -6,10 +6,10 @@ description: "İlişki sorunları için Ankara Çankaya'da yüz yüze ve online 
 keywords: "ilişki sorunları, ilişki terapisi, ilişkide tekrar eden örüntüler, bağlanma, terk edilme korkusu, psikolog Ankara, online terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /iliski-sorunlari/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/iliskilerde-tekrarlayan-oruntuler/kapak.jpg"
 cover_alt: "Sonbaharda ağaçlı bir yolda yürüyen iki kişi"
-giris: "Farklı kişilerle de olsa ilişkilerde benzer yerlere düşmek çok yorucu olabilir. Bu tekrar çoğu zaman tesadüf değil, erken yaşlarda öğrenilmiş bir bağ kurma biçiminin izidir."
+giris: "Farklı kişilerle bile olsa ilişkilerde benzer sorunları tekrar tekrar yaşayabilirsiniz. Terapide bu tekrarın nereden geldiğini anlamaya ve başka türlü ilişki kurmaya alan açarız."
 belirtiler:
   - baslik: "İlişkilerinizde"
     simge: iliski

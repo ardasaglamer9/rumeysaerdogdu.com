@@ -6,10 +6,10 @@ description: "Depresyon için Ankara Çankaya'da yüz yüze ve online psikoterap
 keywords: "depresyon terapisi, depresyon psikolog Ankara, mutsuzluk, isteksizlik, online terapi, şema terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /depresyon/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/depresyonda-miyim/kapak.jpg"
 cover_alt: "Perdeli bir pencereden görünen ağaçlar"
-giris: "Depresyon çoğu zaman bir hüzünden çok, her şeyin ağırlaştığı ve renginin solduğu bir hâl gibi yaşanır. Bu hâlin içinde yalnız hissetmeniz çok anlaşılır."
+giris: "Depresyonda günlük işler bile ağırlaşır, eskiden keyif aldığınız şeyler tadını kaybeder. Terapide bu hâlin nereden geldiğine ve neyin iyi gelebileceğine birlikte bakarız."
 belirtiler:
   - baslik: "Bedeninizde"
     simge: beden

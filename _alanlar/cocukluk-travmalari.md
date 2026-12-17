@@ -6,10 +6,10 @@ description: "Çocukluk travmaları için Ankara Çankaya'da yüz yüze ve onlin
 keywords: "çocukluk travması, çocukluk travmaları terapisi, çocukluk travmasının etkileri, şema terapi, psikolog Ankara, online terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /cocukluk-travmalari/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/cocukluk-anilari-ve-bas-etme/kapak.jpg"
 cover_alt: "Masaya dağılmış eski fotoğraflar"
-giris: "Çocuklukta yaşananların büyük olaylar olması gerekmez; görülmemek, yalnız bırakılmak ya da sürekli eleştirilmek de iz bırakabilir. Bu izler bugün beklenmedik anlarda kendini gösterebilir."
+giris: "Çocuklukta yaşadıklarınız, bugün nasıl hissettiğinizi ve ilişki kurma biçiminizi etkileyebilir. Terapide bu izlere güvenli bir ortamda, sizin hızınızda bakarız."
 belirtiler:
   - baslik: "Duygularınızda"
     simge: duygu

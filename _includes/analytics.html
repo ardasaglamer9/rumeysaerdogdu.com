@@ -7,6 +7,7 @@
 
   Olaylar (hedefler) aşağıdaki küçük dinleyiciden gönderilir; diğer
   dosyalara dokunmaya gerek kalmaz:
+    form-basladi      ziyaretçi forma yazmaya başladı (sayfa başına bir kez)
     form-gonderildi   iletişim formu gönderildi (yol: servis | eposta)
     eposta-tik        mailto: bağlantısına tıklandı
     instagram-tik     Instagram bağlantısına tıklandı
@@ -57,6 +58,8 @@
     kalan = kalan === undefined ? 10 : kalan;
     if(!gitti && kalan > 0) setTimeout(function(){ ilet(ad, ozellik, kalan - 1); }, 500);
   }
+
+  document.addEventListener('iform:basladi', function(){ ilet('form-basladi'); });
 
   document.addEventListener('iform:gonderildi', function(e){
     var yol = e.detail && e.detail.yol;

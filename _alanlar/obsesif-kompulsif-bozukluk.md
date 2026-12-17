@@ -6,10 +6,10 @@ description: "Obsesif kompulsif bozukluk (OKB) için Ankara Çankaya'da yüz yü
 keywords: "OKB, obsesif kompulsif bozukluk, OKB terapisi, takıntı, zorlantı, OKB psikolog Ankara, online terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /obsesif-kompulsif-bozukluk/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/panik-atak-aninda-ne-yapmali/kapak.jpg"
 cover_alt: "Durgun, mavi bir göl"
-giris: "Takıntılar çoğu zaman en değer verdiğiniz şeylere dokunur. Bunu yaşayan pek çok kişi, mantıklı olmadığını bildiği hâlde duramadığını anlatır."
+giris: "Obsesif kompulsif bozuklukta istemediğiniz düşünceler tekrar tekrar gelir, rahatlamak için bazı davranışları tekrarlarsınız. Terapide bu döngüyü yavaş yavaş gevşetmeye çalışırız."
 belirtiler:
   - baslik: "Zihninizde"
     simge: zihin

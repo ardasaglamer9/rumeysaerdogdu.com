@@ -6,10 +6,10 @@ description: "Kişilik bozuklukları için Ankara Çankaya'da yüz yüze ve onli
 keywords: "kişilik bozukluğu, kişilik bozuklukları terapisi, borderline kişilik bozukluğu, şema terapi Ankara, örüntüler, online terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /kisilik-bozukluklari/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/sema-terapi-nedir/kapak.jpg"
 cover_alt: "Geniş dallı yaşlı bir ağaç"
-giris: "Kişilik bozukluğu tanısı bir etiket değil; uzun zamandır tekrar eden ve sizi yoran örüntülerin adıdır. Bu örüntüler bir zamanlar sizi korumak için gelişmiştir."
+giris: "Kişilik bozukluğu, uzun süredir tekrar eden ve hayatınızı zorlaştıran düşünme, hissetme ve ilişki kurma biçimlerinin adıdır. Terapide bu örüntülere birlikte bakarız."
 belirtiler:
   - baslik: "Duygularınızda"
     simge: duygu

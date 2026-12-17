@@ -17,7 +17,7 @@
   {%- unless include.sade %}
   <div class="iform-bas">
     <h2>Ön görüşme talep edin</h2>
-    <p>Terapi süreci 15 dakikalık bir ön görüşmeyle başlıyor. Bilgilerinizi bıraktığınızda, uygun bir zaman belirlemek için 2 iş günü içinde size dönüş yapıyorum.</p>
+    <p>{{ site.contact.on_gorusme_metni }}</p>
   </div>
   {%- endunless %}
 
@@ -52,6 +52,13 @@
   <p class="iform-hata" id="if-tel-h" hidden>Telefon numarası eksik görünüyor; örneğin 0532 123 45 67.</p>
   <p class="iform-hata" id="if-eposta-h" hidden>E-posta adresi eksik görünüyor.</p>
 
+  {%- comment -%}
+    İsteğe bağlı her şey (görüşme tercihi, uygun zaman, not) tek bir
+    katlanır bölümde: görünen form yalnızca ad, telefon ve e-postadan
+    oluşsun, kısa görünsün. Açılınca ilk seçime odaklanılır.
+  {%- endcomment %}
+  <details class="iform-not">
+    <summary>Görüşme tercihi ya da kısa bir not eklemek isterseniz</summary>
   <p class="iform-cumle iform-cumle-ek">
     <span class="iform-satir-blok">Görüşme için tercihim:
     <span class="iform-bosluk"><label class="gorunmez" for="if-tercih">Görüşme tercihiniz (isteğe bağlı)</label><select id="if-tercih" name="tercih">
@@ -71,15 +78,7 @@
       <option value="Fark etmez">fark etmez</option>
     </select></span></span>
   </p>
-
-
-  {%- comment -%}
-    Not alanı kapalı başlar: isteğe bağlı bir alanın formu uzatmaması için.
-    Açılınca yazma alanına odaklanılır.
-  {%- endcomment %}
-  <details class="iform-not">
-    <summary>Kısa bir not eklemek isterseniz</summary>
-    <label class="gorunmez" for="if-mesaj">Kısa bir not (isteğe bağlı)</label>
+    <label class="iform-not-etiket" for="if-mesaj">Kısa bir not</label>
     <textarea id="if-mesaj" name="message" rows="2" maxlength="1500" aria-describedby="if-mesaj-y"></textarea>
     <p class="iform-yardim" id="if-mesaj-y">Sağlık bilgisi ya da ayrıntı paylaşmanız gerekmiyor; bunları görüşmede konuşabiliriz.</p>
   </details>
@@ -93,13 +92,14 @@
   </div>
 
   <button type="submit" class="iform-gonder">Ön görüşme talebimi gönder</button>
+  {%- comment -%} Göndermeden hemen önceki tereddüde cevap. Aydınlatma metniyle aynı şeyi söyler; ona aykırı bir söz ekleme. {%- endcomment %}
+  <p class="iform-guven">Bilgileriniz yalnızca size dönüş yapmak için kullanılır. Ön görüşme sizi bir şeye bağlamaz.</p>
   <p class="iform-durum" role="alert" hidden></p>
-  <p class="iform-acil">Bu form acil durumlar için uygun değildir. Kendinizi ya da bir başkasını tehlikede hissediyorsanız lütfen <a href="tel:112">112</a>'yi arayın.</p>
 </form>
 
 <div class="iform-sonuc" id="iform-sonuc" tabindex="-1" hidden>
   <h2>Teşekkür ederim</h2>
-  <p class="iform-sonuc-metin">Ön görüşme talebiniz bana ulaştı. 2 iş günü içinde telefonla ya da e-postayla size dönüş yapacağım. Yanıtımı gelen kutunuzda göremezseniz Spam klasörüne de bakmanızı rica ederim.</p>
+  <p class="iform-sonuc-metin">Ön görüşme talebiniz bana ulaştı. Uygun bir zaman belirlemek için telefonla ya da e-postayla size dönüş yapacağım. E-posta adresinizi yazdıysanız yanıtım Spam klasörüne düşebilir; oraya da bakabilirsiniz.</p>
 </div>
 
 <script>
@@ -160,9 +160,14 @@
     a.addEventListener('input', function(){ if(tel.getAttribute('aria-invalid')==='true' || ep.getAttribute('aria-invalid')==='true') ulasim(); });
   });
   document.getElementById('if-onay').addEventListener('change', function(){ if(this.getAttribute('aria-invalid')==='true') hata(this, gecersiz(this)); });
-  // Not bölümü açılınca yazma alanına geçilir.
+  // İsteğe bağlı bölüm açılınca ilk seçime geçilir.
   var notAc = f.querySelector('.iform-not');
-  notAc.addEventListener('toggle', function(){ if(notAc.open) f.elements.message.focus(); });
+  notAc.addEventListener('toggle', function(){ if(notAc.open) f.elements.tercih.focus(); });
+  // Ölçüm: ziyaretçi forma ilk kez yazdığında/seçtiğinde bir kez haber verir
+  // (başlayan ↔ gönderen oranı). Alanın içeriği asla iletilmez.
+  var basladi = false;
+  function baslat(){ if(basladi) return; basladi = true; document.dispatchEvent(new CustomEvent('iform:basladi')); }
+  f.addEventListener('input', baslat); f.addEventListener('change', baslat);
   // Mesaj kutusu iki satırla başlar, yazdıkça büyür.
   var mesaj = f.elements.message;
   mesaj.addEventListener('input', function(){

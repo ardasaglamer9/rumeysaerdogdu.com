@@ -6,10 +6,10 @@ description: "Aile sorunları için Ankara Çankaya'da yüz yüze ve online psik
 keywords: "aile sorunları, aile ile ilişki, anne baba ile sorunlar, sınır koymak, suçluluk, psikolog Ankara, online terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /aile-sorunlari/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/anlatiyorum-ama-anlasilmiyorum/kapak.jpg"
 cover_alt: "Masada kahve fincanlarını tutarak konuşan iki kişinin elleri"
-giris: "Aileyle ilişkiler hem en yakın hem de en karmaşık ilişkilerimizdir. Sevgiyle kırgınlığın, bağlılıkla suçluluğun aynı anda yaşanması çok insanidir."
+giris: "Aile ilişkileri en yakın ama çoğu zaman en zor ilişkilerimizdir; sevgi, kırgınlık ve suçluluk bir arada olabilir. Terapide ailenizle sınırlarınızı ve kendi ihtiyaçlarınızı birlikte konuşuruz."
 belirtiler:
   - baslik: "Aile içinde"
     simge: iliski

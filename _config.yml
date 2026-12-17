@@ -26,6 +26,9 @@ contact:
   # /g/... kimliği profilin "Paylaş" bağlantısından çıkarıldı.
   # Sayfalardaki adres bağlantıları da buraya gider (boşsa office.maps_url).
   google_profile_url: "https://www.google.com/search?kgmid=/g/11_0lvnx6h"
+  # Formun üstündeki kısa davet (ana sayfa, iletişim, uzmanlık alanı sayfaları).
+  # Tek yerden değişir. Süre/gün gibi söz veren ayrıntı yazma.
+  on_gorusme_metni: "15 dakikalık ön görüşme için iletişim bilgilerinizi bırakmanız yeterli."
   # İletişim formu (/iletisim/). form_action boşken form, ziyaretçinin kendi
   # e-posta uygulamasını dolu bir taslakla açar; araya hiçbir servis girmez.
   # Bir form servisi bağlanınca adresini buraya yaz, form mesajı doğrudan

@@ -6,10 +6,10 @@ description: "İş stresi, tükenmişlik ve mobbing için Ankara Çankaya'da yü
 keywords: "tükenmişlik sendromu, iş stresi, mobbing, iş yerinde psikolojik taciz, tükenmişlik terapisi, psikolog Ankara, online terapi"
 alt_baslik: "Ankara Çankaya'da yüz yüze ve online, yetişkinlerle psikoterapi."
 permalink: /tukenmislik-ve-mobbing/
-last_modified_at: 2026-12-01
+last_modified_at: 2026-12-10
 cover: "/assets/blog/ic-elestirmen-oz-sefkat/kapak.jpg"
 cover_alt: "Ağaçların arasından süzülen güneş ışığı"
-giris: "İş hayatı yalnızca yaptığımız işten ibaret değil; değer görme, ait olma ve güvende hissetme ihtiyaçlarımız da orada. Bu ihtiyaçlar uzun süre karşılanmadığında tükenmek çok anlaşılır."
+giris: "Uzun süre yoğun stres altında çalışmak, değer görmemek ya da işyerinde mobbing yaşamak insanı tüketebilir. Terapide yaşadıklarınızı anlamaya ve kendinizi toparlamaya birlikte çalışırız."
 belirtiler:
   - baslik: "Bedeninizde"
     simge: beden
