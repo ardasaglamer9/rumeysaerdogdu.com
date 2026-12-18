@@ -199,8 +199,19 @@ last_modified_at: 2026-12-17   # içerik değişince güncelle (site haritasınd
       dur(); goster(h, false); sekmeler[h].focus();
     });
   });
-  k.querySelector('.surec-yol').addEventListener('pointerenter', dur);
-  k.addEventListener('pointerdown', dur);
+  /* Yalnızca gerçek etkileşim durdurur. Sayfa kaydırılırken adımlar sabit
+     duran imlecin altından geçince tarayıcı "üzerine gelindi" olayı üretir;
+     telefonda kaydırmaya bölümün üstünden başlamak da dokunma sayılır. Bu
+     ikisi hareketi daha başlamadan bitiriyordu. O yüzden: tıklama ve klavye
+     (yukarıda), odak, ve imlecin ekranda gerçekten oynayarak adımların
+     üzerine gelmesi. */
+  var yol = k.querySelector('.surec-yol'), sonX = null, sonY = null;
+  document.addEventListener('pointermove', function(e){
+    if(e.pointerType !== 'mouse') return;
+    var oynadi = sonX !== null && (e.screenX !== sonX || e.screenY !== sonY);
+    sonX = e.screenX; sonY = e.screenY;
+    if(oynadi && !bitti && yol.contains(e.target)) dur();
+  }, {passive: true});
   k.addEventListener('focusin', dur);
   document.addEventListener('visibilitychange', function(){ if(document.hidden && zaman) dur(); });
 
